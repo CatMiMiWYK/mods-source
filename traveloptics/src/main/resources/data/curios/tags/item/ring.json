@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "traveloptics:aetherial_despair_ring",
+      "required": false
+    },
+    {
+      "id": "traveloptics:firestorm_ring",
+      "required": false
+    },
+    {
+      "id": "traveloptics:guided_currents_ring",
+      "required": false
+    },
+    {
+      "id": "traveloptics:salted_depths_ring",
+      "required": false
+    }
+  ]
+}

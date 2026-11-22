@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "alexscavesup:pearl"
+    },
+    "B": {
+      "item": "irons_spellbooks:arcane_essence"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "traveloptics:collar_of_the_turning_tide"
+  },
+  "show_notification": true
+}

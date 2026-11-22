@@ -1,0 +1,40 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "id": "traveloptics:harbingers_wrath_level_three"
+    },
+    "title": {
+      "translate": "advancements.traveloptics.harbingers_wrath_mastery.title"
+    },
+    "description": {
+      "translate": "advancements.traveloptics.harbingers_wrath_mastery.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "challenge"
+  },
+  "parent": "traveloptics:harbingers_wrath",
+  "criteria": {
+    "max_harbinger_weapon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "traveloptics:harbingers_wrath_level_three"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "max_harbinger_weapon"
+    ]
+  ],
+  "rewards": {
+    "experience": 300
+  }
+}

@@ -1,0 +1,89 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.141'
+}
+
+version = "${minecraft_version}-${mod_version}"
+group = mod_group_id
+
+base {
+    archivesName = "${mod_id}-1.21"
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    mavenLocal()
+    maven { url = "https://maven.neoforged.net/releases" }
+    maven { url = "https://maven.parchmentmc.org/" }
+}
+
+configurations.matching { it.name == 'neoFormRuntimeExternalTools' }.configureEach {
+    transitive = false
+}
+
+configurations.configureEach {
+    resolutionStrategy {
+        force 'net.neoforged:accesstransformers:10.0.1'
+    }
+}
+
+neoForge {
+    version = project.neo_version
+
+    parchment {
+        mappingsVersion = project.parchment_mappings_version
+        minecraftVersion = project.parchment_minecraft_version
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+tasks.named('createMinecraftArtifacts') {
+    enabled = true
+}
+
+dependencies {
+    implementation files(
+            "libs/tetra-1.21.1-7.0.0.jar",
+            "libs/mutil-1.21.1-7.0.0.jar",
+            "libs/curios-neoforge-9.5.1+1.21.1.jar"
+    )
+    compileOnly files(
+            "libs/cataclysm-1.21.1-3.33.jar",
+            "libs/iceandfire-2.0-beta.16.jar",
+            "libs/apothic_attributes-2.11.0.jar"
+    )
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+processResources {
+    doFirst {
+        def staffRoot = file('src/main/resources/data/tetra/modules/mmt_iron_staff')
+        ['head/base_head', 'head/conjurers_head', 'head/spell_head',
+         'handle/base_handle', 'handle/mana_handle', 'handle/resonance_handle',
+         'crystals/base_crystals', 'crystals/staff_socket',
+         'inscription/materials_inscription'].each { path ->
+            def resource = new File(staffRoot, "${path}.json")
+            if (!resource.isFile() || resource.length() == 0) {
+                throw new GradleException("Missing required staff module: ${path}.json")
+            }
+        }
+    }
+    inputs.property 'version', project.version
+    inputs.property 'loader_version_range', project.loader_version_range
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand version: project.version, loader_version_range: project.loader_version_range
+    }
+}
+
+tasks.named('jar') {
+    destinationDirectory = file('d:/mod移植/2026-11-21/traveloptics-port/outputs')
+}

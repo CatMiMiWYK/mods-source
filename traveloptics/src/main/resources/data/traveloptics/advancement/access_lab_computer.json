@@ -1,0 +1,26 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "id": "minecraft:redstone_lamp"
+    },
+    "title": {
+      "translate": "advancements.traveloptics.access_lab_computer.title"
+    },
+    "description": {
+      "translate": "advancements.traveloptics.access_lab_computer.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "task"
+  },
+  "parent": "traveloptics:visit_ancient_laboratory",
+  "criteria": {
+    "access_lab_computer": {
+      "trigger": "traveloptics:event_trigger",
+      "conditions": {
+        "event_id": "access_lab_computer"
+      }
+    }
+  }
+}

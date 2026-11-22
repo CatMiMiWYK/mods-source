@@ -1,0 +1,40 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "id": "traveloptics:galenic_polarizer"
+    },
+    "title": {
+      "translate": "advancements.traveloptics.galenic_polarizer.title"
+    },
+    "description": {
+      "translate": "advancements.traveloptics.galenic_polarizer.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "goal"
+  },
+  "parent": "traveloptics:root",
+  "criteria": {
+    "get_polarizer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "traveloptics:galenic_polarizer"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "get_polarizer"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

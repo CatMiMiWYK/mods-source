@@ -1,0 +1,21 @@
+[
+    {
+        "modules": [
+            "sword/more_mod_tetra/malum/mmt_malum_scythe",
+            "sword/more_mod_tetra/malum/mmt_malum_scythe_fuller"
+        ],
+        "attributes": {
+            "generic.attack_damage": 1,
+            "**generic.attack_speed": 0.1
+        },
+        "effects": {
+            "more_mod_tetra:stabilizing": 1
+        },
+        "conditions": [
+            {
+                "type": "neoforge:mod_loaded",
+                "modid": "malum"
+            }
+        ]
+    }
+]

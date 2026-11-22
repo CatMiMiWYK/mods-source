@@ -1,0 +1,11 @@
+{
+  "parent": "universalscroll:item/saligia_0",
+  "overrides": [
+    { "predicate": { "universalscroll:sin": 1 }, "model": "universalscroll:item/saligia_1" },
+    { "predicate": { "universalscroll:sin": 2 }, "model": "universalscroll:item/saligia_2" },
+    { "predicate": { "universalscroll:sin": 3 }, "model": "universalscroll:item/saligia_3" },
+    { "predicate": { "universalscroll:sin": 4 }, "model": "universalscroll:item/saligia_4" },
+    { "predicate": { "universalscroll:sin": 5 }, "model": "universalscroll:item/saligia_5" },
+    { "predicate": { "universalscroll:sin": 6 }, "model": "universalscroll:item/saligia_6" }
+  ]
+}

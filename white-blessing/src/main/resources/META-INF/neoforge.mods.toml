@@ -1,0 +1,26 @@
+modLoader = "javafml"
+loaderVersion = "${loader_version_range}"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "whiteblessing"
+version = "${version}"
+displayName = "白的祝福"
+authors = "Yiran"
+description = '''
+白的祝福：一份洁白的食物，吃下后能立刻填饱肚子。
+'''
+
+[[dependencies.whiteblessing]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.whiteblessing]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"

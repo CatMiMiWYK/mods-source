@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "ABC",
+    "CCC"
+  ],
+  "key": {
+    "A": {
+      "item": "alexscavesup:tesla_bulb"
+    },
+    "B": {
+      "item": "cataclysm:witherite_ingot"
+    },
+    "C": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "count": 12,
+    "id": "traveloptics:plasma_power_cell"
+  },
+  "show_notification": true
+}

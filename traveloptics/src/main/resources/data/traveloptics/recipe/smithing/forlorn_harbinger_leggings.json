@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "traveloptics:darkness_cloth"
+  },
+  "base": {
+    "item": "irons_spellbooks:netherite_mage_leggings"
+  },
+  "result": {
+    "id": "traveloptics:forlorn_harbinger_leggings"
+  },
+  "template": {
+    "item": "traveloptics:darkness_upgrade_smithing_template"
+  }
+}

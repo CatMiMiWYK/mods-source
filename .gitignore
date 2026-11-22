@@ -1,0 +1,14 @@
+**/build/
+**/.gradle/
+**/.build-cache/
+**/run/
+**/out/
+**/.idea/
+**/.vscode/
+**/libs/
+*.log
+*.class
+.env
+.env.*
+**/port-notes.md
+**/README*

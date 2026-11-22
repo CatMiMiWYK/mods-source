@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABC",
+    "B D",
+    "CD "
+  ],
+  "key": {
+    "A": {
+      "item": "cataclysm:lacrima"
+    },
+    "B": {
+      "item": "minecraft:prismarine_shard"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "D": {
+      "item": "irons_spellbooks:arcane_ingot"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "traveloptics:salted_depths_ring"
+  },
+  "show_notification": true
+}

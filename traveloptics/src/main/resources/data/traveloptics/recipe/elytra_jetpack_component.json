@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AAA",
+    "EBE",
+    "CDC"
+  ],
+  "key": {
+    "A": {
+      "item": "cataclysm:witherite_ingot"
+    },
+    "B": {
+      "item": "minecraft:elytra"
+    },
+    "C": {
+      "item": "alexscavesup:heart_of_iron"
+    },
+    "D": {
+      "item": "irons_spellbooks:energized_core"
+    },
+    "E": {
+      "item": "traveloptics:last_glow"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "traveloptics:elytra_jetpack_component"
+  },
+  "show_notification": true
+}

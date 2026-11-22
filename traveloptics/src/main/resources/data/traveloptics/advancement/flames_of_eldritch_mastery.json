@@ -1,0 +1,40 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "id": "traveloptics:flames_of_eldritch_level_three"
+    },
+    "title": {
+      "translate": "advancements.traveloptics.flames_of_eldritch_mastery.title"
+    },
+    "description": {
+      "translate": "advancements.traveloptics.flames_of_eldritch_mastery.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "challenge"
+  },
+  "parent": "traveloptics:flames_of_eldritch",
+  "criteria": {
+    "max_eldritch_weapon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "traveloptics:flames_of_eldritch_level_three"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "max_eldritch_weapon"
+    ]
+  ],
+  "rewards": {
+    "experience": 200
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "traveloptics:key_loot",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "irons_spellbooks:chests/catacombs/hidden_trough_treasure"
+    }
+  ],
+  "key": "traveloptics:chests/catacombs_additions"
+}

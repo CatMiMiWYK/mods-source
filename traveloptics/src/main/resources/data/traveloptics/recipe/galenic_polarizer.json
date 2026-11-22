@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " AB",
+    " CD",
+    "E  "
+  ],
+  "key": {
+    "A": {
+      "item": "alexscavesup:scarlet_magnet"
+    },
+    "B": {
+      "item": "alexscavesup:heart_of_iron"
+    },
+    "C": {
+      "item": "traveloptics:neodymium_infused_mechanized_catalyst"
+    },
+    "D": {
+      "item": "alexscavesup:azure_magnet"
+    },
+    "E": {
+      "item": "alexscavesup:tesla_bulb"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "traveloptics:galenic_polarizer"
+  },
+  "show_notification": true
+}

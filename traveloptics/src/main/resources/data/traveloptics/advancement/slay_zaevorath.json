@@ -1,0 +1,28 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "id": "traveloptics:dorsal_of_ruined_reverie"
+    },
+    "title": {
+      "translate": "advancements.traveloptics.slay_zaevorath.title"
+    },
+    "description": {
+      "translate": "advancements.traveloptics.slay_zaevorath.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "challenge"
+  },
+  "parent": "traveloptics:visit_ancient_laboratory",
+  "criteria": {
+    "zaevorath": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "traveloptics:zaevorath"
+        }
+      }
+    }
+  }
+}

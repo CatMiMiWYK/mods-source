@@ -1,0 +1,31 @@
+{
+    "key": "caerula_arbor_knight_corpse",
+    "category": "socket",
+    "primary": 0,
+    "secondary": 0,
+    "tertiary": 0,
+    "durability": 50,
+    "integrityCost": 1,
+    "integrityGain": 0,
+    "magicCapacity": 0,
+    "toolLevel": 0,
+    "toolEfficiency": 0,
+    "tints": {
+        "glyph": "E0E0E0",
+        "texture": "E0E0E0"
+    },
+    "attributes": {
+        "**generic.attack_damage": 0.25
+    },
+    "textures": ["default"],
+    "experienceCost": 2,
+    "material": {
+        "items": ["caerula_arbor:knight_corpse"]
+    },
+    "conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "caerula_arbor"
+        }
+    ]
+}

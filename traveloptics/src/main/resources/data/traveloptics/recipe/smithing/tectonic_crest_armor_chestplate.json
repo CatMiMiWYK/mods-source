@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "traveloptics:tectonic_ingot"
+  },
+  "base": {
+    "item": "traveloptics:primordial_crest_armor_chestplate"
+  },
+  "result": {
+    "id": "traveloptics:tectonic_crest_armor_chestplate"
+  },
+  "template": {
+    "item": "traveloptics:tectonic_upgrade_smithing_template"
+  }
+}

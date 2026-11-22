@@ -1,0 +1,33 @@
+{
+    "key": "bobsoriginiumdream_slyshell",
+    "category": "ori_worm_skin",
+    "primary": 5.24,
+    "secondary": 1.2,
+    "tertiary": 2.5,
+    "durability": 1250,
+    "integrityCost": 2,
+    "integrityGain": 6,
+    "magicCapacity": 120,
+    "toolLevel": 4,
+    "toolEfficiency": 8,
+    "tints": {
+        "glyph": "606060",
+        "texture": "606060"
+    },
+    "textures": [
+        "heavy",
+        "metal"
+    ],
+    "material": {
+        "items": [ "bobsoriginiumdream:slyshell" ]
+    },
+    "requiredTools": {
+        "hammer_dig": 3
+    },
+    "conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "bobsoriginiumdream"
+        }
+    ]
+}

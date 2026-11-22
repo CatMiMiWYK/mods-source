@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "traveloptics:aqua_grandmaster",
+      "required": false
+    },
+    {
+      "id": "traveloptics:aquamancer",
+      "required": false
+    }
+  ]
+}

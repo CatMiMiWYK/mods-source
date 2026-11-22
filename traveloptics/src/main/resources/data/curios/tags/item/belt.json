@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "traveloptics:elytra_jetpack_component",
+      "required": false
+    },
+    {
+      "id": "traveloptics:pocket_black_hole",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "traveloptics:duskwood_bookshelf",
+      "required": false
+    }
+  ]
+}

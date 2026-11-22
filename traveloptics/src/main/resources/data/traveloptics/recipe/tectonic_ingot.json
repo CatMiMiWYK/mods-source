@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "alexscavesup:amber_curiosity"
+    },
+    "B": {
+      "item": "irons_spellbooks:arcane_ingot"
+    },
+    "C": {
+      "item": "alexscavesup:tectonic_shard"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "traveloptics:tectonic_ingot"
+  },
+  "show_notification": true
+}

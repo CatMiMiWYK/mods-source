@@ -1,0 +1,33 @@
+{
+  "key": "curios_alexscaves_deepsight",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alexscaves"
+    }
+  ],
+  "category": "rainbow",
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 0,
+  "integrityCost": 1,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "toolLevel": 0,
+  "toolEfficiency": 0,
+  "tints": {
+    "glyph": "00f1ff"
+  },
+  "textures": [
+    ""
+  ],
+  "material": {
+    "items": [
+      "alexscaves:lanternfish"
+    ]
+  },
+  "effects" : {
+    "more_mod_tetra:curios_alexscaves_deepsight": 1
+  }
+}

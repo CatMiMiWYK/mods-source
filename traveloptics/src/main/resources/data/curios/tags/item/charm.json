@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#traveloptics:echo_curio",
+      "required": false
+    },
+    {
+      "id": "traveloptics:bottled_raincloud",
+      "required": false
+    }
+  ]
+}

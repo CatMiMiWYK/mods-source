@@ -1,0 +1,15 @@
+{
+  "name": "traveloptics:ancient_laboratory/lab_magic_room_pool",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "traveloptics:ancient_laboratory/lab_magic_room",
+        "processors": "traveloptics:ancient_laboratory_liquid_fix",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

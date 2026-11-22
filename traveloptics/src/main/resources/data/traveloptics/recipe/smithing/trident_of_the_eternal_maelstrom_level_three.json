@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "traveloptics:hullbreaker_steel"
+  },
+  "base": {
+    "item": "traveloptics:trident_of_the_eternal_maelstrom_level_two"
+  },
+  "result": {
+    "id": "traveloptics:trident_of_the_eternal_maelstrom_level_three"
+  },
+  "template": {
+    "item": "alexscavesup:immortal_embryo"
+  }
+}

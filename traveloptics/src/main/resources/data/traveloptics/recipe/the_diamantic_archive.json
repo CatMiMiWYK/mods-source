@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ADA",
+    "ECF",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "irons_spellbooks:magic_cloth"
+    },
+    "B": {
+      "item": "alexscavesup:tesla_bulb"
+    },
+    "C": {
+      "item": "irons_spellbooks:ruined_book"
+    },
+    "D": {
+      "item": "alexscavesup:heart_of_iron"
+    },
+    "E": {
+      "item": "alexscavesup:scarlet_magnet"
+    },
+    "F": {
+      "item": "alexscavesup:azure_magnet"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "traveloptics:the_diamantic_archive"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "traveloptics:displaysettings/lament_of_the_moon_display",
+  "textures": {
+    "layer0": "traveloptics:item/lament_of_the_moon"
+  }
+}

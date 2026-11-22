@@ -1,0 +1,6 @@
+{
+  "parent": "traveloptics:displaysettings/cursed_wraithblade_display",
+  "textures": {
+    "layer0": "traveloptics:item/cursed_wraithblade"
+  }
+}

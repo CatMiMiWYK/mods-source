@@ -1,0 +1,36 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Reality",
+                    "filtered": "Reality"
+                  },
+                  "author": "Unknown Mage",
+                  "pages": [
+                    {
+                      "raw": {
+                        "text": "The world was changing. Machines, steam, metal—people believed that was the future. They laughed at magic, called it a child's story. But I knew better. I swore I would prove them wrong."
+                      }
+                    }
+                  ],
+                  "resolved": true,
+                  "generation": 0
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

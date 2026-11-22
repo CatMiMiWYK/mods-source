@@ -1,0 +1,42 @@
+{
+    "type": "tetra:basic_major_module",
+    "slots": [ "mmt_ring/inlay" ],
+    "improvements": [],
+    "variants": [
+        {
+            "materials": [ "tetra:gem/" ],
+            "key": "wtc_goety_cast_duration_gem/",
+            "integrity": 0,
+            "effects": {
+                "more_mod_tetra:curios_materials_effect_invalidation": 1,
+                "more_mod_tetra:curios_critical_strike": [ 0 , 2.5 ]
+            },
+            "extract": {
+                "glyph": {
+                    "textureX": 176,
+                    "textureY": 48
+                },
+                "primaryAttributes": {
+                    "**wizard_terra_cuiros:gotey_castdown": 0.01
+                },
+                "primaryEffects": {
+                    "more_mod_tetra:curios_critical_strike": [ 0.2 , 0 ]
+                },
+                "availableTextures": [ "" ],
+                "models": [
+                    {
+                        "location": "more_mod_tetra:item/module/mmt_ring/inlay/cast_time_gem",
+                        "renderLayer": "high"
+                    }
+                ]
+            },
+            "availableTextures": [ "" ],
+            "models": [
+                {
+                    "location": "more_mod_tetra:item/module/mmt_ring/inlay/cast_time_gem_highlight",
+                    "renderLayer": "high"
+                }
+            ]
+        }
+    ]
+}

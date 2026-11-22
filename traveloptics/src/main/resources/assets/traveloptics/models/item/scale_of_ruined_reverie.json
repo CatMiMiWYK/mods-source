@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "traveloptics:item/scale_of_the_ruined_reverie"
+  }
+}

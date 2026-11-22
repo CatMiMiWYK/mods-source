@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "traveloptics:tectonic_ingot"
+  },
+  "base": {
+    "item": "traveloptics:gauntlet_of_extinction"
+  },
+  "result": {
+    "id": "traveloptics:gauntlet_of_extinction_level_one"
+  },
+  "template": {
+    "item": "alexscavesup:tectonic_shard"
+  }
+}

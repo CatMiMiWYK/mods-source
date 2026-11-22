@@ -1,0 +1,40 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "id": "traveloptics:galenic_polarizer_level_three"
+    },
+    "title": {
+      "translate": "advancements.traveloptics.galenic_polarizer_mastery.title"
+    },
+    "description": {
+      "translate": "advancements.traveloptics.galenic_polarizer_mastery.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "challenge"
+  },
+  "parent": "traveloptics:galenic_polarizer",
+  "criteria": {
+    "max_polarizer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "traveloptics:galenic_polarizer_level_three"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "max_polarizer"
+    ]
+  ],
+  "rewards": {
+    "experience": 300
+  }
+}

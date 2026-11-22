@@ -1,0 +1,29 @@
+{
+  "blend": {
+    "func": "add",
+    "srcrgb": "one",
+    "dstrgb": "zero"
+  },
+  "vertex": "traveloptics:impact_frame",
+  "fragment": "traveloptics:impact_frame",
+  "attributes": [ "Position" ],
+  "samplers": [
+    { "name": "DiffuseSampler" }
+  ],
+  "uniforms": [
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "InSize", "type": "float", "count": 2, "values": [ 1.0, 1.0 ] },
+    { "name": "Threshold", "type": "float", "count": 1, "values": [ 0.5 ] },
+    { "name": "ThresholdLerp", "type": "float", "count": 1, "values": [ 0.05 ] },
+    { "name": "ColorBleed", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "EffectMix", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "Aberration", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "Streak", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "HighlightR", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "HighlightG", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "HighlightB", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "ShadowR", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "ShadowG", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "ShadowB", "type": "float", "count": 1, "values": [ 0.0 ] }
+  ]
+}

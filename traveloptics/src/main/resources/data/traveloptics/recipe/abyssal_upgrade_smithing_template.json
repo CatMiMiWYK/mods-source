@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CDE",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "irons_spellbooks:arcane_ingot"
+    },
+    "B": {
+      "item": "minecraft:nautilus_shell"
+    },
+    "C": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "E": {
+      "item": "cataclysm:coral_chunk"
+    },
+    "D": {
+      "item": "minecraft:netherite_upgrade_smithing_template"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "traveloptics:abyssal_upgrade_smithing_template"
+  },
+  "show_notification": true
+}

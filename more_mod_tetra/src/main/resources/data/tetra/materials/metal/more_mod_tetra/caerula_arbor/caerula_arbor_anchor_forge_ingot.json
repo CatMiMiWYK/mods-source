@@ -1,0 +1,33 @@
+{
+    "key": "caerula_arbor_anchor_forge_ingot",
+    "category": "metal",
+    "primary": 27,
+    "secondary": 9.5,
+    "tertiary": 1.2,
+    "durability": 6635,
+    "integrityCost": 2,
+    "integrityGain": 9,
+    "magicCapacity": 94,
+    "toolLevel": "minecraft:netherite",
+    "toolEfficiency": 10,
+    "tints": {
+        "glyph": "E0E0E0",
+        "texture": "E0E0E0"
+    },
+    "textures": [
+        "metal",
+        "default"
+    ],
+    "material": {
+        "items": [ "caerula_arbor:anchor_forge_ingot" ]
+    },
+    "requiredTools": {
+        "hammer_dig": "minecraft:iron"
+    },
+    "conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "caerula_arbor"
+        }
+    ]
+}

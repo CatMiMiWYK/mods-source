@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        " A ",
+        "ABA",
+        "ACA"
+    ],
+    "key": {
+        "A": {
+            "item": "minecraft:leather"
+        },
+        "B": {
+            "item": "minecraft:paper"
+        },
+        "C": {
+            "item": "minecraft:diamond"
+        }
+    },
+    "result": {
+        "item": "more_mod_tetra:curios_amulet",
+        "count": 1
+    }
+}

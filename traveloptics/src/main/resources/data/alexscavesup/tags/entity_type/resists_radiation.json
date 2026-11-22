@@ -1,0 +1,34 @@
+{
+  "replace": false,
+  "__comment": "all mobs that are immune to the effects of the irradiated effect.",
+  "values": [
+    {
+      "id": "traveloptics:enraged_dead_king",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_nightwarden",
+      "required": false
+    },
+    {
+      "id": "traveloptics:fading_mage_fragment_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:snow_fox",
+      "required": false
+    },
+    {
+      "id": "traveloptics:fox_confluct_statue",
+      "required": false
+    },
+    {
+      "id": "traveloptics:lab_computer",
+      "required": false
+    },
+    {
+      "id": "traveloptics:zaevorath",
+      "required": false
+    }
+  ]
+}

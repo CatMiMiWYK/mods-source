@@ -1,0 +1,87 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"idle": {
+			"loop": true,
+			"animation_length": 3,
+			"bones": {
+				"sawblade": {
+					"position": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"1.5": {
+							"vector": [0, 1.5, 0],
+							"easing": "easeInOutSine"
+						},
+						"3.0": {
+							"vector": [0, 0, 0],
+							"easing": "easeInOutSine"
+						}
+					}
+				},
+				"sawbladeCore": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"3.0": {
+							"vector": [-720, 0, 0]
+						}
+					}
+				}
+			}
+		},
+		"normal_attack": {
+			"animation_length": 4,
+			"bones": {
+				"sawblade": {
+					"rotation": {
+						"0.0": {
+							"vector": [1440, 0, 0]
+						},
+						"4.0": {
+							"vector": [0, 0, 0],
+							"easing": "easeOutBack",
+							"easingArgs": [2]
+						}
+					}
+				}
+			}
+		},
+		"heavy_attack": {
+			"loop": true,
+			"animation_length": 0.2917,
+			"bones": {
+				"sawblade": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.2917": {
+							"vector": [-360, 0, 0]
+						}
+					}
+				}
+			}
+		},
+		"heavy_attack_stop": {
+			"animation_length": 2.5,
+			"bones": {
+				"sawblade": {
+					"rotation": {
+						"0.0": {
+							"vector": [720, 0, 0]
+						},
+						"2.5": {
+							"vector": [0, 0, 0],
+							"easing": "easeOutBack",
+							"easingArgs": [1]
+						}
+					}
+				}
+			}
+		}
+	},
+	"geckolib_format_version": 2
+}

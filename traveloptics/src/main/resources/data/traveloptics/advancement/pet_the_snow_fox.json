@@ -1,0 +1,26 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "id": "minecraft:sweet_berries"
+    },
+    "title": {
+      "translate": "advancements.traveloptics.pet_the_snow_fox.title"
+    },
+    "description": {
+      "translate": "advancements.traveloptics.pet_the_snow_fox.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "task"
+  },
+  "parent": "traveloptics:visit_ancient_laboratory",
+  "criteria": {
+    "pet_snow_fox": {
+      "trigger": "traveloptics:event_trigger",
+      "conditions": {
+        "event_id": "pet_snow_fox"
+      }
+    }
+  }
+}

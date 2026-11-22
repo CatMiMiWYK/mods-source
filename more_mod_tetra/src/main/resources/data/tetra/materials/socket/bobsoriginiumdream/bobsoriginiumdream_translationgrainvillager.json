@@ -1,0 +1,42 @@
+{
+  "key": "bobsoriginiumdream_translationgrainvillager",
+  "hidden": false,
+  "category": "socket",
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 100,
+  "integrityCost": 1,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "toolLevel": 0,
+  "toolEfficiency": 0,
+  "tints": {
+    "glyph": "00CC00",
+    "texture": "00CC00"
+  },
+  "textures": [
+    "perk_glow_0",
+    "perk_sided_0"
+  ],
+  "attributes": {
+    "tetra:draw_strength": 5,
+    "**generic.attack_damage": 0.05,
+    "**tetra:draw_damage": 0.05,
+    "**tetra:ability_damage": 0.05
+  },
+  "material": {
+    "items": [
+      "bobsoriginiumdream:translationgrainvillager"
+    ]
+  },
+  "effects" : {
+    "more_mod_tetra:hero_of_the_village_buff": 4
+  },
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bobsoriginiumdream"
+    }
+  ]
+}

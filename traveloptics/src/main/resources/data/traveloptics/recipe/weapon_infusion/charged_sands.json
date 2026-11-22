@@ -1,0 +1,12 @@
+{
+  "type": "cataclysm:weapon_fusion",
+  "base": {
+    "item": "cataclysm:astrape"
+  },
+  "addition": {
+    "item": "cataclysm:ancient_spear"
+  },
+  "result": {
+    "id": "traveloptics:charged_sands"
+  }
+}

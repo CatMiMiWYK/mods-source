@@ -1,0 +1,36 @@
+{
+    "key": "bobsoriginiumdream_clawshell",
+    "category": "ori_worm_skin",
+    "primary": 5.24,
+    "secondary": 5.1,
+    "tertiary": 2.5,
+    "durability": 700,
+    "integrityCost": 2,
+    "integrityGain": 5,
+    "magicCapacity": 10,
+    "toolLevel": 5,
+    "toolEfficiency": 3,
+    "tints": {
+        "glyph": "999900",
+        "texture": "999900"
+    },
+    "textures": [
+        "heavy",
+        "metal"
+    ],
+    "material": {
+        "items": [ "bobsoriginiumdream:clawshell" ]
+    },
+    "requiredTools": {
+        "hammer_dig": 4
+    },
+    "attributes": {
+        "generic.armor": 1
+    },
+    "conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "bobsoriginiumdream"
+        }
+    ]
+}

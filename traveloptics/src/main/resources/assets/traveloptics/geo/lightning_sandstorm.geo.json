@@ -1,0 +1,54 @@
+{
+  "warning": "Made by GameTechBC for T.O Magic 'n Extras mod, others are NOT allowed to use this model for their own project. You project might be taken down.",
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.unknown",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 4,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [0, 18.475, 0]
+				},
+				{
+					"name": "bone",
+					"parent": "root",
+					"pivot": [0, 25, 0],
+					"cubes": [
+						{"origin": [-16, 21, -16], "size": [32, 8, 32], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "bone2",
+					"parent": "root",
+					"pivot": [0, 17.5, 0],
+					"cubes": [
+						{"origin": [-12, 14, -12], "size": [24, 7, 24], "uv": [0, 40]}
+					]
+				},
+				{
+					"name": "bone3",
+					"parent": "root",
+					"pivot": [0, 10.5, 0],
+					"cubes": [
+						{"origin": [-8, 7, -8], "size": [16, 7, 16], "uv": [0, 71]}
+					]
+				},
+				{
+					"name": "bone4",
+					"parent": "root",
+					"pivot": [0, 3.5, 0],
+					"cubes": [
+						{"origin": [-4, 0, -4], "size": [8, 7, 8], "uv": [64, 71]}
+					]
+				}
+			]
+		}
+	]
+}

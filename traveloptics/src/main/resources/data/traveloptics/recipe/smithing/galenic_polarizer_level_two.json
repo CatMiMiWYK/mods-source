@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "alexscavesup:tesla_bulb"
+  },
+  "base": {
+    "item": "traveloptics:galenic_polarizer_level_one"
+  },
+  "result": {
+    "id": "traveloptics:galenic_polarizer_level_two"
+  },
+  "template": {
+    "item": "traveloptics:neodymium_infused_mechanized_catalyst"
+  }
+}

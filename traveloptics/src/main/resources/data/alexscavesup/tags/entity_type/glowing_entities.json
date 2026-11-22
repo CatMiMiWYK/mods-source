@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "__comment": "all non-player mobs that glow, used by hullbreaker.",
+  "values": [
+    {
+      "id": "traveloptics:enraged_dead_king",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_nightwarden",
+      "required": false
+    }
+  ]
+}

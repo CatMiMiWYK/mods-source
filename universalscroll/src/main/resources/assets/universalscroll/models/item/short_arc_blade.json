@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "universalscroll:item/short_arc_blade"
+  },
+  "overrides": [
+    { "predicate": { "universalscroll:charging": 0.55 }, "model": "universalscroll:item/short_arc_blade_charged" }
+  ]
+}

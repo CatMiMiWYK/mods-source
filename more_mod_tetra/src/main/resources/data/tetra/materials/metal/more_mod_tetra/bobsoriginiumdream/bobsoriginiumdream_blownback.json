@@ -1,0 +1,33 @@
+{
+    "key": "bobsoriginiumdream_blownback",
+    "category": "ori_worm_skin",
+    "primary": 4.1,
+    "secondary": 4.2,
+    "tertiary": 0.5,
+    "durability": 1000,
+    "integrityCost": 2,
+    "integrityGain": 4,
+    "magicCapacity": 120,
+    "toolLevel": 6,
+    "toolEfficiency": 8,
+    "tints": {
+        "glyph": "cc6600",
+        "texture": "cc6600"
+    },
+    "textures": [
+        "heavy",
+        "metal"
+    ],
+    "material": {
+        "items": [ "bobsoriginiumdream:blownback"]
+    },
+    "requiredTools": {
+        "hammer_dig": 2
+    },
+    "conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "bobsoriginiumdream"
+        }
+    ]
+}

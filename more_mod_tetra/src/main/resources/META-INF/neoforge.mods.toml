@@ -1,0 +1,42 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="LGPL-2.1"
+
+[[mods]]
+modId="more_mod_tetra"
+version="${version}"
+displayName="More Mod Tetra"
+authors="Inolia Zaicek"
+logoFile="pack.png"
+description='''More mod improvements synergies materials and tool modules!'''
+
+[[dependencies.more_mod_tetra]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.more_mod_tetra]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.more_mod_tetra]]
+modId="tetra"
+type="required"
+versionRange="[7.0.0,)"
+ordering="BEFORE"
+side="BOTH"
+
+[[dependencies.more_mod_tetra]]
+modId="curios"
+type="required"
+versionRange="[9.5.1,)"
+ordering="BEFORE"
+side="BOTH"
+
+[[mixins]]
+config="more_mod_tetra.mixins.json"

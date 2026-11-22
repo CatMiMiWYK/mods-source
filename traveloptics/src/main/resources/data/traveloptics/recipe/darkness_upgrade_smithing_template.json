@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ADA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "alexscavesup:dark_tatters"
+    },
+    "B": {
+      "item": "irons_spellbooks:arcane_ingot"
+    },
+    "C": {
+      "item": "minecraft:netherite_upgrade_smithing_template"
+    },
+    "D": {
+      "item": "alexscavesup:occult_gem"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "traveloptics:darkness_upgrade_smithing_template"
+  },
+  "show_notification": true
+}

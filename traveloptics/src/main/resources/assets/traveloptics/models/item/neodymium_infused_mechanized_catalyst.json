@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "traveloptics:item/neodymium_infused_mechanized_catalyst"
+  }
+}

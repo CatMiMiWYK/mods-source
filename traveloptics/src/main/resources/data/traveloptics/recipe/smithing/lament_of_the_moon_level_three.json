@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "traveloptics:catalytic_weapon_parts"
+  },
+  "base": {
+    "item": "traveloptics:lament_of_the_moon_level_two"
+  },
+  "addition": {
+    "item": "traveloptics:scale_of_ruined_reverie"
+  },
+  "result": {
+    "id": "traveloptics:lament_of_the_moon_level_three"
+  }
+}

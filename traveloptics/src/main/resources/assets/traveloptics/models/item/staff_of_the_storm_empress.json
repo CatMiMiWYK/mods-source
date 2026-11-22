@@ -1,0 +1,6 @@
+{
+  "parent": "traveloptics:displaysettings/staff_of_the_storm_empress_display",
+  "textures": {
+    "layer0": "traveloptics:item/staff_of_the_storm_empress"
+  }
+}

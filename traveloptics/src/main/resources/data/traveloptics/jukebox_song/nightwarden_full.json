@@ -1,0 +1,8 @@
+{
+  "comparator_output": 15,
+  "description": {
+    "translate": "item.traveloptics.music_disc_nightwarden.desc"
+  },
+  "length_in_seconds": 300.0,
+  "sound_event": "traveloptics:nightwarden_full"
+}

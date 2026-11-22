@@ -1,0 +1,46 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": {
+                    "raw": "Hope Unmade",
+                    "filtered": "Hope Unmade"
+                  },
+                  "author": "??????",
+                  "pages": [
+                    {
+                      "raw": {
+                        "text": "And eventually I did it.\n\nThe barrier shattered. And just for a second - I let myself believe I have won."
+                      }
+                    },
+                    {
+                      "raw": {
+                        "text": "\n\n\n\n\n\nBut I was wrong..."
+                      }
+                    },
+                    {
+                      "raw": {
+                        "text": "I think I cannot continue this journal anym......"
+                      }
+                    }
+                  ],
+                  "resolved": true,
+                  "generation": 0
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

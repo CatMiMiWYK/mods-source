@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "traveloptics:reversal",
+      "required": false
+    },
+    {
+      "id": "traveloptics:lingering_strain",
+      "required": false
+    },
+    {
+      "id": "traveloptics:zaevorath_magic",
+      "required": false
+    }
+  ]
+}

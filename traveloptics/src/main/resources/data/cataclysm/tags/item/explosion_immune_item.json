@@ -1,0 +1,397 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "traveloptics:tremor_core",
+      "required": false
+    },
+    {
+      "id": "traveloptics:abyssal_tentacle",
+      "required": false
+    },
+    {
+      "id": "traveloptics:desert_jewel_fragment",
+      "required": false
+    },
+    {
+      "id": "traveloptics:flame_tempered_handguard",
+      "required": false
+    },
+    {
+      "id": "traveloptics:kyrexi_claws",
+      "required": false
+    },
+    {
+      "id": "traveloptics:echo_winglet",
+      "required": false
+    },
+    {
+      "id": "traveloptics:flames_of_eldritch",
+      "required": false
+    },
+    {
+      "id": "traveloptics:flames_of_eldritch_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:flames_of_eldritch_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:flames_of_eldritch_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:abyssal_tidecaller",
+      "required": false
+    },
+    {
+      "id": "traveloptics:abyssal_tidecaller_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:abyssal_tidecaller_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:abyssal_tidecaller_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:scourge_of_the_sands",
+      "required": false
+    },
+    {
+      "id": "traveloptics:scourge_of_the_sands_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:scourge_of_the_sands_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:scourge_of_the_sands_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:voidstrike_reaper",
+      "required": false
+    },
+    {
+      "id": "traveloptics:voidstrike_reaper_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:voidstrike_reaper_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:voidstrike_reaper_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:cursed_wraithblade",
+      "required": false
+    },
+    {
+      "id": "traveloptics:cursed_wraithblade_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:cursed_wraithblade_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:cursed_wraithblade_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:thorns_of_oblivion",
+      "required": false
+    },
+    {
+      "id": "traveloptics:thorns_of_oblivion_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:thorns_of_oblivion_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:thorns_of_oblivion_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:harbingers_wrath",
+      "required": false
+    },
+    {
+      "id": "traveloptics:harbingers_wrath_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:harbingers_wrath_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:harbingers_wrath_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:last_glow",
+      "required": false
+    },
+    {
+      "id": "traveloptics:titanlord_scepter",
+      "required": false
+    },
+    {
+      "id": "traveloptics:titanlord_scepter_retro",
+      "required": false
+    },
+    {
+      "id": "traveloptics:titanlord_scepter_tectonic",
+      "required": false
+    },
+    {
+      "id": "traveloptics:tectonic_ingot",
+      "required": false
+    },
+    {
+      "id": "traveloptics:void_spellweave_ingot",
+      "required": false
+    },
+    {
+      "id": "traveloptics:hullbreaker_steel",
+      "required": false
+    },
+    {
+      "id": "traveloptics:dark_gem_of_the_living_void",
+      "required": false
+    },
+    {
+      "id": "traveloptics:plasma_power_cell",
+      "required": false
+    },
+    {
+      "id": "traveloptics:gauntlet_of_extinction",
+      "required": false
+    },
+    {
+      "id": "traveloptics:gauntlet_of_extinction_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:gauntlet_of_extinction_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:gauntlet_of_extinction_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:mechanized_wraithblade",
+      "required": false
+    },
+    {
+      "id": "traveloptics:mechanized_wraithblade_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:mechanized_wraithblade_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:mechanized_wraithblade_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_obliterator",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_obliterator_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_obliterator_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_obliterator_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:infernal_devastator",
+      "required": false
+    },
+    {
+      "id": "traveloptics:infernal_devastator_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:infernal_devastator_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:infernal_devastator_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:trident_of_the_eternal_maelstrom",
+      "required": false
+    },
+    {
+      "id": "traveloptics:trident_of_the_eternal_maelstrom_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:trident_of_the_eternal_maelstrom_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:trident_of_the_eternal_maelstrom_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:stellothorn",
+      "required": false
+    },
+    {
+      "id": "traveloptics:stellothorn_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:stellothorn_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:stellothorn_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:galenic_polarizer",
+      "required": false
+    },
+    {
+      "id": "traveloptics:galenic_polarizer_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:galenic_polarizer_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:galenic_polarizer_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:eye_of_nothingness",
+      "required": false
+    },
+    {
+      "id": "traveloptics:wand_of_final_light",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_diamantic_archive",
+      "required": false
+    },
+    {
+      "id": "traveloptics:mechanized_catalyst",
+      "required": false
+    },
+    {
+      "id": "traveloptics:neodymium_infused_mechanized_catalyst",
+      "required": false
+    },
+    {
+      "id": "traveloptics:cradle_of_will",
+      "required": false
+    },
+    {
+      "id": "traveloptics:reckoning_of_the_eternal_hunger",
+      "required": false
+    },
+    {
+      "id": "traveloptics:reckoning_of_the_eternal_hunger_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:reckoning_of_the_eternal_hunger_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:reckoning_of_the_eternal_hunger_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:lament_of_the_moon",
+      "required": false
+    },
+    {
+      "id": "traveloptics:lament_of_the_moon_level_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:lament_of_the_moon_level_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:lament_of_the_moon_level_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:painting_eldritch_mage",
+      "required": false
+    },
+    {
+      "id": "traveloptics:painting_moonless_night",
+      "required": false
+    },
+    {
+      "id": "traveloptics:eye_of_moonlight",
+      "required": false
+    },
+    {
+      "id": "traveloptics:catalytic_aqua_gel",
+      "required": false
+    },
+    {
+      "id": "traveloptics:catalytic_fire_gel",
+      "required": false
+    },
+    {
+      "id": "traveloptics:catalytic_nature_gel",
+      "required": false
+    },
+    {
+      "id": "traveloptics:dorsal_of_ruined_reverie",
+      "required": false
+    },
+    {
+      "id": "traveloptics:scale_of_ruined_reverie",
+      "required": false
+    },
+    {
+      "id": "traveloptics:waning_trilune_accord",
+      "required": false
+    },
+    {
+      "id": "traveloptics:withered_chlorosis_bracelet",
+      "required": false
+    },
+    {
+      "id": "traveloptics:catalytic_weapon_parts",
+      "required": false
+    },
+    {
+      "id": "traveloptics:necklace_of_trilune_accord",
+      "required": false
+    },
+    {
+      "id": "traveloptics:chlorosis_bracelet",
+      "required": false
+    }
+  ]
+}

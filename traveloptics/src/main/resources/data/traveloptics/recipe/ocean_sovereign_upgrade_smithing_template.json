@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "CDC",
+    "AEA"
+  ],
+  "key": {
+    "A": {
+      "item": "irons_spellbooks:arcane_ingot"
+    },
+    "B": {
+      "item": "alexscavesup:pearl"
+    },
+    "C": {
+      "item": "cataclysm:lacrima"
+    },
+    "D": {
+      "item": "minecraft:netherite_upgrade_smithing_template"
+    },
+    "E": {
+      "item": "traveloptics:hullbreaker_scales"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "traveloptics:ocean_sovereign_upgrade_smithing_template"
+  }
+}

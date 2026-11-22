@@ -1,0 +1,10 @@
+{
+  "type": "traveloptics:key_loot",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "cataclysm:entities/the_prowler"
+    }
+  ],
+  "key": "traveloptics:entities/the_prowler_additions_new"
+}

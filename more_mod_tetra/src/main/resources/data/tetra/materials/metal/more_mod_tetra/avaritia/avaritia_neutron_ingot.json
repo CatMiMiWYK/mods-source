@@ -1,0 +1,33 @@
+{
+    "key": "avaritia_neutron_ingot",
+    "category": "metal",
+    "primary": 20,
+    "secondary": 15,
+    "tertiary": 10,
+    "durability": 9000,
+    "integrityCost": 2,
+    "integrityGain": 10,
+    "magicCapacity": 500,
+    "toolLevel": "minecraft:netherite",
+    "toolEfficiency": 15,
+    "tints": {
+        "glyph": "000000",
+        "texture": "000000"
+    },
+    "textures": [
+        "heavy",
+        "metal"
+    ],
+    "material": {
+        "items": [ "avaritia:neutron_ingot" ]
+    },
+    "requiredTools": {
+        "hammer_dig": "minecraft:iron"
+    },
+    "conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "avaritia"
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.inolia_zaicek.more_mod_tetra.Mixins",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MMTEntityMixin",
+    "MMTProjectileMixin",
+    "Attributeslib.AttributeEventsMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

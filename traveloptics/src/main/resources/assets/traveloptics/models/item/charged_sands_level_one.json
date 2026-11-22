@@ -1,0 +1,6 @@
+{
+  "parent": "traveloptics:displaysettings/charged_sands_display",
+  "textures": {
+    "layer0": "traveloptics:item/charged_sands"
+  }
+}

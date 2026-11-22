@@ -1,0 +1,40 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "id": "traveloptics:elytra_jetpack_component"
+    },
+    "title": {
+      "translate": "advancements.traveloptics.jetpack_component.title"
+    },
+    "description": {
+      "translate": "advancements.traveloptics.jetpack_component.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "task"
+  },
+  "parent": "traveloptics:root",
+  "criteria": {
+    "get_component": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "traveloptics:elytra_jetpack_component"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "get_component"
+    ]
+  ],
+  "rewards": {
+    "experience": 50
+  }
+}

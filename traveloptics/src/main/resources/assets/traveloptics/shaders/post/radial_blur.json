@@ -1,0 +1,37 @@
+{
+  "targets": [ "swap" ],
+  "passes": [
+    {
+      "name": "traveloptics:radial_blur",
+      "intarget": "minecraft:main",
+      "outtarget": "swap",
+      "uniforms": [
+        {
+          "name": "Strength",
+          "values": [ 0.5 ]
+        },
+        {
+          "name": "EffectTime",
+          "values": [ 0.0 ]
+        },
+        {
+          "name": "CenterRadius",
+          "values": [ 0.15 ]
+        },
+        {
+          "name": "WaveSpeed",
+          "values": [ 0.4 ]
+        },
+        {
+          "name": "WaveCount",
+          "values": [ 3.0 ]
+        }
+      ]
+    },
+    {
+      "name": "blit",
+      "intarget": "swap",
+      "outtarget": "minecraft:main"
+    }
+  ]
+}

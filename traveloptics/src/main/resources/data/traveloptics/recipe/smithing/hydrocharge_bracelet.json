@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "alexscavesup:pearl"
+  },
+  "base": {
+    "item": "traveloptics:shattered_hydrocharge_bracelet"
+  },
+  "result": {
+    "id": "traveloptics:hydrocharge_bracelet"
+  },
+  "template": {
+    "item": "cataclysm:lacrima"
+  }
+}

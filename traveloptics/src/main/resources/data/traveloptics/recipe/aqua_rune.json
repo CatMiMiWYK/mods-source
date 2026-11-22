@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "alexscavesup:pearl"
+    },
+    "B": {
+      "item": "irons_spellbooks:blank_rune"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "traveloptics:aqua_rune"
+  },
+  "show_notification": true
+}

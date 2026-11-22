@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "traveloptics:deepling_mage_armor_robe",
+      "required": false
+    },
+    {
+      "id": "traveloptics:forlorn_harbinger_robe",
+      "required": false
+    },
+    {
+      "id": "traveloptics:primordial_crest_armor_chestplate",
+      "required": false
+    },
+    {
+      "id": "traveloptics:tectonic_crest_armor_chestplate",
+      "required": false
+    },
+    {
+      "id": "traveloptics:abyssal_hide_armor_robe",
+      "required": false
+    },
+    {
+      "id": "traveloptics:cursed_wraithguard_chestplate",
+      "required": false
+    },
+    {
+      "id": "traveloptics:mechanized_exoskeleton_chestplate",
+      "required": false
+    }
+  ]
+}

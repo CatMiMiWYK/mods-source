@@ -1,0 +1,35 @@
+{
+  "targets": [
+    "swap"
+  ],
+  "passes": [
+    {
+      "name": "traveloptics:parry_impact",
+      "intarget": "minecraft:main",
+      "outtarget": "swap",
+      "uniforms": [
+        {
+          "name": "Strength",
+          "values": [0.0]
+        },
+        {
+          "name": "Flash",
+          "values": [0.0]
+        },
+        {
+          "name": "Intensity",
+          "values": [1.0]
+        },
+        {
+          "name": "Progress",
+          "values": [0.0]
+        }
+      ]
+    },
+    {
+      "name": "blit",
+      "intarget": "swap",
+      "outtarget": "minecraft:main"
+    }
+  ]
+}

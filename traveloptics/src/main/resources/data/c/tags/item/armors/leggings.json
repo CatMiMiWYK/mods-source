@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "traveloptics:deepling_mage_armor_leggings",
+      "required": false
+    },
+    {
+      "id": "traveloptics:forlorn_harbinger_leggings",
+      "required": false
+    },
+    {
+      "id": "traveloptics:primordial_crest_armor_leggings",
+      "required": false
+    },
+    {
+      "id": "traveloptics:tectonic_crest_armor_leggings",
+      "required": false
+    },
+    {
+      "id": "traveloptics:abyssal_hide_armor_leggings",
+      "required": false
+    },
+    {
+      "id": "traveloptics:cursed_wraithguard_spectral_wrapping",
+      "required": false
+    },
+    {
+      "id": "traveloptics:mechanized_exoskeleton_leggings",
+      "required": false
+    }
+  ]
+}

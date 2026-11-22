@@ -1,0 +1,53 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "traveloptics:saelune_diary_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:saelune_diary_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:saelune_diary_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:saelune_diary_four",
+      "required": false
+    },
+    {
+      "id": "traveloptics:saelune_diary_five",
+      "required": false
+    },
+    {
+      "id": "traveloptics:saelune_diary_six",
+      "required": false
+    },
+    {
+      "id": "traveloptics:wrong_direction_one",
+      "required": false
+    },
+    {
+      "id": "traveloptics:wrong_direction_two",
+      "required": false
+    },
+    {
+      "id": "traveloptics:wrong_direction_three",
+      "required": false
+    },
+    {
+      "id": "traveloptics:wrong_direction_four",
+      "required": false
+    },
+    {
+      "id": "traveloptics:predetermined",
+      "required": false
+    },
+    {
+      "id": "traveloptics:devyns_last_entry",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "traveloptics:amulet_of_spectral_shift",
+      "required": false
+    },
+    {
+      "id": "traveloptics:energy_unbound_necklace",
+      "required": false
+    },
+    {
+      "id": "traveloptics:sigil_of_the_spider_sorcerer",
+      "required": false
+    },
+    {
+      "id": "traveloptics:collar_of_the_turning_tide",
+      "required": false
+    },
+    {
+      "id": "traveloptics:necklace_of_trilune_accord",
+      "required": false
+    }
+  ]
+}

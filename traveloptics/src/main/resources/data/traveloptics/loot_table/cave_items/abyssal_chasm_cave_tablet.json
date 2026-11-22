@@ -1,0 +1,23 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "alexscavesup:cave_tablet",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:custom_data": {
+                  "CaveBiome": "alexscavesup:abyssal_chasm"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

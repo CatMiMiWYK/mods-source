@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "traveloptics:catalytic_weapon_parts"
+  },
+  "base": {
+    "item": "traveloptics:reckoning_of_the_eternal_hunger"
+  },
+  "addition": {
+    "item": "traveloptics:dorsal_of_ruined_reverie"
+  },
+  "result": {
+    "id": "traveloptics:reckoning_of_the_eternal_hunger_level_one"
+  }
+}

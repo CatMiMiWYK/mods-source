@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "cataclysm:cursed_bow"
+  },
+  "base": {
+    "item": "traveloptics:charged_sands"
+  },
+  "result": {
+    "id": "traveloptics:charged_sands_level_one"
+  },
+  "template": {
+    "item": "cataclysm:essence_of_the_storm"
+  }
+}

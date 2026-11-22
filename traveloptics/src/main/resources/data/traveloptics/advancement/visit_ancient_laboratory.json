@@ -1,0 +1,36 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "id": "traveloptics:eye_of_moonlight"
+    },
+    "title": {
+      "translate": "advancements.traveloptics.visit_ancient_laboratory.title"
+    },
+    "description": {
+      "translate": "advancements.traveloptics.visit_ancient_laboratory.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "task"
+  },
+  "parent": "traveloptics:root",
+  "criteria": {
+    "ancient_laboratory": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "traveloptics:ancient_laboratory"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    }
+  }
+}

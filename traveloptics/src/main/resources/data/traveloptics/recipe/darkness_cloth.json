@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "alexscavesup:vesper_wing"
+    },
+    "B": {
+      "item": "irons_spellbooks:magic_cloth"
+    },
+    "C": {
+      "item": "alexscavesup:pure_darkness"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "traveloptics:darkness_cloth"
+  },
+  "show_notification": true
+}

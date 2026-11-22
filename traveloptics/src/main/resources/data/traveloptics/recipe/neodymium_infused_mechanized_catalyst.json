@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "BCD",
+    " E "
+  ],
+  "key": {
+    "A": {
+      "item": "alexscavesup:telecore"
+    },
+    "B": {
+      "item": "alexscavesup:scarlet_neodymium_ingot"
+    },
+    "C": {
+      "item": "traveloptics:mechanized_catalyst"
+    },
+    "D": {
+      "item": "alexscavesup:azure_neodymium_ingot"
+    },
+    "E": {
+      "item": "alexscavesup:metal_rebar"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "traveloptics:neodymium_infused_mechanized_catalyst"
+  },
+  "show_notification": true
+}

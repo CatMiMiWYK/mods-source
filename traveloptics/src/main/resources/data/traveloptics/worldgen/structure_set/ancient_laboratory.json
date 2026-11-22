@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "traveloptics:ancient_laboratory",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 1810573187,
+    "spacing": 40,
+    "separation": 20,
+    "type": "minecraft:random_spread"
+  }
+}

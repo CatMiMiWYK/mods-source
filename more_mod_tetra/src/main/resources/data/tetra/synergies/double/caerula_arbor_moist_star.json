@@ -1,0 +1,70 @@
+[
+    {
+        "modules": ["double/basic_axe"],
+        "moduleVariants": ["double_socket/caerula_arbor_moist_star"],
+        "visibilityKey": "double_socket/caerula_arbor_moist_star",
+        "tools": {
+            "axe_dig": 2
+        }
+    },
+    {
+        "modules": ["double/adze"],
+        "moduleVariants": ["double_socket/caerula_arbor_moist_star"],
+        "visibilityKey": "double_socket/caerula_arbor_moist_star",
+        "tools": {
+            "shovel_dig": 2
+        }
+    },
+    {
+        "modules": ["double/basic_pickaxe"],
+        "moduleVariants": ["double_socket/caerula_arbor_moist_star"],
+        "visibilityKey": "double_socket/caerula_arbor_moist_star",
+        "tools": {
+            "pickaxe_dig": 2
+        }
+    },
+    {
+        "modules": ["double/basic_hammer"],
+        "moduleVariants": ["double_socket/caerula_arbor_moist_star"],
+        "visibilityKey": "double_socket/caerula_arbor_moist_star",
+        "tools": {
+            "hammer_dig": 2
+        }
+    },
+    {
+        "modules": ["double/claw"],
+        "moduleVariants": ["double_socket/caerula_arbor_moist_star"],
+        "visibilityKey": "double_socket/caerula_arbor_moist_star",
+        "tools": {
+            "pry": 2
+        }
+    },
+    {
+        "modules": ["double/hoe"],
+        "moduleVariants": ["double_socket/caerula_arbor_moist_star"],
+        "visibilityKey": "double_socket/caerula_arbor_moist_star",
+        "tools": {
+            "hoe_dig": 2
+        }
+    },
+    {
+        "modules": ["double/more_mod_tetra/paxel"],
+        "moduleVariants": ["double_socket/caerula_arbor_moist_star"],
+        "visibilityKey": "double_socket/caerula_arbor_moist_star",
+        "tools": {
+            "axe_dig": 2,
+            "pickaxe_dig": 2,
+            "shovel_dig": 2
+        }
+    },
+    {
+        "modules": ["double/more_mod_tetra/paxel"],
+        "moduleVariants": ["double_double_socket/double_socket_nether_star"],
+        "visibilityKey": "double_double_socket/double_socket_nether_star",
+        "tools": {
+            "axe_dig": 2,
+            "pickaxe_dig": 2,
+            "shovel_dig": 2
+        }
+    }
+]

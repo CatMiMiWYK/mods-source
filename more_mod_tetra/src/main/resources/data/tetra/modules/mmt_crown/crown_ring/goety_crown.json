@@ -1,0 +1,59 @@
+{
+    
+    "type": "tetra:basic_major_module",
+    "slots": [ "mmt_crown/crown_ring" ],
+    "improvements": [],
+    "variants": [
+        {
+            "materials": ["tetra:bone/", "tetra:metal/", "tetra:stone/", "tetra:wood/", "tetra:gem/" ],
+            "key": "goety_crown/",
+            "effects": {
+                "more_mod_tetra:curios_materials_effect_invalidation": 1
+            },
+            "attributes": {
+                "goety_revelation:spell_power": 0.25,
+                "goety_revelation:spell_power_multiplier": 0.73,
+
+                "goety_revelation:spell_duration": 0.05,
+                "goety_revelation:spell_range": 0.05,
+                "goety_revelation:spell_radius": 0.05,
+
+                "**goety_revelation:spell_cooldown": 0.025,
+                "**goety_revelation:cast_duration": 0.025
+            },
+            "extract": {
+                "primaryAttributes": {
+                    "goety_revelation:spell_power": 0.05,
+                    "goety_revelation:spell_power_multiplier": 0.0075
+                },
+                "secondaryAttributes": {
+                    "goety_revelation:spell_duration": 0.05,
+                    "goety_revelation:spell_range": 0.05,
+                    "goety_revelation:spell_radius": 0.05
+                },
+                "tertiaryAttributes": {
+                    "**goety_revelation:spell_cooldown": 0.005,
+                    "**goety_revelation:cast_duration": 0.005
+                },
+                "glyph": {
+                    "textureX": 176,
+                    "textureY": 48
+                },
+                "integrity": 0,
+                "availableTextures": [ "" ],
+                "models": [
+                    {
+                        "location": "more_mod_tetra:item/module/mmt_crown/crown_ring/goety_crown"
+                    }
+                ]
+            },
+            "availableTextures": [ "" ],
+            "models": [
+                {
+                    "location": "more_mod_tetra:item/module/mmt_crown/crown_ring/base_goety_crown",
+                    "renderLayer": "high"
+                }
+            ]
+        }
+    ]
+}

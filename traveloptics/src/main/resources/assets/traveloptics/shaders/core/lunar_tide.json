@@ -1,0 +1,26 @@
+{
+  "blend": {
+    "func": "add",
+    "srcrgb": "srcalpha",
+    "dstrgb": "1-srcalpha"
+  },
+  "vertex": "traveloptics:passthrough",
+  "fragment": "traveloptics:lunar_tide",
+  "attributes": [ "Position", "UV0" ],
+  "samplers": [],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "Time", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "Aspect", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "Alpha", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "Exposure", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "Vignette", "type": "float", "count": 1, "values": [ 0.52 ] },
+    { "name": "Zoom", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "Pitch", "type": "float", "count": 1, "values": [ 0.34 ] },
+    { "name": "TideRate", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "CausticGain", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "Murk", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "Center", "type": "float", "count": 2, "values": [ 0.64, 0.30 ] }
+  ]
+}

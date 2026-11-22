@@ -1,0 +1,10 @@
+{
+  "type": "traveloptics:key_loot",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "alexscavesup:entities/magnetron"
+    }
+  ],
+  "key": "traveloptics:entities/magnetron_additions_new"
+}

@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "traveloptics:chronicles_of_the_firelord",
+      "required": false
+    },
+    {
+      "id": "traveloptics:tome_of_abyssal_flora",
+      "required": false
+    },
+    {
+      "id": "traveloptics:archive_of_abyssal_secrets",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_accused_codex",
+      "required": false
+    },
+    {
+      "id": "traveloptics:codex_of_the_crushing_depths",
+      "required": false
+    },
+    {
+      "id": "traveloptics:guide_to_watery_whispers",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_diamantic_archive",
+      "required": false
+    }
+  ]
+}

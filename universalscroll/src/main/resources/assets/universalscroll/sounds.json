@@ -1,0 +1,60 @@
+{
+  "voice.sakura_best": {
+    "subtitle": "subtitles.universalscroll.sakura_best",
+    "sounds": [
+      {
+        "name": "universalscroll:voice/sakura"
+      }
+    ]
+  },
+  "item.short_arc_blade.charge": {
+    "subtitle": "subtitles.universalscroll.blade_charge",
+    "sounds": [
+      {
+        "name": "universalscroll:voice/charge"
+      }
+    ]
+  },
+  "item.short_arc_blade.release": {
+    "subtitle": "subtitles.universalscroll.blade_release",
+    "sounds": [
+      {
+        "name": "universalscroll:voice/release"
+      }
+    ]
+  },
+  "item.saligia.draw": {
+    "subtitle": "subtitles.universalscroll.saligia_draw",
+    "sounds": [
+      {
+        "name": "universalscroll:voice/charge",
+        "pitch": 1.4
+      }
+    ]
+  },
+  "music.red_star": {
+    "subtitle": "subtitles.universalscroll.red_star_song",
+    "sounds": [
+      {
+        "name": "universalscroll:red_army/song",
+        "stream": true
+      }
+    ]
+  },
+  "voice.cyber_shades.greeting": {
+    "subtitle": "subtitles.universalscroll.cyber_shades_greeting",
+    "sounds": [
+      {
+        "name": "universalscroll:cyber_shades/greeting"
+      }
+    ]
+  },
+  "voice.cyber_shades.lines": {
+    "subtitle": "subtitles.universalscroll.cyber_shades_lines",
+    "sounds": [
+      {
+        "name": "universalscroll:cyber_shades/lines_full"
+      }
+    ]
+  }
+}

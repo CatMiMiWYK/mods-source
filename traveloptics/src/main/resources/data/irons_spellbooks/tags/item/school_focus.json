@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#traveloptics:aqua_focus",
+      "required": false
+    }
+  ]
+}

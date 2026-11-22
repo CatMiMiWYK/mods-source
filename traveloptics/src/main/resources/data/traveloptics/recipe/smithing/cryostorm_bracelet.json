@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "alexscavesup:pearl"
+  },
+  "base": {
+    "item": "traveloptics:frosted_cryostorm_bracelet"
+  },
+  "result": {
+    "id": "traveloptics:cryostorm_bracelet"
+  },
+  "template": {
+    "item": "irons_spellbooks:permafrost_shard"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "processors": [
+    {
+      "processor_type": "traveloptics:clear_foreign_liquids"
+    }
+  ]
+}

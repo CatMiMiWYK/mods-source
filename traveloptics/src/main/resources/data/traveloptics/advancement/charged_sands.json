@@ -1,0 +1,40 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "id": "traveloptics:charged_sands"
+    },
+    "title": {
+      "translate": "advancements.traveloptics.charged_sands.title"
+    },
+    "description": {
+      "translate": "advancements.traveloptics.charged_sands.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "challenge"
+  },
+  "parent": "traveloptics:root",
+  "criteria": {
+    "get_charged_sands": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "traveloptics:charged_sands"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "get_charged_sands"
+    ]
+  ],
+  "rewards": {
+    "experience": 200
+  }
+}

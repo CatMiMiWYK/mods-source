@@ -1,0 +1,38 @@
+{
+    "slots": [ "mmt_crown/crown_ring" ],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureX": 176,
+        "textureY": 48
+    },
+    "conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "wizard_terra_cuiros"
+        }
+    ],
+    "translation": {
+        "primaryAttributes": {
+            "wizard_terra_cuiros:gotey_potency_add": 1,
+            "wizard_terra_cuiros:gotey_potency_amplifier": 1
+        },
+        "secondaryAttributes": {
+            "wizard_terra_cuiros:gotey_cooldown": 1
+        },
+        "tertiaryAttributes": {
+            "wizard_terra_cuiros:gotey_castdown": 1
+        },
+        "durability": 1,
+        "integrity": 1,
+        "magicCapacity": 1
+    },
+    "outcomes": [
+        {
+            "materials": ["tetra:bone/", "tetra:metal/", "tetra:stone/", "tetra:wood/", "tetra:gem/" ],
+            "countFactor": 2,
+            "moduleKey": "mmt_crown/crown_ring/wtc_goety_crown",
+            "moduleVariant": "wtc_goety_crown/"
+        }
+    ]
+}

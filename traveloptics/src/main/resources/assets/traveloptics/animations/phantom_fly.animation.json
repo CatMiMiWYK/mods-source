@@ -1,0 +1,31 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"fly_loop": {
+			"loop": true,
+			"animation_length": 0.0833,
+			"bones": {
+				"wing": {
+					"rotation": {
+						"0.0": {
+							"vector": [17.5, 17.5, 0]
+						},
+						"0.0833": {
+							"vector": [0, 0, 0]
+						}
+					}
+				},
+				"wing2": {
+					"rotation": {
+						"0.0": {
+							"vector": [17.5, -17.5, 0]
+						},
+						"0.0833": {
+							"vector": [0, 0, 0]
+						}
+					}
+				}
+			}
+		}
+	}
+}

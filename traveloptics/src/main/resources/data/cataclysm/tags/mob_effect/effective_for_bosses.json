@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "traveloptics:aerial_collapse",
+      "required": false
+    },
+    {
+      "id": "traveloptics:nullflare_ice",
+      "required": false
+    },
+    {
+      "id": "traveloptics:nullflare_fire",
+      "required": false
+    },
+    {
+      "id": "traveloptics:wet",
+      "required": false
+    },
+    {
+      "id": "traveloptics:corroded",
+      "required": false
+    },
+    {
+      "id": "traveloptics:astral_path_reveal",
+      "required": false
+    }
+  ]
+}

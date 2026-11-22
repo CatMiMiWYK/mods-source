@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "traveloptics:abyssal_spellweave_ingot"
+  },
+  "base": {
+    "item": "traveloptics:abyssal_tidecaller_level_two"
+  },
+  "result": {
+    "id": "traveloptics:abyssal_tidecaller_level_three"
+  },
+  "template": {
+    "item": "traveloptics:abyssal_tentacle"
+  }
+}

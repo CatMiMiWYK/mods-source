@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "__comment": "all mobs that cannot be controlled with a totem of possession.",
+  "values": [
+    {
+      "id": "traveloptics:enraged_dead_king",
+      "required": false
+    },
+    {
+      "id": "traveloptics:the_nightwarden",
+      "required": false
+    },
+    {
+      "id": "traveloptics:snow_fox",
+      "required": false
+    },
+    {
+      "id": "traveloptics:fox_confluct_statue",
+      "required": false
+    },
+    {
+      "id": "traveloptics:zaevorath",
+      "required": false
+    }
+  ]
+}

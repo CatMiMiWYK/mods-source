@@ -1,0 +1,37 @@
+{
+    "key": "bobsoriginiumdream_evolutioncrazyshell",
+    "category": "ori_worm_skin",
+    "primary": 20.24,
+    "secondary": 5.8,
+    "tertiary": 5.9,
+    "durability": 2750,
+    "integrityCost": 2,
+    "integrityGain": 8,
+    "magicCapacity": 200,
+    "toolLevel": "minecraft:netherite",
+    "toolEfficiency": 8,
+    "tints": {
+        "glyph": "202020",
+        "texture": "202020"
+    },
+    "effects": {
+        "more_mod_tetra:wither_edge": 45,
+        "more_mod_tetra:wither_proficiency": 20
+    },
+    "textures": [
+        "heavy",
+        "metal"
+    ],
+    "material": {
+        "items": [ "bobsoriginiumdream:evolutioncrazyshell" ]
+    },
+    "requiredTools": {
+        "hammer_dig": 4
+    },
+    "conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "bobsoriginiumdream"
+        }
+    ]
+}

@@ -1,0 +1,38 @@
+{
+    
+    "slots": [ "mmt_ring/base_ring" ],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "wizard_terra_cuiros"
+        }
+    ],
+    "glyph": {
+        "textureX": 176,
+        "textureY": 48
+    },
+    "translation": {
+        "primaryEffects": {
+            "wizard_terra_cuiros:gotey_cooldown": 2
+        },
+        "secondaryEffects": {
+            "wizard_terra_cuiros:gotey_cooldown": 2
+        },
+        "tertiaryEffects": {
+            "wizard_terra_cuiros:gotey_cooldown": 1
+        },
+        "durability": 1,
+        "integrity": 1,
+        "magicCapacity": 1
+    },
+    "outcomes": [
+        {
+            "materials": ["tetra:bone/", "tetra:metal/", "tetra:stone/", "tetra:wood/", "tetra:gem/" ],
+            "countFactor": 1,
+            "moduleKey": "mmt_ring/base_ring/wtc_goety_cooldown_ring",
+            "moduleVariant": "wtc_goety_cooldown_ring/"
+        }
+    ]
+}

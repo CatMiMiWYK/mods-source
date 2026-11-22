@@ -1,0 +1,49 @@
+{
+    
+    "type": "tetra:basic_major_module",
+    "slots": [ "mmt_crown/crown_ring" ],
+    "improvements": [],
+    "variants": [
+        {
+            "materials": ["tetra:bone/", "tetra:metal/", "tetra:stone/", "tetra:wood/", "tetra:gem/" ],
+            "key": "king_crown/",
+            "effects": {
+                "more_mod_tetra:curios_materials_effect_invalidation": 1
+            },
+            "attributes": {
+                "**generic.attack_damage": 0.0125,
+                "**generic.armor": 0.0125,
+                "**generic.max_health": 0.0125,
+                "**generic.armor_toughness": 0.0125,
+                "**generic.attack_speed": 0.0125,
+                "**generic.movement_speed": 0.0125
+            },
+            "extract": {
+                "primaryAttributes": {
+                    "**generic.attack_damage": 0.0025,
+                    "**generic.armor": 0.0025
+                },
+                "secondaryAttributes": {
+                    "**generic.max_health": 0.005,
+                    "**generic.armor_toughness": 0.005,
+                    "**generic.movement_speed": -0.00125
+                },
+                "tertiaryAttributes": {
+                    "**generic.attack_speed": 0.0025,
+                    "**generic.movement_speed": 0.0025
+                },
+                "glyph": {
+                    "textureX": 176,
+                    "textureY": 48
+                },
+                "integrity": 0,
+                "availableTextures": [ "" ],
+                "models": [
+                    {
+                        "location": "more_mod_tetra:item/module/mmt_crown/crown_ring/king_crown"
+                    }
+                ]
+            }
+        }
+    ]
+}

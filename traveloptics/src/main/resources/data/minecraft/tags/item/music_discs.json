@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "traveloptics:music_disc_169",
+      "required": false
+    },
+    {
+      "id": "traveloptics:music_disc_nightwarden",
+      "required": false
+    }
+  ]
+}

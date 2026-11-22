@@ -1,0 +1,29 @@
+modLoader = "javafml"
+loaderVersion = "${loader_version_range}"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "forgottenher"
+version = "${version}"
+displayName = "忘不掉的那个她"
+authors = "Yiran"
+description = '''
+一块永远吃不腻的食物。
+99% 的概率，她会把所有坏情绪一次性还给你，还顺手把镜头拧上一分钟；
+0.01% 的概率，她把所有好的一切都留给你，永不消散；
+剩下 0.99%，什么都不会发生——就像现实里的大多数事情。
+'''
+
+[[dependencies.forgottenher]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.forgottenher]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "cataclysm:essence_of_the_storm"
+  },
+  "base": {
+    "item": "irons_spellbooks:netherite_mage_boots"
+  },
+  "result": {
+    "id": "traveloptics:riptide_sovereign_boots"
+  },
+  "template": {
+    "item": "traveloptics:ocean_sovereign_upgrade_smithing_template"
+  }
+}

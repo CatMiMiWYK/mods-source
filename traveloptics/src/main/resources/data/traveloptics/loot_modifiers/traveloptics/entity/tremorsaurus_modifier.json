@@ -1,0 +1,10 @@
+{
+  "type": "traveloptics:key_loot",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "alexscavesup:entities/tremorsaurus"
+    }
+  ],
+  "key": "traveloptics:entities/tremorsaurus_additions"
+}

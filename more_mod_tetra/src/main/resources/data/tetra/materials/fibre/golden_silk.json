@@ -1,0 +1,31 @@
+{
+    "key": "golden_silk",
+    "category": "fibre",
+    "primary": 2.2,
+    "secondary": 1.4,
+    "tertiary": 5,
+    "durability": 300,
+    "integrityCost": 1,
+    "integrityGain": 6,
+    "magicCapacity": 420,
+    "toolLevel": 0,
+    "toolEfficiency": 0,
+    "tints": {
+        "glyph": "gold_glyph",
+        "texture": "gold"
+    },
+    "textures": [
+        "shiny",
+        "metal",
+        "default"
+    ],
+    "material": {
+        "items": [ "more_mod_tetra:golden_silk" ]
+    },
+    "effects": {
+        "more_mod_tetra:mending": 1
+    },
+    "requiredTools": {
+        "cut": "minecraft:wood"
+    }
+}

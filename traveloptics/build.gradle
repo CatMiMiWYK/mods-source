@@ -1,0 +1,84 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.141'
+}
+
+version = "${mod_version}-${minecraft_version}"
+group = mod_group_id
+
+base {
+    archivesName = "${mod_id}-${minecraft_version}"
+}
+
+tasks.named('jar', Jar) {
+    archiveFileName = "${mod_id}-${minecraft_version}-${mod_version}.jar"
+    destinationDirectory = file('../../outputs')
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    mavenLocal()
+    maven { url = "https://maven.neoforged.net/releases" }
+    maven { url = "https://maven.parchmentmc.org/" }
+    maven { url = "https://maven.blamejared.com" }
+}
+
+configurations.matching { it.name == 'neoFormRuntimeExternalTools' }.configureEach {
+    transitive = false
+}
+
+configurations.configureEach {
+    resolutionStrategy {
+        force 'net.neoforged:accesstransformers:10.0.1'
+    }
+}
+
+neoForge {
+    version = project.neo_version
+
+    parchment {
+        mappingsVersion = project.parchment_mappings_version
+        minecraftVersion = project.parchment_minecraft_version
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+dependencies {
+    compileOnly files(
+            "libs/irons_spellbooks-1.21.1-3.16.3.jar",
+            "libs/cataclysm-1.21.1-3.33.jar",
+            "libs/alexscavesup-0.1.1.jar",
+            "libs/citadelup-0.1.9.jar",
+        "libs/lionfishapi-3.1.jar",
+            "libs/curios-neoforge-9.5.1+1.21.1.jar",
+            "libs/geckolib-neoforge-1.21.1-4.9.3.jar",
+            "libs/gtbcs_spell_lib-2.2.0-1.21.1.jar",
+            "libs/apothic_attributes-2.11.0.jar",
+            "libs/bettercombat-neoforge-2.0.4+1.21.1.jar"
+    )
+    compileOnly "mezz.jei:jei-1.21.1-neoforge:19.71.0.475"
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-Xmaxerrs', '8000', '-Xmaxwarns', '200']
+}
+
+processResources {
+    inputs.property 'version', project.version
+    inputs.property 'loader_version_range', project.loader_version_range
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand version: project.version,
+                loader_version_range: project.loader_version_range,
+                irons_version_range: project.irons_version_range,
+                cataclysm_version_range: project.cataclysm_version_range,
+                bettercombat_version_range: project.bettercombat_version_range,
+                spelllib_version_range: project.spelllib_version_range
+    }
+}

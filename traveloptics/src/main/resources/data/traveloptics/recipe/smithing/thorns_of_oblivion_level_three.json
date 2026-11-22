@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "traveloptics:verdant_spellweave_ingot"
+  },
+  "base": {
+    "item": "traveloptics:thorns_of_oblivion_level_two"
+  },
+  "result": {
+    "id": "traveloptics:thorns_of_oblivion_level_three"
+  },
+  "template": {
+    "item": "traveloptics:kyrexi_claws"
+  }
+}

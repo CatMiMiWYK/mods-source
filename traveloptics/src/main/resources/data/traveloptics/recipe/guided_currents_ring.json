@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ABB",
+    "B D",
+    "BD "
+  ],
+  "key": {
+    "A": {
+      "item": "alexscavesup:pearl"
+    },
+    "B": {
+      "item": "alexscavesup:bioluminesscence"
+    },
+    "D": {
+      "item": "irons_spellbooks:arcane_ingot"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "traveloptics:guided_currents_ring"
+  },
+  "show_notification": true
+}

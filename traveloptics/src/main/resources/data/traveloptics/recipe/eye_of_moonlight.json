@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " M ",
+    "BEP",
+    " T "
+  ],
+  "key": {
+    "M": {
+      "type": "neoforge:components",
+      "items": "alexscavesup:cave_map",
+      "strict": false,
+      "components": {
+        "minecraft:custom_data": {
+          "BiomeTargetResourceKey": "alexscavesup:toxic_caves"
+        }
+      }
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "B": {
+      "item": "minecraft:blaze_powder"
+    },
+    "P": {
+      "item": "alexscavesup:pearl"
+    },
+    "T": {
+      "item": "minecraft:poisonous_potato"
+    }
+  },
+  "result": {
+    "id": "traveloptics:eye_of_moonlight"
+  }
+}

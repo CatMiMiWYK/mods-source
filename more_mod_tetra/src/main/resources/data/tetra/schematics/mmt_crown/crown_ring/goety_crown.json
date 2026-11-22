@@ -1,0 +1,41 @@
+{
+    "slots": [ "mmt_crown/crown_ring" ],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureX": 176,
+        "textureY": 48
+    },
+    "conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "goety_revelation"
+        }
+    ],
+    "translation": {
+        "primaryAttributes": {
+            "goety_revelation:spell_power": 1,
+            "goety_revelation:spell_power_multiplier": 1
+        },
+        "secondaryAttributes": {
+            "goety_revelation:spell_duration": 1,
+            "goety_revelation:spell_range": 1,
+            "goety_revelation:spell_radius": 1
+        },
+        "tertiaryAttributes": {
+            "goety_revelation:spell_duration": 1,
+            "goety_revelation:cast_duration": 1
+        },
+        "durability": 1,
+        "integrity": 1,
+        "magicCapacity": 1
+    },
+    "outcomes": [
+        {
+            "materials": ["tetra:bone/", "tetra:metal/", "tetra:stone/", "tetra:wood/", "tetra:gem/" ],
+            "countFactor": 2,
+            "moduleKey": "mmt_crown/crown_ring/goety_crown",
+            "moduleVariant": "goety_crown/"
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "alexscavesup:pearl"
+  },
+  "base": {
+    "item": "traveloptics:withered_chlorosis_bracelet"
+  },
+  "result": {
+    "id": "traveloptics:chlorosis_bracelet"
+  },
+  "template": {
+    "item": "traveloptics:catalytic_nature_gel"
+  }
+}

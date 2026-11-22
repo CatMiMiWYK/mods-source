@@ -1,0 +1,40 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "id": "traveloptics:trident_of_the_eternal_maelstrom_level_three"
+    },
+    "title": {
+      "translate": "advancements.traveloptics.trident_of_the_eternal_maelstrom_mastery.title"
+    },
+    "description": {
+      "translate": "advancements.traveloptics.trident_of_the_eternal_maelstrom_mastery.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "challenge"
+  },
+  "parent": "traveloptics:trident_of_the_eternal_maelstrom",
+  "criteria": {
+    "max_eternal_trident": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "traveloptics:trident_of_the_eternal_maelstrom_level_three"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "max_eternal_trident"
+    ]
+  ],
+  "rewards": {
+    "experience": 300
+  }
+}

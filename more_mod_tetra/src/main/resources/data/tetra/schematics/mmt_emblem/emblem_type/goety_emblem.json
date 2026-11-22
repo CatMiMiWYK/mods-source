@@ -1,0 +1,29 @@
+{
+
+    "slots": [ "mmt_emblem/emblem_type" ],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureX": 176,
+        "textureY": 48
+    },
+    "translation": {
+        "durability": 1,
+        "integrity": 1,
+        "magicCapacity": 1
+    },
+    "conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "goety_revelation"
+        }
+    ],
+    "outcomes": [
+        {
+            "materials": ["tetra:bone/", "tetra:metal/", "tetra:stone/", "tetra:wood/", "tetra:gem/"],
+            "countFactor": 1,
+            "moduleKey": "mmt_emblem/emblem_type/goety_emblem",
+            "moduleVariant": "goety_emblem/"
+        }
+    ]
+}

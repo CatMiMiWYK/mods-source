@@ -1,0 +1,40 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "id": "traveloptics:infernal_devastator_level_three"
+    },
+    "title": {
+      "translate": "advancements.traveloptics.infernal_devastator_mastery.title"
+    },
+    "description": {
+      "translate": "advancements.traveloptics.infernal_devastator_mastery.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "challenge"
+  },
+  "parent": "traveloptics:infernal_devastator",
+  "criteria": {
+    "max_devastator": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "traveloptics:infernal_devastator_level_three"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "max_devastator"
+    ]
+  ],
+  "rewards": {
+    "experience": 350
+  }
+}

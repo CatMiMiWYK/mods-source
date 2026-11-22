@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "alexscavesup:amber_curiosity"
+    },
+    [
+      {
+        "item": "traveloptics:titanlord_scepter"
+      },
+      {
+        "item": "traveloptics:titanlord_scepter_tectonic"
+      }
+    ]
+  ],
+  "result": {
+    "id": "traveloptics:titanlord_scepter_retro"
+  }
+}

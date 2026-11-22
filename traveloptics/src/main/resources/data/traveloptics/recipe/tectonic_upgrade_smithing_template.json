@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "CDE",
+    "ABA"
+  ],
+  "key": {
+    "A": {
+      "item": "irons_spellbooks:arcane_ingot"
+    },
+    "B": {
+      "item": "alexscavesup:heavy_bone"
+    },
+    "C": {
+      "item": "alexscavesup:pewen_sap"
+    },
+    "E": {
+      "item": "alexscavesup:amber_curiosity"
+    },
+    "D": {
+      "item": "minecraft:netherite_upgrade_smithing_template"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "traveloptics:tectonic_upgrade_smithing_template"
+  },
+  "show_notification": true
+}

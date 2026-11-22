@@ -1,0 +1,40 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "id": "traveloptics:voidstrike_reaper_level_three"
+    },
+    "title": {
+      "translate": "advancements.traveloptics.voidstrike_reaper_mastery.title"
+    },
+    "description": {
+      "translate": "advancements.traveloptics.voidstrike_reaper_mastery.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "challenge"
+  },
+  "parent": "traveloptics:voidstrike_reaper",
+  "criteria": {
+    "max_voidstrike": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "traveloptics:voidstrike_reaper_level_three"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "max_voidstrike"
+    ]
+  ],
+  "rewards": {
+    "experience": 350
+  }
+}

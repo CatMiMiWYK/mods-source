@@ -1,0 +1,43 @@
+{
+    "key": "etherium_ingot",
+    "category": "metal",
+    "primary": 12.3,
+    "secondary": 5.9,
+    "tertiary": 4.2,
+    "durability": 5531,
+    "integrityCost": 2,
+    "integrityGain": 8,
+    "magicCapacity": 500,
+    "toolLevel": "minecraft:netherite",
+    "toolEfficiency": 9,
+    "tints": {
+        "glyph": "aaffff",
+        "texture": "00ffff"
+    },
+    "effects" : {
+        "more_mod_tetra:etherium_ingot_material": 20
+    },
+    "textures": [
+        "heavy",
+        "metal"
+    ],
+    "material": {
+        "items": [ "enigmaticlegacy:etherium_ingot" ]
+    },
+    "requiredTools": {
+        "hammer_dig": "minecraft:iron"
+    },
+    "conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "enigmaticlegacy"
+        }
+    ],
+    "contexts": {
+        "armor": {
+            "effects": {
+                "more_mod_tetra:etherium_protection": 10
+            }
+        }
+    }
+}

@@ -1,0 +1,67 @@
+{
+  "targets": [
+    "swap"
+  ],
+  "passes": [
+    {
+      "name": "traveloptics:impact_frame",
+      "intarget": "minecraft:main",
+      "outtarget": "swap",
+      "uniforms": [
+        {
+          "name": "Threshold",
+          "values": [0.5]
+        },
+        {
+          "name": "ThresholdLerp",
+          "values": [0.05]
+        },
+        {
+          "name": "ColorBleed",
+          "values": [0.0]
+        },
+        {
+          "name": "EffectMix",
+          "values": [1.0]
+        },
+        {
+          "name": "Aberration",
+          "values": [0.0]
+        },
+        {
+          "name": "Streak",
+          "values": [0.0]
+        },
+        {
+          "name": "HighlightR",
+          "values": [1.0]
+        },
+        {
+          "name": "HighlightG",
+          "values": [1.0]
+        },
+        {
+          "name": "HighlightB",
+          "values": [1.0]
+        },
+        {
+          "name": "ShadowR",
+          "values": [0.0]
+        },
+        {
+          "name": "ShadowG",
+          "values": [0.0]
+        },
+        {
+          "name": "ShadowB",
+          "values": [0.0]
+        }
+      ]
+    },
+    {
+      "name": "blit",
+      "intarget": "swap",
+      "outtarget": "minecraft:main"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "traveloptics:duskwood_bookshelf",
+      "required": false
+    },
+    {
+      "id": "traveloptics:obsidian_bookshelf",
+      "required": false
+    }
+  ]
+}

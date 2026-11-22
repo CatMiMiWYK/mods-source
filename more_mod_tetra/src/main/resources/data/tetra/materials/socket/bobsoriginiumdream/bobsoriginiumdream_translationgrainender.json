@@ -1,0 +1,45 @@
+{
+  "key": "bobsoriginiumdream_translationgrainender",
+  "hidden": false,
+  "category": "socket",
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 100,
+  "integrityCost": 1,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "toolLevel": 0,
+  "toolEfficiency": 0,
+  "tints": {
+    "glyph": "FF8000",
+    "texture": "FF8000"
+  },
+  "textures": [
+    "perk_glow_0",
+    "perk_sided_0"
+  ],
+  "material": {
+    "items": [
+      "bobsoriginiumdream:translationgrainender"
+    ]
+  },
+  "attributes": {
+    "tetra:draw_strength": 5,
+    "**generic.attack_damage": 0.05,
+    "**tetra:draw_damage": 0.05,
+    "**tetra:ability_damage": 0.05
+  },
+  "effects" : {
+    "janking": [5, 0],
+    "more_mod_tetra:enderference": 1,
+    "more_mod_tetra:dragon_breath_edge": 50,
+    "more_mod_tetra:dragon_breath_proficiency": 30
+  },
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bobsoriginiumdream"
+    }
+  ]
+}

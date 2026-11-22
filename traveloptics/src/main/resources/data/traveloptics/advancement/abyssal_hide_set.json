@@ -1,0 +1,55 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "id": "traveloptics:abyssal_hide_armor_robe"
+    },
+    "title": {
+      "translate": "advancements.traveloptics.full_set_abyssal_hide.title"
+    },
+    "description": {
+      "translate": "advancements.traveloptics.full_set_abyssal_hide.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "challenge"
+  },
+  "parent": "traveloptics:root",
+  "criteria": {
+    "abyssal_armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "traveloptics:abyssal_hide_armor_hat"
+            ]
+          },
+          {
+            "items": [
+              "traveloptics:abyssal_hide_armor_robe"
+            ]
+          },
+          {
+            "items": [
+              "traveloptics:abyssal_hide_armor_leggings"
+            ]
+          },
+          {
+            "items": [
+              "traveloptics:abyssal_hide_armor_boots"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "abyssal_armor"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

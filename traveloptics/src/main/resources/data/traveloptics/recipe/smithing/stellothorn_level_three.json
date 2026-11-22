@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "traveloptics:cradle_of_will"
+  },
+  "base": {
+    "item": "traveloptics:stellothorn_level_two"
+  },
+  "result": {
+    "id": "traveloptics:stellothorn_level_three"
+  },
+  "template": {
+    "item": "traveloptics:withered_excrucis"
+  }
+}

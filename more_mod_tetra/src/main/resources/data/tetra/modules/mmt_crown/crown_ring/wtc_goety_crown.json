@@ -1,0 +1,52 @@
+{
+    
+    "type": "tetra:basic_major_module",
+    "slots": [ "mmt_crown/crown_ring" ],
+    "improvements": [],
+    "variants": [
+        {
+            "materials": ["tetra:bone/", "tetra:metal/", "tetra:stone/", "tetra:wood/", "tetra:gem/" ],
+            "key": "wtc_goety_crown/",
+            "effects": {
+                "more_mod_tetra:curios_materials_effect_invalidation": 1
+            },
+            "attributes": {
+                "wizard_terra_cuiros:gotey_potency_add": 0.25,
+                "wizard_terra_cuiros:gotey_potency_amplifier": 0.73,
+
+                "**wizard_terra_cuiros:gotey_cooldown": 0.025,
+                "**wizard_terra_cuiros:gotey_castdown": 0.025
+            },
+            "extract": {
+                "primaryAttributes": {
+                    "wizard_terra_cuiros:gotey_potency_add": 0.05,
+                    "wizard_terra_cuiros:gotey_potency_amplifier": 0.0075
+                },
+                "secondaryAttributes": {
+                    "**wizard_terra_cuiros:gotey_cooldown": 0.005
+                },
+                "tertiaryAttributes": {
+                    "**wizard_terra_cuiros:gotey_castdown": 0.005
+                },
+                "glyph": {
+                    "textureX": 176,
+                    "textureY": 48
+                },
+                "integrity": 0,
+                "availableTextures": [ "" ],
+                "models": [
+                    {
+                        "location": "more_mod_tetra:item/module/mmt_crown/crown_ring/goety_crown"
+                    }
+                ]
+            },
+            "availableTextures": [ "" ],
+            "models": [
+                {
+                    "location": "more_mod_tetra:item/module/mmt_crown/crown_ring/base_goety_crown",
+                    "renderLayer": "high"
+                }
+            ]
+        }
+    ]
+}

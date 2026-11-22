@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.gametechbc.traveloptics.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "client.MouseMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8",
+  "mixins": [
+    "common.LivingEntityAccessor"
+  ]
+}

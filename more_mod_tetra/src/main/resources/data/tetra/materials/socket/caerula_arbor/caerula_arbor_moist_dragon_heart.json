@@ -1,0 +1,43 @@
+{
+  "key": "caerula_arbor_moist_dragon_heart",
+  "hidden": false,
+  "category": "socket",
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 5000,
+  "integrityCost": 1,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "toolLevel": 0,
+  "toolEfficiency": 0,
+  "tints": {
+    "glyph": "252D7D",
+    "texture": "252D7D"
+  },
+  "textures": [
+    "perk_glow_0",
+    "perk_sided_0"
+],
+  "material": {
+    "items": [
+      "caerula_arbor:moist_dragon_heart"
+    ]
+  },
+  "attributes": {
+    "**generic.attack_speed": 0.25,
+    "**generic.attack_damage": 0.25,
+    "**tetra:draw_speed": -0.25,
+    "**tetra:draw_strength": 0.25
+  },
+  "effects" : {
+    "criticalStrike": [15, 3],
+    "more_mod_tetra:sanity_hurt": 15
+  },
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "caerula_arbor"
+    }
+  ]
+}

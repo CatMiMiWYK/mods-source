@@ -1,0 +1,40 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "id": "traveloptics:charged_sands_level_three"
+    },
+    "title": {
+      "translate": "advancements.traveloptics.charged_sands_mastery.title"
+    },
+    "description": {
+      "translate": "advancements.traveloptics.charged_sands_mastery.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "challenge"
+  },
+  "parent": "traveloptics:charged_sands",
+  "criteria": {
+    "max_charged_sands": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "traveloptics:charged_sands_level_three"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "max_charged_sands"
+    ]
+  ],
+  "rewards": {
+    "experience": 500
+  }
+}

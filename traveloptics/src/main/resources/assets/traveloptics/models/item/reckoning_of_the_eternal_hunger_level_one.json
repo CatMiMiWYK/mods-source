@@ -1,0 +1,6 @@
+{
+  "parent": "traveloptics:displaysettings/reckoning_of_the_eternal_hunger_display",
+  "textures": {
+    "layer0": "traveloptics:item/reckoning_of_the_eternal_hunger"
+  }
+}

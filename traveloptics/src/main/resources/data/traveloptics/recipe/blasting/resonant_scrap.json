@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "traveloptics:echo_curio"
+  },
+  "result": {
+    "id": "traveloptics:resonant_scrap"
+  },
+  "experience": 15,
+  "cookingtime": 400
+}

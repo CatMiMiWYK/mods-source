@@ -1,0 +1,41 @@
+{
+    
+    "type": "tetra:basic_major_module",
+    "slots": [ "mmt_glove/base_glove" ],
+    "improvements": [],
+    "variants": [
+        {
+            "materials": ["tetra:bone/", "tetra:metal/", "tetra:stone/", "tetra:wood/", "tetra:gem/","tetra:skin/","tetra:fibre/","tetra:fabric/" ],
+            "key": "goety_glove/",
+            "effects": {
+                "more_mod_tetra:curios_materials_effect_invalidation": 1
+            },
+            "extract": {
+                "primaryAttributes": {
+                    "goety_revelation:spell_range": 0.025,
+                    "goety_revelation:spell_radius": 0.025
+                },
+                "tertiaryAttributes": {
+                    "goety_revelation:spell_range": 0.075,
+                    "goety_revelation:spell_radius": 0.075
+                },
+                "secondaryAttributes": {
+                    "**generic.attack_speed": -0.01,
+                    "goety_revelation:spell_range": 0.05,
+                    "goety_revelation:spell_radius": 0.05
+                },
+                "glyph": {
+                    "textureX": 176,
+                    "textureY": 48
+                },
+                "integrity": 0,
+                "availableTextures": [ "" ],
+                "models": [
+                    {
+                        "location": "more_mod_tetra:item/module/mmt_glove/base_glove/goety_glove"
+                    }
+                ]
+            }
+        }
+    ]
+}

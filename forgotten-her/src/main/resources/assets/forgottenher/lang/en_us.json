@@ -1,0 +1,7 @@
+{
+  "item.forgottenher.forgotten_her": "The One You Can't Forget",
+  "itemGroup.forgottenher": "The One You Can't Forget",
+  "effect.forgottenher.vertigo": "Vertigo",
+  "tooltip.forgottenher.forgotten_her.1": "A gamble: 99% chance for every harmful effect plus 60 seconds of spinning vision, 0.01% chance for every beneficial effect, forever.",
+  "tooltip.forgottenher.forgotten_her.2": "The remaining 0.99%: nothing happens at all."
+}

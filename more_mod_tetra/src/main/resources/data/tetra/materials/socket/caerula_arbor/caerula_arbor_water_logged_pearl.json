@@ -1,0 +1,32 @@
+{
+    "key": "caerula_arbor_water_logged_pearl",
+    "category": "socket",
+    "primary": 0,
+    "secondary": 0,
+    "tertiary": 0,
+    "durability": 50,
+    "integrityCost": 1,
+    "integrityGain": 0,
+    "magicCapacity": 0,
+    "toolLevel": 0,
+    "toolEfficiency": 0,
+    "effects": {
+        "janking": [5, 0],
+        "more_mod_tetra:sanity_hurt": 1
+    },
+    "tints": {
+        "glyph": "0080FF",
+        "texture": "0080FF"
+    },
+    "textures": ["default"],
+    "experienceCost": 2,
+    "material": {
+        "items": ["caerula_arbor:water_logged_pearl"]
+    },
+    "conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "caerula_arbor"
+        }
+    ]
+}

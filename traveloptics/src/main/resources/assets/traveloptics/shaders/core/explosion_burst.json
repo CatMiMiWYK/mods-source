@@ -1,0 +1,23 @@
+{
+  "vertex": "traveloptics:explosion_burst",
+  "fragment": "traveloptics:explosion_burst",
+  "attributes": [ "Position", "UV0" ],
+  "samplers": [
+    { "name": "SceneSampler" },
+    { "name": "DepthSampler" }
+  ],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "ScreenSize", "type": "float", "count": 2, "values": [ 1.0, 1.0 ] },
+    { "name": "NearFar", "type": "float", "count": 2, "values": [ 0.05, 1000.0 ] },
+    { "name": "Progress", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "FlashProgress", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "Seed", "type": "float", "count": 1, "values": [ 0.0 ] },
+    { "name": "Extent", "type": "float", "count": 1, "values": [ 0.625 ] },
+    { "name": "FlashExtent", "type": "float", "count": 1, "values": [ 0.625 ] },
+    { "name": "FlashStrength", "type": "float", "count": 1, "values": [ 1.0 ] },
+    { "name": "Color", "type": "float", "count": 3, "values": [ 1.0, 1.0, 1.0 ] },
+    { "name": "FlashColor", "type": "float", "count": 3, "values": [ 1.0, 1.0, 1.0 ] }
+  ]
+}

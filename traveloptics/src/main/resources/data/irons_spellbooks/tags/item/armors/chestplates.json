@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alexscavesup:hazmat_chestplate",
+      "required": false
+    }
+  ]
+}

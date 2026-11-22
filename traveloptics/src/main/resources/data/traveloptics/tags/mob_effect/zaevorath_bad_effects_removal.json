@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "__comment": "Zaev clears status effects",
+  "values": [
+    {
+      "id": "irons_spellbooks:evasion",
+      "required": false
+    },
+    {
+      "id": "traveloptics:flames_reborn",
+      "required": false
+    },
+    {
+      "id": "traveloptics:floodgate",
+      "required": false
+    }
+  ]
+}

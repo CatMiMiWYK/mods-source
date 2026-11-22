@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "cataclysm:ignitium_ingot"
+  },
+  "base": {
+    "item": "traveloptics:flames_of_eldritch_level_two"
+  },
+  "result": {
+    "id": "traveloptics:flames_of_eldritch_level_three"
+  },
+  "template": {
+    "item": "traveloptics:flame_tempered_handguard"
+  }
+}

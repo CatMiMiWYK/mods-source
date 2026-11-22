@@ -1,0 +1,21 @@
+[
+    {
+        "modules": [
+            "sword/more_mod_tetra/eidolon/mmt_eidolon_reaper_scythe",
+            "sword/more_mod_tetra/eidolon/mmt_eidolon_reaper_scythe_fuller"
+        ],
+        "attributes": {
+            "generic.attack_damage": 1,
+            "**generic.attack_speed": 0.1
+        },
+        "effects": {
+            "more_mod_tetra:soul_shard": 1
+        },
+        "conditions": [
+            {
+                "type": "neoforge:mod_loaded",
+                "modid": "eidolon"
+            }
+        ]
+    }
+]

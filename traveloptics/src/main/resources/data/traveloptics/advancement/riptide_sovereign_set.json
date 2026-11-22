@@ -1,0 +1,55 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "id": "traveloptics:riptide_sovereign_fincloak"
+    },
+    "title": {
+      "translate": "advancements.traveloptics.full_set_riptide_sovereign.title"
+    },
+    "description": {
+      "translate": "advancements.traveloptics.full_set_riptide_sovereign.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "challenge"
+  },
+  "parent": "traveloptics:root",
+  "criteria": {
+    "riptide_armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "traveloptics:riptide_sovereign_hat"
+            ]
+          },
+          {
+            "items": [
+              "traveloptics:riptide_sovereign_fincloak"
+            ]
+          },
+          {
+            "items": [
+              "traveloptics:riptide_sovereign_leggings"
+            ]
+          },
+          {
+            "items": [
+              "traveloptics:riptide_sovereign_boots"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "riptide_armor"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

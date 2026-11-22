@@ -1,0 +1,40 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "id": "traveloptics:reckoning_of_the_eternal_hunger"
+    },
+    "title": {
+      "translate": "advancements.traveloptics.reckoning_of_the_eternal_hunger.title"
+    },
+    "description": {
+      "translate": "advancements.traveloptics.reckoning_of_the_eternal_hunger.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "goal"
+  },
+  "parent": "traveloptics:slay_zaevorath",
+  "criteria": {
+    "get_reckoning_of_the_eternal_hunger": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "traveloptics:reckoning_of_the_eternal_hunger"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "get_reckoning_of_the_eternal_hunger"
+    ]
+  ],
+  "rewards": {
+    "experience": 150
+  }
+}

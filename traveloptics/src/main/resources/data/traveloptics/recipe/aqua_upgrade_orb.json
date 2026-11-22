@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "traveloptics:aqua_rune"
+    },
+    "B": {
+      "item": "irons_spellbooks:upgrade_orb"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "traveloptics:aqua_upgrade_orb"
+  },
+  "show_notification": true
+}

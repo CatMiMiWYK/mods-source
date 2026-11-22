@@ -1,0 +1,40 @@
+{
+  "display": {
+    "hidden": false,
+    "icon": {
+      "id": "traveloptics:lament_of_the_moon"
+    },
+    "title": {
+      "translate": "advancements.traveloptics.lament_of_the_moon.title"
+    },
+    "description": {
+      "translate": "advancements.traveloptics.lament_of_the_moon.description"
+    },
+    "announce_to_chat": true,
+    "show_toast": true,
+    "frame": "goal"
+  },
+  "parent": "traveloptics:slay_zaevorath",
+  "criteria": {
+    "get_lament_of_the_moon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "traveloptics:lament_of_the_moon"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "get_lament_of_the_moon"
+    ]
+  ],
+  "rewards": {
+    "experience": 150
+  }
+}
