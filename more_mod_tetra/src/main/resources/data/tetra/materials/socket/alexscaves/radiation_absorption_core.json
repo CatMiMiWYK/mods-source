@@ -25,10 +25,10 @@
   "effects" : {
     "more_mod_tetra:radiation_absorption": 1
   },
-  "conditions": [
+  "neoforge:conditions": [
     {
       "type": "neoforge:mod_loaded",
-      "modid": "alexscaves"
+      "modid": "alexscavesup"
     }
   ]
 }

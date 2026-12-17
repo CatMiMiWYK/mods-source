@@ -20,15 +20,15 @@
     "perk_sided_0"
 ],
   "material": {
-    "items": [ "alexscaves:fissile_core" ]
+    "items": [ "alexscavesup:fissile_core" ]
   },
   "effects" : {
     "more_mod_tetra:radiation_core": 1
   },
-  "conditions": [
+  "neoforge:conditions": [
     {
       "type": "neoforge:mod_loaded",
-      "modid": "alexscaves"
+      "modid": "alexscavesup"
     }
   ]
 }

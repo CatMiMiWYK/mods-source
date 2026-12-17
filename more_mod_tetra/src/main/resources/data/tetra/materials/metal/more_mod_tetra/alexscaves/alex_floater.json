@@ -22,15 +22,15 @@
         "metal"
     ],
     "material": {
-        "items": [ "alexscaves:floater" ]
+        "items": [ "alexscavesup:floater" ]
     },
     "requiredTools": {
         "hammer_dig": "minecraft:iron"
     },
-    "conditions": [
+    "neoforge:conditions": [
         {
             "type": "neoforge:mod_loaded",
-            "modid": "alexscaves"
+            "modid": "alexscavesup"
         }
     ]
 }

@@ -18,15 +18,15 @@
         "default"
     ],
     "material": {
-        "items": [ "alexscaves:licoroot_vine" ]
+        "items": [ "alexscavesup:licoroot_vine" ]
     },
     "requiredTools": {
         "cut": "minecraft:stone"
     },
-    "conditions": [
+    "neoforge:conditions": [
         {
             "type": "neoforge:mod_loaded",
-            "modid": "alexscaves"
+            "modid": "alexscavesup"
         }
     ]
 }

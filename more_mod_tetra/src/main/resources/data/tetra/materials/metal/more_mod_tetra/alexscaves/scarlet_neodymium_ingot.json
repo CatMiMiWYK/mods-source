@@ -23,15 +23,15 @@
         "metal"
     ],
     "material": {
-        "items": [ "alexscaves:scarlet_neodymium_ingot" ]
+        "items": [ "alexscavesup:scarlet_neodymium_ingot" ]
     },
     "requiredTools": {
         "hammer_dig": "minecraft:iron"
     },
-    "conditions": [
+    "neoforge:conditions": [
         {
             "type": "neoforge:mod_loaded",
-            "modid": "alexscaves"
+            "modid": "alexscavesup"
         }
     ]
 }
