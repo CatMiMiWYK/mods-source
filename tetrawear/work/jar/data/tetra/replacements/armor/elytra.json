@@ -1,0 +1,12 @@
+[
+    {
+        "predicate": {
+            "items": [ "minecraft:elytra" ]
+        },
+        "item": "tetrawear:modular_chest",
+        "modules": {
+            "chest/inner": ["armor/chest/harness", "harness/makeshift"],
+            "chest/outer": ["armor/chest/elytra", "elytra/elytra"]
+        }
+    }
+]

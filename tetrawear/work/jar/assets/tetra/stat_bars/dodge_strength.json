@@ -1,0 +1,55 @@
+{
+    "type": "tetra:default",
+    "key": "tetra.stats.dodge_strength",
+    "contexts": [ "tetra:workbench", "tetra:holosphere" ],
+    "min": -100,
+    "max": 100,
+    "split": true,
+    "stat": {
+        "type": "tetra:multiply",
+        "stats": [
+            {
+                "type": "tetra:sum",
+                "stats": [
+                    {
+                        "type": "tetra:attribute",
+                        "attribute": "tetrawear:dodge_strength"
+                    }
+                ],
+                "offset": -1
+            }
+        ],
+        "factor": 100
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "percentage_signed",
+        "diff_format": "percentage"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.dodge_strength.tooltip",
+        "stats": [
+            {
+                "type": "tetra:multiply",
+                "stats": [
+                    {
+                        "type": "tetra:sum",
+                        "stats": [
+                            {
+                                "type": "tetra:attribute",
+                                "attribute": "tetrawear:dodge_strength"
+                            }
+                        ],
+                        "offset": -1
+                    }
+                ],
+                "factor": 100
+            }
+        ],
+        "formatters": [
+            { "type": "tetra:basic", "format": "percentage_signed" }
+        ]
+    },
+    "generateSorter": true
+}

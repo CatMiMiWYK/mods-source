@@ -1,0 +1,13 @@
+[
+    {
+        "improvement": "heavy_legplates/adjustable",
+        "key": "heavy_legplates/adjustable",
+        "steps": 10,
+        "properties": {
+            "attributes": {
+                "**forge:swim_speed": -0.03,
+                "**tetrawear:dodge_strength": 0.03
+            }
+        }
+    }
+]

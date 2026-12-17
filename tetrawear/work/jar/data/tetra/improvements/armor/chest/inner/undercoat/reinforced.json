@@ -1,0 +1,12 @@
+[
+    {
+        "materials": [ "tetra:fibre/" ],
+        "key": "undercoat/reinforced/",
+        "level": 0,
+        "group": "reinforced",
+        "extract": {
+            "integrity": 0.45,
+            "durability": 0.1
+        }
+    }
+]

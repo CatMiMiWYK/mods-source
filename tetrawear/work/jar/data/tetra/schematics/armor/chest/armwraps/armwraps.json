@@ -1,0 +1,38 @@
+{
+    "replace": true,
+    "slots": [ "chest/arms" ],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 128,
+        "textureY": 16
+    },
+    "translation": {
+        "primaryAttributes": {
+            "tetrawear:energy_armor": 2,
+            "tetrawear:energy_toughness": 2
+        },
+        "secondaryAttributes": {
+            "**tetrawear:energy_harvest_cost": 1,
+            "**tetrawear:energy_attack_cost": 1,
+            "tetrawear:energy_toughness": 2
+        },
+        "tertiaryAttributes": {
+            "**tetrawear:energy_harvest_cost": 1,
+            "**tetrawear:energy_attack_cost": 1,
+            "**tetrawear:energy_item_use_cost": 1
+        },
+        "durability": 1,
+        "integrity": -3,
+        "magicCapacity": 3
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:fabric/", "tetra:skin/", "tetra:fibre/" ],
+            "countFactor": 2,
+            "moduleKey": "armor/chest/armwraps",
+            "moduleVariant": "armwraps/"
+        }
+    ]
+}

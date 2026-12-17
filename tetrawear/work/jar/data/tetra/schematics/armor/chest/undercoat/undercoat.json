@@ -1,0 +1,159 @@
+{
+    "replace": true,
+    "slots": [ "chest/inner" ],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 176,
+        "textureY": 16
+    },
+    "translation": {
+        "integrity": 3,
+        "magicCapacity": 3
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:fabric/", "tetra:misc/forged_mesh" ],
+            "countFactor": 2,
+            "moduleKey": "armor/chest/undercoat",
+            "moduleVariant": "undercoat/"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:white_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/undercoat",
+            "moduleVariant": "undercoat/white_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:light_gray_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/undercoat",
+            "moduleVariant": "undercoat/light_gray_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:gray_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/undercoat",
+            "moduleVariant": "undercoat/gray_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:black_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/undercoat",
+            "moduleVariant": "undercoat/black_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:brown_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/undercoat",
+            "moduleVariant": "undercoat/brown_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:red_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/undercoat",
+            "moduleVariant": "undercoat/red_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:orange_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/undercoat",
+            "moduleVariant": "undercoat/orange_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:yellow_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/undercoat",
+            "moduleVariant": "undercoat/yellow_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:lime_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/undercoat",
+            "moduleVariant": "undercoat/lime_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:green_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/undercoat",
+            "moduleVariant": "undercoat/green_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:cyan_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/undercoat",
+            "moduleVariant": "undercoat/cyan_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:light_blue_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/undercoat",
+            "moduleVariant": "undercoat/light_blue_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:blue_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/undercoat",
+            "moduleVariant": "undercoat/blue_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:purple_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/undercoat",
+            "moduleVariant": "undercoat/purple_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:magenta_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/undercoat",
+            "moduleVariant": "undercoat/magenta_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:pink_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/undercoat",
+            "moduleVariant": "undercoat/pink_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:wandering_trader_spawn_egg" ]
+            },
+            "moduleKey": "armor/chest/undercoat",
+            "moduleVariant": "undercoat/trader_carpet"
+        }
+    ]
+}
+

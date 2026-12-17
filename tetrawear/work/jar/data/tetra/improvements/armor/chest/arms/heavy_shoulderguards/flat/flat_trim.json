@@ -1,0 +1,32 @@
+[
+    {
+        "materials": [ "tetra:metal/", "tetra:gem/", "tetra:scale/" ],
+        "key": "heavy_shoulderguards/trim/",
+        "group": "trim",
+        "level": 0,
+        "extract": {
+            "durability": 0.1,
+            "availableTextures": [ "trim" ],
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/heavy_shoulderguards/flat_"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:heavy_shoulderguards/body_plate_trim",
+                    "texture": "tetrawear:model/module/chest/arms/heavy_shoulderguards/spaulders_plate_"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:heavy_shoulderguards/left_plate_trim",
+                    "texture": "tetrawear:model/module/chest/arms/heavy_shoulderguards/spaulders_plate_"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:heavy_shoulderguards/right_plate_trim",
+                    "texture": "tetrawear:model/module/chest/arms/heavy_shoulderguards/spaulders_plate_"
+                }
+            ]
+        }
+    }
+]

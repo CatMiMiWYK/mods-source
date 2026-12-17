@@ -1,0 +1,78 @@
+[
+    {
+        "predicate": {
+            "items": [ "minecraft:leather_helmet" ]
+        },
+        "item": "tetrawear:modular_helmet",
+        "modules": {
+            "helmet/lining": ["armor/helmet/standard_lining", "helmet/standard_lining/makeshift"],
+            "helmet/cover": ["armor/helmet/cap", "cap/leather"]
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:chainmail_helmet" ]
+        },
+        "item": "tetrawear:modular_helmet",
+        "modules": {
+            "helmet/lining": ["armor/helmet/standard_lining", "helmet/standard_lining/makeshift"],
+            "helmet/cover": ["armor/helmet/mail_coif", "mail_coif/iron"]
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:golden_helmet" ]
+        },
+        "item": "tetrawear:modular_helmet",
+        "modules": {
+            "helmet/lining": ["armor/helmet/standard_lining", "helmet/standard_lining/makeshift"],
+            "helmet/cover": ["armor/helmet/sallet", "sallet/gold"]
+        },
+        "improvements": {
+            "helmet/cover:dazzling": 0
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:iron_helmet" ]
+        },
+        "item": "tetrawear:modular_helmet",
+        "modules": {
+            "helmet/lining": ["armor/helmet/standard_lining", "helmet/standard_lining/makeshift"],
+            "helmet/cover": ["armor/helmet/sallet", "sallet/iron"]
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:diamond_helmet" ]
+        },
+        "item": "tetrawear:modular_helmet",
+        "modules": {
+            "helmet/lining": ["armor/helmet/standard_lining", "helmet/standard_lining/makeshift"],
+            "helmet/cover": ["armor/helmet/sallet", "sallet/diamond"]
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:netherite_helmet" ]
+        },
+        "item": "tetrawear:modular_helmet",
+        "modules": {
+            "helmet/lining": ["armor/helmet/standard_lining", "helmet/standard_lining/makeshift"],
+            "helmet/cover": ["armor/helmet/sallet", "sallet/netherite"]
+        },
+        "improvements": {
+            "helmet/cover:unyielding": 0
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:turtle_helmet" ]
+        },
+        "item": "tetrawear:modular_helmet",
+        "modules": {
+            "helmet/lining": ["armor/helmet/standard_lining", "helmet/standard_lining/makeshift"],
+            "helmet/cover": ["armor/helmet/diving_cap", "diving_cap/turtle_scute"]
+        }
+    }
+]

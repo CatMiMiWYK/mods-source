@@ -1,0 +1,46 @@
+{
+    "type": "tetra:default",
+    "key": "tetra.stats.agility",
+    "contexts": [ "tetra:workbench" ],
+    "min": -20,
+    "max": 20,
+    "stat": {
+        "type": "tetra:and",
+        "stats": [
+            {
+                "type": "tetra:attribute",
+                "attribute": "tetrawear:agility",
+                "ignoreBase": true
+            },
+            {
+                "type": "tetra:is_item",
+                "items": [
+                    "tetrawear:modular_helmet",
+                    "tetrawear:modular_chest",
+                    "tetrawear:modular_leggings",
+                    "tetrawear:modular_boots"
+                ]
+            }
+        ]
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "single_decimal",
+        "diff_format": "single_decimal"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.agility.tooltip",
+        "stats": [
+            {
+                "type": "tetra:attribute",
+                "attribute": "tetrawear:agility",
+                "ignoreBase": true
+            }
+        ],
+        "formatters": [
+            { "type": "tetra:basic", "format": "single_decimal" }
+        ]
+    }
+}
+

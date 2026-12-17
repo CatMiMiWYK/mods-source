@@ -1,0 +1,53 @@
+{
+    "parent": "body",
+    "parts": [
+        {
+            "offset": [ -9.2, 0.8000000000000007, 0 ],
+            "origin": [ -4, 0, -2.5 ],
+            "dimensions": [ 4, 2, 5 ],
+            "rotation": [ 0, 0, -77.5 ],
+            "uv": [ 2, 17 ],
+            "mirror": false
+        },
+        {
+            "offset": [ -7.2, -1.3000000000000007, 0 ],
+            "origin": [ -4.999999999999999, 0, -3 ],
+            "dimensions": [ 4.999999999999999, 2, 6 ],
+            "rotation": [ 0, 0, -45 ],
+            "uv": [ 1, 9 ],
+            "mirror": false
+        },
+        {
+            "offset": [ -3.5, -2, -3.5 ],
+            "origin": [ -6, 0, 0 ],
+            "dimensions": [ 6, 2, 7 ],
+            "rotation": [ 0, 0, -10 ],
+            "uv": [ 0, 0 ],
+            "mirror": false
+        },
+        {
+            "offset": [ 9.2, 0.8000000000000007, 0 ],
+            "origin": [ 0, 0, -2.5 ],
+            "dimensions": [ 4, 2, 5 ],
+            "rotation": [ 0, 0, 77.5 ],
+            "uv": [ 2, 17 ],
+            "mirror": true
+        },
+        {
+            "offset": [ 7.2, -1.3000000000000007, 0 ],
+            "origin": [ 0, 0, -3 ],
+            "dimensions": [ 4.999999999999999, 2, 6 ],
+            "rotation": [ 0, 0, 45 ],
+            "uv": [ 1, 9 ],
+            "mirror": true
+        },
+        {
+            "offset": [ 3.5, -2, -3.5 ],
+            "origin": [ 0, 0, 0 ],
+            "dimensions": [ 6, 2, 7 ],
+            "rotation": [ 0, 0, 10 ],
+            "uv": [ 0, 0 ],
+            "mirror": true
+        }
+    ]
+}

@@ -1,0 +1,42 @@
+{
+    "replace": true,
+    "slots": [
+        "boots/lining",
+        "chest/inner",
+        "leggings/lining",
+        "helmet/lining"
+    ],
+    "materialSlotCount": 0,
+    "hone": true,
+    "rarity": "hone",
+    "displayType": "major",
+    "glyph": {
+        "textureX": 32,
+        "textureY": 240
+    },
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:improvement",
+                "improvement": "wear_hone/agility",
+                "level": 2
+            },
+            {
+                "type": "tetra:aspect",
+                "aspect": "honed",
+                "level": { "min": 12 }
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "requiredTools": {
+                "cut": "minecraft:iron"
+            },
+            "improvements": {
+                "wear_hone/agility": 3
+            }
+        }
+    ]
+}

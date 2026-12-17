@@ -1,0 +1,32 @@
+{
+    "replace": true,
+    "slots": ["helmet/cover"],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 224
+    },
+    "translation": {
+        "primaryAttributes": {
+            "generic.armor": 3
+        },
+        "secondaryAttributes": {
+            "generic.armor": -2
+        },
+        "tertiaryAttributes": {
+            "generic.armor": -1
+        },
+        "durability": 1,
+        "integrity": -3,
+        "magicCapacity": 3
+    },
+    "outcomes": [
+        {
+            "materials": ["tetra:metal/", "tetra:gem/", "tetra:scale/"],
+            "countFactor": 5,
+            "moduleKey": "armor/helmet/sallet",
+            "moduleVariant": "sallet/"
+        }
+    ]
+}

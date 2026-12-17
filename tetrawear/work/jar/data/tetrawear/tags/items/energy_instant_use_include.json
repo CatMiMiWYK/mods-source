@@ -1,0 +1,9 @@
+{
+    "replace": false,
+    "values": [
+        "tetra:modular_sword",
+        "tetra:modular_single",
+        "tetra:modular_double",
+        "tetra:dynamic_handheld"
+    ]
+}

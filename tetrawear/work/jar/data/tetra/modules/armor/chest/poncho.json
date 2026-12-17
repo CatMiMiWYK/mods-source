@@ -1,0 +1,738 @@
+{
+    "replace": true,
+    "slots": [ "chest/arms" ],
+    "type": "tetra:basic_major_module",
+    "namePriority": "LOW",
+    "improvements": [
+        "tetra:armor/chest/arms/poncho/",
+        "tetra:armor/chest/arms/shared/",
+        "tetra:armor/chest/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "materials": [ "tetra:fabric/" ],
+            "key": "poncho/",
+            "integrity": -1,
+            "attributes": {
+                "tetrawear:heat_res": 1,
+                "tetrawear:cold_res": 1
+            },
+            "aspects": {
+                "environmental_protection": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "extract": {
+                "durability": 0.1,
+                "integrity": -0.2,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 144,
+                    "textureY": 16
+                },
+                "availableTextures": [ "default" ],
+                "models": [
+                    {
+                        "location": "tetrawear:item/module/chest/arms/poncho/",
+                        "renderLayer": "HIGH"
+                    },
+                    {
+                        "type": "tetrawear:humanoid",
+                        "layer": "outer",
+                        "parts": [ "body", "leftArm", "rightArm" ],
+                        "texture": "tetrawear:model/module/chest/arms/poncho/"
+                    },
+                    {
+                        "type": "tetrawear:humanoid",
+                        "layer": "inner",
+                        "parts": [ "body", "leftArm", "rightArm" ],
+                        "texture": "tetrawear:model/module/chest/arms/poncho/arms_"
+                    }
+                ]
+            }
+        },
+        {
+            "key": "poncho/black_carpet",
+            "category": "fabric",
+            "integrity": -1,
+            "attributes": {
+                "tetrawear:heat_res": 1,
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "7f7f7f",
+                "textureX": 144,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/poncho/carpet/black",
+                    "renderLayer": "HIGH"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/black"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/arms_black"
+                }
+            ]
+        },
+        {
+            "key": "poncho/blue_carpet",
+            "category": "fabric",
+            "integrity": -1,
+            "attributes": {
+                "tetrawear:heat_res": 1,
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "6c7ed6",
+                "textureX": 144,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/poncho/carpet/blue",
+                    "renderLayer": "HIGH"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/blue"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/arms_blue"
+                }
+            ]
+        },
+        {
+            "key": "poncho/brown_carpet",
+            "category": "fabric",
+            "integrity": -1,
+            "attributes": {
+                "tetrawear:heat_res": 1,
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "9d7649",
+                "textureX": 144,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/poncho/carpet/brown",
+                    "renderLayer": "HIGH"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/brown"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/arms_brown"
+                }
+            ]
+        },
+        {
+            "key": "poncho/cyan_carpet",
+            "category": "fabric",
+            "integrity": -1,
+            "attributes": {
+                "tetrawear:heat_res": 1,
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "6cc6d6",
+                "textureX": 144,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/poncho/carpet/cyan",
+                    "renderLayer": "HIGH"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/cyan"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/arms_cyan"
+                }
+            ]
+        },
+        {
+            "key": "poncho/gray_carpet",
+            "category": "fabric",
+            "integrity": -1,
+            "attributes": {
+                "tetrawear:heat_res": 1,
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "a0a0a0",
+                "textureX": 144,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/poncho/carpet/gray",
+                    "renderLayer": "HIGH"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/gray"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/arms_gray"
+                }
+            ]
+        },
+        {
+            "key": "poncho/green_carpet",
+            "category": "fabric",
+            "integrity": -1,
+            "attributes": {
+                "tetrawear:heat_res": 1,
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "81cc7a",
+                "textureX": 144,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/poncho/carpet/green",
+                    "renderLayer": "HIGH"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/green"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/arms_green"
+                }
+            ]
+        },
+        {
+            "key": "poncho/light_blue_carpet",
+            "category": "fabric",
+            "integrity": -1,
+            "attributes": {
+                "tetrawear:heat_res": 1,
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "96c3fa",
+                "textureX": 144,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/poncho/carpet/light_blue",
+                    "renderLayer": "HIGH"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/light_blue"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/arms_light_blue"
+                }
+            ]
+        },
+        {
+            "key": "poncho/light_gray_carpet",
+            "category": "fabric",
+            "integrity": -1,
+            "attributes": {
+                "tetrawear:heat_res": 1,
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "e4e4e4",
+                "textureX": 144,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/poncho/carpet/light_gray",
+                    "renderLayer": "HIGH"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/light_gray"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/arms_light_gray"
+                }
+            ]
+        },
+        {
+            "key": "poncho/lime_carpet",
+            "category": "fabric",
+            "integrity": -1,
+            "attributes": {
+                "tetrawear:heat_res": 1,
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "afd66c",
+                "textureX": 144,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/poncho/carpet/lime",
+                    "renderLayer": "HIGH"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/lime"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/arms_lime"
+                }
+            ]
+        },
+        {
+            "key": "poncho/magenta_carpet",
+            "category": "fabric",
+            "integrity": -1,
+            "attributes": {
+                "tetrawear:heat_res": 1,
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "d977ee",
+                "textureX": 144,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/poncho/carpet/magenta",
+                    "renderLayer": "HIGH"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/magenta"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/arms_magenta"
+                }
+            ]
+        },
+        {
+            "key": "poncho/orange_carpet",
+            "category": "fabric",
+            "integrity": -1,
+            "attributes": {
+                "tetrawear:heat_res": 1,
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "eeb277",
+                "textureX": 144,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/poncho/carpet/orange",
+                    "renderLayer": "HIGH"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/orange"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/arms_orange"
+                }
+            ]
+        },
+        {
+            "key": "poncho/pink_carpet",
+            "category": "fabric",
+            "integrity": -1,
+            "attributes": {
+                "tetrawear:heat_res": 1,
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "e46e98",
+                "textureX": 144,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/poncho/carpet/pink",
+                    "renderLayer": "HIGH"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/pink"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/arms_pink"
+                }
+            ]
+        },
+        {
+            "key": "poncho/purple_carpet",
+            "category": "fabric",
+            "integrity": -1,
+            "attributes": {
+                "tetrawear:heat_res": 1,
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "8a6cd6",
+                "textureX": 144,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/poncho/carpet/purple",
+                    "renderLayer": "HIGH"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/purple"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/arms_purple"
+                }
+            ]
+        },
+        {
+            "key": "poncho/red_carpet",
+            "category": "fabric",
+            "integrity": -1,
+            "attributes": {
+                "tetrawear:heat_res": 1,
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "ee7777",
+                "textureX": 144,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/poncho/carpet/red",
+                    "renderLayer": "HIGH"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/red"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/arms_red"
+                }
+            ]
+        },
+        {
+            "key": "poncho/white_carpet",
+            "category": "fabric",
+            "integrity": -1,
+            "attributes": {
+                "tetrawear:heat_res": 1,
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "ffffff",
+                "textureX": 144,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/poncho/carpet/white",
+                    "renderLayer": "HIGH"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/white"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/arms_white"
+                }
+            ]
+        },
+        {
+            "key": "poncho/yellow_carpet",
+            "category": "fabric",
+            "integrity": -1,
+            "attributes": {
+                "tetrawear:heat_res": 1,
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "d5d66c",
+                "textureX": 144,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/poncho/carpet/yellow",
+                    "renderLayer": "HIGH"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/yellow"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/arms_yellow"
+                }
+            ]
+        },
+        {
+            "key": "poncho/trader_carpet",
+            "category": "fabric",
+            "integrity": -1,
+            "attributes": {
+                "tetrawear:heat_res": 1,
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "375482",
+                "textureX": 144,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/poncho/carpet/trader",
+                    "renderLayer": "HIGH"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/trader"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body", "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/poncho/carpet/arms_trader"
+                }
+            ]
+        }
+    ]
+}

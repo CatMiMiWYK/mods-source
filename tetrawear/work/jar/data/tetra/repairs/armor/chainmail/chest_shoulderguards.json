@@ -1,0 +1,11 @@
+{
+    "material": {
+        "items": [ "minecraft:iron_ingot" ],
+        "count": 1
+    },
+    "requiredTools": {
+        "hammer_dig": 4
+    },
+    "moduleKey": "chest/shoulderguards",
+    "moduleVariant": "shoulderguards/chainmail"
+}

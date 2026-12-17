@@ -1,0 +1,77 @@
+{
+    "$schema": "https://tetra.mickelus.se/schemas/1.20/modules/module.schema.json",
+    "replace": true,
+    "slots": [ "leggings/cover" ],
+    "type": "tetra:basic_major_module",
+    "improvements": [
+        "tetra:armor/leggings/cover/heavy_legplates/skirt/",
+        "tetra:armor/leggings/cover/heavy_legplates/shared/",
+        "tetra:armor/leggings/cover/shared/",
+        "tetra:armor/leggings/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "materials": [ "tetra:skin/", "tetra:scale/" ],
+            "key": "heavy_legplates/",
+            "attributes": {
+                "generic.armor": 0.5,
+                "tetrawear:agility": -2
+            },
+            "integrity": -1,
+            "durability": 44,
+            "aspects": {
+                "armor": 2,
+                "armor_heavy": 2,
+                "armor_legs": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "extract": {
+                "primaryAttributes": {
+                    "generic.armor": 0.5,
+                    "generic.armor_toughness": 0.3
+                },
+                "secondaryAttributes": {
+                    "generic.armor_toughness": 0.1,
+                    "tetrawear:agility": -0.05
+                },
+                "tertiaryAttributes": {
+                    "generic.armor": 0.4,
+                    "tetrawear:agility": 0.05
+                },
+                "durability": 0.8,
+                "integrity": -1,
+                "magicCapacity": 1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 208,
+                    "textureY": 16
+                },
+                "availableTextures": [ "leather" ],
+                "models": [
+                    {
+                        "location": "tetrawear:item/module/leggings/cover/heavy_legplates/skirt_"
+                    },
+                    {
+                        "type": "tetrawear:custom",
+                        "model": "tetrawear:heavy_legplates/skirt_left",
+                        "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/skirt_"
+                    },
+                    {
+                        "type": "tetrawear:custom",
+                        "model": "tetrawear:heavy_legplates/skirt_right",
+                        "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/skirt_"
+                    },
+                    {
+                        "type": "tetrawear:custom",
+                        "model": "tetrawear:heavy_legplates/skirt_body",
+                        "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/skirt_"
+                    }
+                ]
+            }
+        }
+    ]
+}

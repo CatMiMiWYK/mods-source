@@ -1,0 +1,43 @@
+{
+    "replace": true,
+    "slots": [ "chest/arms" ],
+    "materialSlotCount": 0,
+    "hone": true,
+    "rarity": "hone",
+    "displayType": "major",
+    "glyph": {
+        "textureX": 16,
+        "textureY": 240
+    },
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:module",
+                "variant": "heavy_shoulderguards/vent_plate"
+            },
+            {
+                "type": "tetra:aspect",
+                "aspect": "honed",
+                "level": { "min": 4 }
+            },
+            {
+                "type": "tetra:not",
+                "requirement": {
+                    "type": "tetra:improvement",
+                    "improvement": "heavy_shoulderguards_hone/attack_speed"
+                }
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "requiredTools": {
+                "hammer_dig": "minecraft:gold"
+            },
+            "improvements": {
+                "heavy_shoulderguards_hone/attack_speed": 1
+            }
+        }
+    ]
+}

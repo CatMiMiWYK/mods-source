@@ -1,0 +1,33 @@
+{
+    "replace": true,
+    "slots": [
+        "boots/attachment"
+    ],
+    "materialSlotCount": 0,
+    "hone": true,
+    "rarity": "hone",
+    "displayType": "major",
+    "glyph": {
+        "textureX": 32,
+        "textureY": 240
+    },
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:improvement",
+                "improvement": "boots_lacing_hone/movement_speed",
+                "level": 5
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "experienceCost": 6,
+            "improvements": {
+                "boots_lacing_hone/movement_speed": 6
+            }
+        }
+    ]
+}
+

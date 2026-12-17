@@ -1,0 +1,49 @@
+{
+    "type": "tetra:default",
+    "key": "tetra.stats.shadowstep",
+    "contexts": [ "tetra:workbench", "tetra:holosphere" ],
+    "min": 0,
+    "max": 600,
+    "stat": {
+        "type": "tetra:multiply",
+        "stats": [
+            {
+                "type": "tetra:effect_level",
+                "effect": "shadowstep"
+            }
+        ],
+        "factor": 10
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "percentage",
+        "diff_format": "percentage"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.shadowstep.tooltip",
+        "stats": [
+            {
+                "type": "tetra:multiply",
+                "stats": [
+                    {
+                        "type": "tetra:effect_level",
+                        "effect": "shadowstep"
+                    }
+                ],
+                "factor": 10
+            },
+            {
+                "type": "tetra:effect_efficiency",
+                "effect": "shadowstep"
+            }
+        ],
+        "formatters": [
+            { "type": "tetra:basic", "format": "percentage" },
+            { "type": "tetra:basic", "format": "integer" }
+        ]
+    },
+    "indicators": [ "tetra:shroud/shadowstep" ],
+    "generateSorter": true
+}
+

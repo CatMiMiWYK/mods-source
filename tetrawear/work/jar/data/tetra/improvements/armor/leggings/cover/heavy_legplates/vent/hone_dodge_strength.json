@@ -1,0 +1,23 @@
+[
+    {
+        "key": "heavy_legplates_hone/dodge_strength",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "attributes": {
+            "**tetrawear:dodge_strength": 0.05
+        }
+    },
+    {
+        "key": "heavy_legplates_hone/dodge_strength",
+        "level": 2,
+        "integrity": -1,
+        "aspects": {
+            "honed": 2
+        },
+        "attributes": {
+            "**tetrawear:dodge_strength": 0.1
+        }
+    }
+]

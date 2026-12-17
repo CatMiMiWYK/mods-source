@@ -1,0 +1,54 @@
+{
+  "mappings": {
+    "se/mickelus/tetrawear/mixin/LivingEntityMixin": {
+      "canFreeze": "Lnet/minecraft/world/entity/LivingEntity;m_142079_()Z"
+    },
+    "se/mickelus/tetrawear/mixin/PlayerMixin": {
+      "interactOn": "Lnet/minecraft/world/entity/player/Player;m_36157_(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionResult;"
+    },
+    "se/mickelus/tetrawear/mixin/EntityMixin": {
+      "makeStuckInBlock": "Lnet/minecraft/world/entity/Entity;m_7601_(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/phys/Vec3;)V"
+    },
+    "se/mickelus/tetrawear/mixin/MultiPlayerGameModeMixin": {
+      "useItem": "Lnet/minecraft/client/multiplayer/MultiPlayerGameMode;m_233721_(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionResult;",
+      "useItemOn": "Lnet/minecraft/client/multiplayer/MultiPlayerGameMode;m_233732_(Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/phys/BlockHitResult;)Lnet/minecraft/world/InteractionResult;"
+    },
+    "se/mickelus/tetrawear/mixin/ServerPlayerGameModeMixin": {
+      "useItem": "Lnet/minecraft/server/level/ServerPlayerGameMode;m_6261_(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionResult;",
+      "useItemOn": "Lnet/minecraft/server/level/ServerPlayerGameMode;m_7179_(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/phys/BlockHitResult;)Lnet/minecraft/world/InteractionResult;"
+    },
+    "se/mickelus/tetrawear/mixin/PowderSnowBlockMixin": {
+      "canEntityWalkOnPowderSnow": "Lnet/minecraft/world/level/block/PowderSnowBlock;m_154255_(Lnet/minecraft/world/entity/Entity;)Z"
+    },
+    "se/mickelus/tetrawear/mixin/ArmorStandRendererMixin": {
+      "<init>(Lnet/minecraft/client/renderer/entity/EntityRendererProvider$Context;)V": "Lnet/minecraft/client/renderer/entity/ArmorStandRenderer;<init>(Lnet/minecraft/client/renderer/entity/EntityRendererProvider$Context;)V"
+    }
+  },
+  "data": {
+    "searge": {
+      "se/mickelus/tetrawear/mixin/LivingEntityMixin": {
+        "canFreeze": "Lnet/minecraft/world/entity/LivingEntity;m_142079_()Z"
+      },
+      "se/mickelus/tetrawear/mixin/PlayerMixin": {
+        "interactOn": "Lnet/minecraft/world/entity/player/Player;m_36157_(Lnet/minecraft/world/entity/Entity;Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionResult;"
+      },
+      "se/mickelus/tetrawear/mixin/EntityMixin": {
+        "makeStuckInBlock": "Lnet/minecraft/world/entity/Entity;m_7601_(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/phys/Vec3;)V"
+      },
+      "se/mickelus/tetrawear/mixin/MultiPlayerGameModeMixin": {
+        "useItem": "Lnet/minecraft/client/multiplayer/MultiPlayerGameMode;m_233721_(Lnet/minecraft/world/entity/player/Player;Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionResult;",
+        "useItemOn": "Lnet/minecraft/client/multiplayer/MultiPlayerGameMode;m_233732_(Lnet/minecraft/client/player/LocalPlayer;Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/phys/BlockHitResult;)Lnet/minecraft/world/InteractionResult;"
+      },
+      "se/mickelus/tetrawear/mixin/ServerPlayerGameModeMixin": {
+        "useItem": "Lnet/minecraft/server/level/ServerPlayerGameMode;m_6261_(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/InteractionHand;)Lnet/minecraft/world/InteractionResult;",
+        "useItemOn": "Lnet/minecraft/server/level/ServerPlayerGameMode;m_7179_(Lnet/minecraft/server/level/ServerPlayer;Lnet/minecraft/world/level/Level;Lnet/minecraft/world/item/ItemStack;Lnet/minecraft/world/InteractionHand;Lnet/minecraft/world/phys/BlockHitResult;)Lnet/minecraft/world/InteractionResult;"
+      },
+      "se/mickelus/tetrawear/mixin/PowderSnowBlockMixin": {
+        "canEntityWalkOnPowderSnow": "Lnet/minecraft/world/level/block/PowderSnowBlock;m_154255_(Lnet/minecraft/world/entity/Entity;)Z"
+      },
+      "se/mickelus/tetrawear/mixin/ArmorStandRendererMixin": {
+        "<init>(Lnet/minecraft/client/renderer/entity/EntityRendererProvider$Context;)V": "Lnet/minecraft/client/renderer/entity/ArmorStandRenderer;<init>(Lnet/minecraft/client/renderer/entity/EntityRendererProvider$Context;)V"
+      }
+    }
+  }
+}

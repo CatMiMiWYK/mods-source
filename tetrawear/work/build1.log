@@ -1,0 +1,985 @@
+﻿Starting a Gradle Daemon, 2 incompatible and 1 stopped Daemons could not be reused, use --status for details
+
+> Configure project :
+Creating Minecraft artifacts without recompilation.
+[neoforge-mirror] rewritten Mojang Meta -> file:/D:/mod移植/2026-11-13/reference/work/local-maven/
+[neoforge-mirror] rewritten NeoForged Releases -> https://bmclapi2.bangbang93.com/maven/
+
+> Task :createMinecraftArtifacts SKIPPED
+
+> Task :compileJava
+gradlew.bat : D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:4: 错误
+: 程序包net.minecraft.sounds不存在
+所在位置 行:15 字符: 2125
++ ... k-21.0.12"; & "D:\mod移植\2026-11-13\addons\tetracompat\gradlew.bat" -p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\mod移植\2026-1...craft.sounds不存在:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+import net.minecraft.sounds.SoundSource;
+                           ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:5: 错误: 程序包net.minec
+raft.world.entity不存在
+import net.minecraft.world.entity.MoverType;
+                                 ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:6: 错误: 程序包net.minec
+raft.world.entity.player不存在
+import net.minecraft.world.entity.player.Player;
+                                        ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:7: 错误: 程序包net.minec
+raft.world.phys不存在
+import net.minecraft.world.phys.Vec3;
+                               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:25: 错误: 找不到符号
+    public static boolean isEnabled(Player player) {
+                                    ^
+  符号:   类 Player
+  位置: 类 Dodge
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:29: 错误: 找不到符号
+    public static void dodgePlayer(Player player, DodgeDirection direction) {
+                                   ^
+  符号:   类 Player
+  位置: 类 Dodge
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeDirection.java:3: 错误: 程序包
+net.minecraft.world.phys不存在
+import net.minecraft.world.phys.Vec3;
+                               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:48: 错误: 找不到符号
+    public static boolean checkEnergy(Player entity) {
+                                      ^
+  符号:   类 Player
+  位置: 类 Dodge
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:52: 错误: 找不到符号
+    public static void drainEnergy(Player entity) {
+                                   ^
+  符号:   类 Player
+  位置: 类 Dodge
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:56: 错误: 找不到符号
+    private static double getEnergyCost(Player entity) {
+                                        ^
+  符号:   类 Player
+  位置: 类 Dodge
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:60: 错误: 找不到符号
+    private static double getDodgeStrength(Player entity) {
+                                           ^
+  符号:   类 Player
+  位置: 类 Dodge
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:64: 错误: 找不到符号
+    private static void triggerDodgeEffects(Player entity, DodgeDirection direction) {
+                                            ^
+  符号:   类 Player
+  位置: 类 Dodge
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeDirection.java:11: 错误: 找不
+到符号
+    public Vec3 rotateVector(Vec3 vec) {
+                             ^
+  符号:   类 Vec3
+  位置: 类 DodgeDirection
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeDirection.java:11: 错误: 找不
+到符号
+    public Vec3 rotateVector(Vec3 vec) {
+           ^
+  符号:   类 Vec3
+  位置: 类 DodgeDirection
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeAttributes.java:3: 错误: 程序
+包net.minecraft.world.entity.ai.attributes不存在
+import net.minecraft.world.entity.ai.attributes.Attribute;
+                                               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeAttributes.java:4: 错误: 程序
+包net.minecraft.world.entity.ai.attributes不存在
+import net.minecraft.world.entity.ai.attributes.RangedAttribute;
+                                               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeAttributes.java:5: 错误: 程序
+包net.neoforged.neoforge.registries不存在
+import net.neoforged.neoforge.registries.DeferredHolder;
+                                        ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeAttributes.java:9: 错误: 找不
+到符号
+    public static DeferredHolder<Attribute, Attribute> dodgeStrength;
+                  ^
+  符号:   类 DeferredHolder
+  位置: 类 DodgeAttributes
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeAttributes.java:9: 错误: 找不
+到符号
+    public static DeferredHolder<Attribute, Attribute> dodgeStrength;
+                                 ^
+  符号:   类 Attribute
+  位置: 类 DodgeAttributes
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeAttributes.java:9: 错误: 找不
+到符号
+    public static DeferredHolder<Attribute, Attribute> dodgeStrength;
+                                            ^
+  符号:   类 Attribute
+  位置: 类 DodgeAttributes
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeAttributes.java:10: 错误: 找
+不到符号
+    public static DeferredHolder<Attribute, Attribute> dodgeEnergyCost;
+                  ^
+  符号:   类 DeferredHolder
+  位置: 类 DodgeAttributes
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeAttributes.java:10: 错误: 找
+不到符号
+    public static DeferredHolder<Attribute, Attribute> dodgeEnergyCost;
+                                 ^
+  符号:   类 Attribute
+  位置: 类 DodgeAttributes
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeAttributes.java:10: 错误: 找
+不到符号
+    public static DeferredHolder<Attribute, Attribute> dodgeEnergyCost;
+                                            ^
+  符号:   类 Attribute
+  位置: 类 DodgeAttributes
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:3: 错误: 程序
+包com.mojang.blaze3d.platform不存在
+import com.mojang.blaze3d.platform.InputConstants;
+                                  ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:4: 错误: 程序
+包net.minecraft.client不存在
+import net.minecraft.client.KeyMapping;
+                           ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:5: 错误: 程序
+包net.minecraft.client不存在
+import net.minecraft.client.Minecraft;
+                           ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:8: 错误: 程序
+包net.neoforged.neoforge.client.event不存在
+import net.neoforged.neoforge.client.event.InputEvent;
+                                          ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:9: 错误: 程序
+包net.neoforged.neoforge.client.event不存在
+import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
+                                          ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:10: 错误: 程
+序包net.neoforged.neoforge.client.settings不存在
+import net.neoforged.neoforge.client.settings.KeyConflictContext;
+                                             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:11: 错误: 程
+序包net.neoforged.neoforge.common不存在
+import net.neoforged.neoforge.common.NeoForge;
+                                    ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:17: 错误: 找
+不到符号
+    private static final KeyMapping leftKey = new KeyMapping("tetrawear.dodge.binding.left", KeyConflictContext.IN_GAME
+, InputConstants.Type.KEYSYM, 65, bindingGroup);
+                         ^
+  符号:   类 KeyMapping
+  位置: 类 DodgeKeyHandler
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:18: 错误: 找
+不到符号
+    private static final KeyMapping upKey = new KeyMapping("tetrawear.dodge.binding.up", KeyConflictContext.IN_GAME, In
+putConstants.Type.KEYSYM, 87, bindingGroup);
+                         ^
+  符号:   类 KeyMapping
+  位置: 类 DodgeKeyHandler
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:19: 错误: 找
+不到符号
+    private static final KeyMapping downKey = new KeyMapping("tetrawear.dodge.binding.down", KeyConflictContext.IN_GAME
+, InputConstants.Type.KEYSYM, 83, bindingGroup);
+                         ^
+  符号:   类 KeyMapping
+  位置: 类 DodgeKeyHandler
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:20: 错误: 找
+不到符号
+    private static final KeyMapping rightKey = new KeyMapping("tetrawear.dodge.binding.right", KeyConflictContext.IN_GA
+ME, InputConstants.Type.KEYSYM, 68, bindingGroup);
+                         ^
+  符号:   类 KeyMapping
+  位置: 类 DodgeKeyHandler
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:21: 错误: 找
+不到符号
+    private final Minecraft mc;
+                  ^
+  符号:   类 Minecraft
+  位置: 类 DodgeKeyHandler
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:22: 错误: 找
+不到符号
+    private final KeyMapping key;
+                  ^
+  符号:   类 KeyMapping
+  位置: 类 DodgeKeyHandler
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:27: 错误: 找
+不到符号
+    public DodgeKeyHandler(Minecraft mc, KeyMapping key, DodgeDirection direction) {
+                           ^
+  符号:   类 Minecraft
+  位置: 类 DodgeKeyHandler
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:27: 错误: 找
+不到符号
+    public DodgeKeyHandler(Minecraft mc, KeyMapping key, DodgeDirection direction) {
+                                         ^
+  符号:   类 KeyMapping
+  位置: 类 DodgeKeyHandler
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:42: 错误: 找
+不到符号
+    public static void registerKeyMappings(RegisterKeyMappingsEvent event) {
+                                           ^
+  符号:   类 RegisterKeyMappingsEvent
+  位置: 类 DodgeKeyHandler
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:50: 错误: 程
+序包InputEvent不存在
+    public void onKeyInput(InputEvent.Key event) {
+                                     ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgePacket.java:3: 错误: 程序包net
+.minecraft.network不存在
+import net.minecraft.network.FriendlyByteBuf;
+                            ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgePacket.java:4: 错误: 程序包net
+.minecraft.network.protocol.common.custom不存在
+import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
+                                                   ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgePacket.java:5: 错误: 程序包net
+.minecraft.resources不存在
+import net.minecraft.resources.ResourceLocation;
+                              ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgePacket.java:6: 错误: 程序包net
+.minecraft.world.entity.player不存在
+import net.minecraft.world.entity.player.Player;
+                                        ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgePacket.java:10: 错误: 程序包Cu
+stomPacketPayload不存在
+    public static final CustomPacketPayload.Type<DodgePacket> TYPE =
+                                           ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgePacket.java:23: 错误: 找不到符号
+    public Type<DodgePacket> type() {
+           ^
+  符号:   类 Type
+  位置: 类 DodgePacket
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgePacket.java:28: 错误: 找不到符号
+    public void toBytes(FriendlyByteBuf buffer) {
+                        ^
+  符号:   类 FriendlyByteBuf
+  位置: 类 DodgePacket
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgePacket.java:33: 错误: 找不到符号
+    public void fromBytes(FriendlyByteBuf buffer) {
+                          ^
+  符号:   类 FriendlyByteBuf
+  位置: 类 DodgePacket
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgePacket.java:39: 错误: 找不到符号
+    public void handle(Player player) {
+                       ^
+  符号:   类 Player
+  位置: 类 DodgePacket
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:4: 错误: 程序包net
+.minecraft.resources不存在
+import net.minecraft.resources.ResourceLocation;
+                              ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:5: 错误: 程序包net
+.minecraft.world.entity.ai.attributes不存在
+import net.minecraft.world.entity.ai.attributes.Attribute;
+                                               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:6: 错误: 程序包net
+.minecraft.world.entity.ai.attributes不存在
+import net.minecraft.world.entity.ai.attributes.AttributeInstance;
+                                               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:7: 错误: 程序包net
+.minecraft.world.entity.ai.attributes不存在
+import net.minecraft.world.entity.ai.attributes.AttributeModifier;
+                                               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:8: 错误: 程序包net
+.minecraft.world.entity.ai.attributes不存在
+import net.minecraft.world.entity.ai.attributes.RangedAttribute;
+                                               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:9: 错误: 程序包net
+.minecraft.world.item不存在
+import net.minecraft.world.item.ItemStack;
+                               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:11: 错误: 程序包ne
+t.neoforged.neoforge.event.tick不存在
+import net.neoforged.neoforge.event.tick.PlayerTickEvent;
+                                        ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:12: 错误: 程序包ne
+t.neoforged.neoforge.registries不存在
+import net.neoforged.neoforge.registries.DeferredHolder;
+                                        ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:16: 错误: 找不到符号
+    private static final ResourceLocation agilityNakedModId = ResourceLocation.fromNamespaceAndPath("tetrawear", "agili
+ty_bonus");
+                         ^
+  符号:   类 ResourceLocation
+  位置: 类 AgilityAttribute
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:17: 错误: 找不到符号
+    public static DeferredHolder<Attribute, Attribute> attribute;
+                  ^
+  符号:   类 DeferredHolder
+  位置: 类 AgilityAttribute
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:17: 错误: 找不到符号
+    public static DeferredHolder<Attribute, Attribute> attribute;
+                                 ^
+  符号:   类 Attribute
+  位置: 类 AgilityAttribute
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:17: 错误: 找不到符号
+    public static DeferredHolder<Attribute, Attribute> attribute;
+                                            ^
+  符号:   类 Attribute
+  位置: 类 AgilityAttribute
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:24: 错误: 程序包Pl
+ayerTickEvent不存在
+    public static void onPlayerTick(PlayerTickEvent.Post event) {
+                                                   ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:30: 错误: 程序包net.min
+ecraft.core不存在
+import net.minecraft.core.BlockPos;
+                         ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:31: 错误: 程序包net.min
+ecraft.core.particles不存在
+import net.minecraft.core.particles.BlockParticleOption;
+                                   ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:32: 错误: 程序包net.min
+ecraft.core.particles不存在
+import net.minecraft.core.particles.ParticleOptions;
+                                   ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:33: 错误: 程序包net.min
+ecraft.core.particles不存在
+import net.minecraft.core.particles.ParticleTypes;
+                                   ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:34: 错误: 程序包net.min
+ecraft.server.level不存在
+import net.minecraft.server.level.ServerLevel;
+                                 ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:35: 错误: 程序包net.min
+ecraft.util不存在
+import net.minecraft.util.RandomSource;
+                         ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:36: 错误: 程序包net.min
+ecraft.world.entity不存在
+import net.minecraft.world.entity.Entity;
+                                 ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:37: 错误: 程序包net.min
+ecraft.world.level不存在
+import net.minecraft.world.level.Level;
+                                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:38: 错误: 程序包net.min
+ecraft.world.level.block不存在
+import net.minecraft.world.level.block.Block;
+                                      ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:39: 错误: 程序包net.min
+ecraft.world.level.block不存在
+import net.minecraft.world.level.block.SoundType;
+                                      ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:40: 错误: 程序包net.min
+ecraft.world.level.block.state不存在
+import net.minecraft.world.level.block.state.BlockBehaviour;
+                                            ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:41: 错误: 程序包net.min
+ecraft.world.level.block.state不存在
+import net.minecraft.world.level.block.state.BlockState;
+                                            ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:42: 错误: 程序包net.min
+ecraft.world.level.block.state不存在
+import net.minecraft.world.level.block.state.StateDefinition;
+                                            ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:43: 错误: 程序包net.min
+ecraft.world.level.block.state.properties不存在
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+                                                       ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:44: 错误: 程序包net.min
+ecraft.world.level.block.state.properties不存在
+import net.minecraft.world.level.block.state.properties.BooleanProperty;
+                                                       ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:45: 错误: 程序包net.min
+ecraft.world.level.block.state.properties不存在
+import net.minecraft.world.level.block.state.properties.Property;
+                                                       ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:46: 错误: 程序包net.min
+ecraft.world.level.material不存在
+import net.minecraft.world.level.material.Fluid;
+                                         ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:47: 错误: 程序包net.min
+ecraft.world.level.material不存在
+import net.minecraft.world.level.material.Fluids;
+                                         ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:48: 错误: 程序包net.min
+ecraft.world.level.material不存在
+import net.minecraft.world.level.material.MapColor;
+                                         ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:49: 错误: 程序包net.min
+ecraft.world.level.material不存在
+import net.minecraft.world.level.material.PushReaction;
+                                         ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:50: 错误: 程序包net.min
+ecraft.world.phys不存在
+import net.minecraft.world.phys.Vec3;
+                               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:51: 错误: 程序包net.neo
+forged.neoforge.registries不存在
+import net.neoforged.neoforge.registries.DeferredHolder;
+                                        ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:54: 错误: 找不到符号
+extends Block {
+        ^
+  符号: 类 Block
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:55: 错误: 找不到符号
+    public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
+                        ^
+  符号:   类 BooleanProperty
+  位置: 类 DecayingWebBlock
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:56: 错误: 找不到符号
+    public static RegistryObject<Block> instance;
+                  ^
+  符号:   类 RegistryObject
+  位置: 类 DecayingWebBlock
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:56: 错误: 找不到符号
+    public static RegistryObject<Block> instance;
+                                 ^
+  符号:   类 Block
+  位置: 类 DecayingWebBlock
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:63: 错误: 程序包StateDe
+finition不存在
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+                                                             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:63: 错误: 找不到符号
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+                                                                      ^
+  符号:   类 Block
+  位置: 类 DecayingWebBlock
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:63: 错误: 找不到符号
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+                                                                             ^
+  符号:   类 BlockState
+  位置: 类 DecayingWebBlock
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:67: 错误: 找不到符号
+    public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+                     ^
+  符号:   类 BlockState
+  位置: 类 DecayingWebBlock
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:67: 错误: 找不到符号
+    public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+                                       ^
+  符号:   类 ServerLevel
+  位置: 类 DecayingWebBlock
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:67: 错误: 找不到符号
+    public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+                                                          ^
+  符号:   类 BlockPos
+  位置: 类 DecayingWebBlock
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:67: 错误: 找不到符号
+    public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+                                                                        ^
+  符号:   类 RandomSource
+  位置: 类 DecayingWebBlock
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:72: 错误: 找不到符号
+    public void entityInside(BlockState pState, Level pLevel, BlockPos pPos, Entity pEntity) {
+                             ^
+  符号:   类 BlockState
+  位置: 类 DecayingWebBlock
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:72: 错误: 找不到符号
+    public void entityInside(BlockState pState, Level pLevel, BlockPos pPos, Entity pEntity) {
+                                                ^
+  符号:   类 Level
+  位置: 类 DecayingWebBlock
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:72: 错误: 找不到符号
+    public void entityInside(BlockState pState, Level pLevel, BlockPos pPos, Entity pEntity) {
+                                                              ^
+  符号:   类 BlockPos
+  位置: 类 DecayingWebBlock
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:72: 错误: 找不到符号
+    public void entityInside(BlockState pState, Level pLevel, BlockPos pPos, Entity pEntity) {
+                                                                             ^
+  符号:   类 Entity
+  位置: 类 DecayingWebBlock
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:76: 错误: 找不到符号
+    public static void place(ServerLevel level, BlockPos pos, int duration) {
+                             ^
+  符号:   类 ServerLevel
+  位置: 类 DecayingWebBlock
+注: 某些输入文件使用了未经检查或不安全的操作。
+注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+注: 某些消息已经过简化; 请使用 -Xdiags:verbose 重新编译以获得完整输出
+100 个错误
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///D:/mod%E7%A7%BB%E6%A4%8D/2026-11-13/addons/tetrawear/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava' (registered by plugin class 'org.gradle.api.plugins.JavaBasePlugin').
+> Compilation failed; see the compiler output below.
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:25: 错误: 找不到符号
+      public static boolean isEnabled(Player player) {
+                                      ^
+    符号:   类 Player
+    位置: 类 Dodge
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:29: 错误: 找不到符号
+      public static void dodgePlayer(Player player, DodgeDirection direction) {
+                                     ^
+    符号:   类 Player
+    位置: 类 Dodge
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:48: 错误: 找不到符号
+      public static boolean checkEnergy(Player entity) {
+                                        ^
+    符号:   类 Player
+    位置: 类 Dodge
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:52: 错误: 找不到符号
+      public static void drainEnergy(Player entity) {
+                                     ^
+    符号:   类 Player
+    位置: 类 Dodge
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:56: 错误: 找不到符号
+      private static double getEnergyCost(Player entity) {
+                                          ^
+    符号:   类 Player
+    位置: 类 Dodge
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:60: 错误: 找不到符号
+      private static double getDodgeStrength(Player entity) {
+                                             ^
+    符号:   类 Player
+    位置: 类 Dodge
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:64: 错误: 找不到符号
+      private static void triggerDodgeEffects(Player entity, DodgeDirection direction) {
+                                              ^
+    符号:   类 Player
+    位置: 类 Dodge
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeDirection.java:11: 错误: 
+找不到符号
+      public Vec3 rotateVector(Vec3 vec) {
+                               ^
+    符号:   类 Vec3
+    位置: 类 DodgeDirection
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeDirection.java:11: 错误: 
+找不到符号
+      public Vec3 rotateVector(Vec3 vec) {
+             ^
+    符号:   类 Vec3
+    位置: 类 DodgeDirection
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeAttributes.java:9: 错误: 
+找不到符号
+      public static DeferredHolder<Attribute, Attribute> dodgeStrength;
+                    ^
+    符号:   类 DeferredHolder
+    位置: 类 DodgeAttributes
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeAttributes.java:9: 错误: 
+找不到符号
+      public static DeferredHolder<Attribute, Attribute> dodgeStrength;
+                                   ^
+    符号:   类 Attribute
+    位置: 类 DodgeAttributes
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeAttributes.java:9: 错误: 
+找不到符号
+      public static DeferredHolder<Attribute, Attribute> dodgeStrength;
+                                              ^
+    符号:   类 Attribute
+    位置: 类 DodgeAttributes
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeAttributes.java:10: 错误:
+ 找不到符号
+      public static DeferredHolder<Attribute, Attribute> dodgeEnergyCost;
+                    ^
+    符号:   类 DeferredHolder
+    位置: 类 DodgeAttributes
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeAttributes.java:10: 错误:
+ 找不到符号
+      public static DeferredHolder<Attribute, Attribute> dodgeEnergyCost;
+                                   ^
+    符号:   类 Attribute
+    位置: 类 DodgeAttributes
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeAttributes.java:10: 错误:
+ 找不到符号
+      public static DeferredHolder<Attribute, Attribute> dodgeEnergyCost;
+                                              ^
+    符号:   类 Attribute
+    位置: 类 DodgeAttributes
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:17: 错误:
+ 找不到符号
+      private static final KeyMapping leftKey = new KeyMapping("tetrawear.dodge.binding.left", KeyConflictContext.IN_GA
+ME, InputConstants.Type.KEYSYM, 65, bindingGroup);
+                           ^
+    符号:   类 KeyMapping
+    位置: 类 DodgeKeyHandler
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:18: 错误:
+ 找不到符号
+      private static final KeyMapping upKey = new KeyMapping("tetrawear.dodge.binding.up", KeyConflictContext.IN_GAME, 
+InputConstants.Type.KEYSYM, 87, bindingGroup);
+                           ^
+    符号:   类 KeyMapping
+    位置: 类 DodgeKeyHandler
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:19: 错误:
+ 找不到符号
+      private static final KeyMapping downKey = new KeyMapping("tetrawear.dodge.binding.down", KeyConflictContext.IN_GA
+ME, InputConstants.Type.KEYSYM, 83, bindingGroup);
+                           ^
+    符号:   类 KeyMapping
+    位置: 类 DodgeKeyHandler
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:20: 错误:
+ 找不到符号
+      private static final KeyMapping rightKey = new KeyMapping("tetrawear.dodge.binding.right", KeyConflictContext.IN_
+GAME, InputConstants.Type.KEYSYM, 68, bindingGroup);
+                           ^
+    符号:   类 KeyMapping
+    位置: 类 DodgeKeyHandler
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:21: 错误:
+ 找不到符号
+      private final Minecraft mc;
+                    ^
+    符号:   类 Minecraft
+    位置: 类 DodgeKeyHandler
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:22: 错误:
+ 找不到符号
+      private final KeyMapping key;
+                    ^
+    符号:   类 KeyMapping
+    位置: 类 DodgeKeyHandler
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:27: 错误:
+ 找不到符号
+      public DodgeKeyHandler(Minecraft mc, KeyMapping key, DodgeDirection direction) {
+                             ^
+    符号:   类 Minecraft
+    位置: 类 DodgeKeyHandler
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:27: 错误:
+ 找不到符号
+      public DodgeKeyHandler(Minecraft mc, KeyMapping key, DodgeDirection direction) {
+                                           ^
+    符号:   类 KeyMapping
+    位置: 类 DodgeKeyHandler
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:42: 错误:
+ 找不到符号
+      public static void registerKeyMappings(RegisterKeyMappingsEvent event) {
+                                             ^
+    符号:   类 RegisterKeyMappingsEvent
+    位置: 类 DodgeKeyHandler
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgePacket.java:23: 错误: 找不到
+符号
+      public Type<DodgePacket> type() {
+             ^
+    符号:   类 Type
+    位置: 类 DodgePacket
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgePacket.java:28: 错误: 找不到
+符号
+      public void toBytes(FriendlyByteBuf buffer) {
+                          ^
+    符号:   类 FriendlyByteBuf
+    位置: 类 DodgePacket
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgePacket.java:33: 错误: 找不到
+符号
+      public void fromBytes(FriendlyByteBuf buffer) {
+                            ^
+    符号:   类 FriendlyByteBuf
+    位置: 类 DodgePacket
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgePacket.java:39: 错误: 找不到
+符号
+      public void handle(Player player) {
+                         ^
+    符号:   类 Player
+    位置: 类 DodgePacket
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:16: 错误: 找不到
+符号
+      private static final ResourceLocation agilityNakedModId = ResourceLocation.fromNamespaceAndPath("tetrawear", "agi
+lity_bonus");
+                           ^
+    符号:   类 ResourceLocation
+    位置: 类 AgilityAttribute
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:17: 错误: 找不到
+符号
+      public static DeferredHolder<Attribute, Attribute> attribute;
+                    ^
+    符号:   类 DeferredHolder
+    位置: 类 AgilityAttribute
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:17: 错误: 找不到
+符号
+      public static DeferredHolder<Attribute, Attribute> attribute;
+                                   ^
+    符号:   类 Attribute
+    位置: 类 AgilityAttribute
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:17: 错误: 找不到
+符号
+      public static DeferredHolder<Attribute, Attribute> attribute;
+                                              ^
+    符号:   类 Attribute
+    位置: 类 AgilityAttribute
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:55: 错误: 找不到符号
+      public static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
+                          ^
+    符号:   类 BooleanProperty
+    位置: 类 DecayingWebBlock
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:56: 错误: 找不到符号
+      public static RegistryObject<Block> instance;
+                    ^
+    符号:   类 RegistryObject
+    位置: 类 DecayingWebBlock
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:56: 错误: 找不到符号
+      public static RegistryObject<Block> instance;
+                                   ^
+    符号:   类 Block
+    位置: 类 DecayingWebBlock
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:63: 错误: 找不到符号
+      protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+                                                                        ^
+    符号:   类 Block
+    位置: 类 DecayingWebBlock
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:63: 错误: 找不到符号
+      protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+                                                                               ^
+    符号:   类 BlockState
+    位置: 类 DecayingWebBlock
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:67: 错误: 找不到符号
+      public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+                       ^
+    符号:   类 BlockState
+    位置: 类 DecayingWebBlock
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:67: 错误: 找不到符号
+      public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+                                         ^
+    符号:   类 ServerLevel
+    位置: 类 DecayingWebBlock
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:67: 错误: 找不到符号
+      public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+                                                            ^
+    符号:   类 BlockPos
+    位置: 类 DecayingWebBlock
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:67: 错误: 找不到符号
+      public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+                                                                          ^
+    符号:   类 RandomSource
+    位置: 类 DecayingWebBlock
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:72: 错误: 找不到符号
+      public void entityInside(BlockState pState, Level pLevel, BlockPos pPos, Entity pEntity) {
+                               ^
+    符号:   类 BlockState
+    位置: 类 DecayingWebBlock
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:72: 错误: 找不到符号
+      public void entityInside(BlockState pState, Level pLevel, BlockPos pPos, Entity pEntity) {
+                                                  ^
+    符号:   类 Level
+    位置: 类 DecayingWebBlock
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:72: 错误: 找不到符号
+      public void entityInside(BlockState pState, Level pLevel, BlockPos pPos, Entity pEntity) {
+                                                                ^
+    符号:   类 BlockPos
+    位置: 类 DecayingWebBlock
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:72: 错误: 找不到符号
+      public void entityInside(BlockState pState, Level pLevel, BlockPos pPos, Entity pEntity) {
+                                                                               ^
+    符号:   类 Entity
+    位置: 类 DecayingWebBlock
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:76: 错误: 找不到符号
+      public static void place(ServerLevel level, BlockPos pos, int duration) {
+                               ^
+    符号:   类 ServerLevel
+    位置: 类 DecayingWebBlock
+  注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+  注: 某些消息已经过简化; 请使用 -Xdiags:verbose 重新编译以获得完整输出
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:54: 错误: 找不到符号
+  extends Block {
+          ^
+    符号: 类 Block
+  注: 某些输入文件使用了未经检查或不安全的操作。
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:4: 错误: 程序包net.min
+ecraft.sounds不存在
+  import net.minecraft.sounds.SoundSource;
+                             ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:5: 错误: 程序包net.min
+ecraft.world.entity不存在
+  import net.minecraft.world.entity.MoverType;
+                                   ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:6: 错误: 程序包net.min
+ecraft.world.entity.player不存在
+  import net.minecraft.world.entity.player.Player;
+                                          ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\Dodge.java:7: 错误: 程序包net.min
+ecraft.world.phys不存在
+  import net.minecraft.world.phys.Vec3;
+                                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeDirection.java:3: 错误: 程
+序包net.minecraft.world.phys不存在
+  import net.minecraft.world.phys.Vec3;
+                                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeAttributes.java:3: 错误: 
+程序包net.minecraft.world.entity.ai.attributes不存在
+  import net.minecraft.world.entity.ai.attributes.Attribute;
+                                                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeAttributes.java:4: 错误: 
+程序包net.minecraft.world.entity.ai.attributes不存在
+  import net.minecraft.world.entity.ai.attributes.RangedAttribute;
+                                                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeAttributes.java:5: 错误: 
+程序包net.neoforged.neoforge.registries不存在
+  import net.neoforged.neoforge.registries.DeferredHolder;
+                                          ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:3: 错误: 
+程序包com.mojang.blaze3d.platform不存在
+  import com.mojang.blaze3d.platform.InputConstants;
+                                    ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:4: 错误: 
+程序包net.minecraft.client不存在
+  import net.minecraft.client.KeyMapping;
+                             ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:5: 错误: 
+程序包net.minecraft.client不存在
+  import net.minecraft.client.Minecraft;
+                             ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:8: 错误: 
+程序包net.neoforged.neoforge.client.event不存在
+  import net.neoforged.neoforge.client.event.InputEvent;
+                                            ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:9: 错误: 
+程序包net.neoforged.neoforge.client.event不存在
+  import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
+                                            ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:10: 错误:
+ 程序包net.neoforged.neoforge.client.settings不存在
+  import net.neoforged.neoforge.client.settings.KeyConflictContext;
+                                               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:11: 错误:
+ 程序包net.neoforged.neoforge.common不存在
+  import net.neoforged.neoforge.common.NeoForge;
+                                      ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgeKeyHandler.java:50: 错误:
+ 程序包InputEvent不存在
+      public void onKeyInput(InputEvent.Key event) {
+                                       ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgePacket.java:3: 错误: 程序包n
+et.minecraft.network不存在
+  import net.minecraft.network.FriendlyByteBuf;
+                              ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgePacket.java:4: 错误: 程序包n
+et.minecraft.network.protocol.common.custom不存在
+  import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
+                                                     ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgePacket.java:5: 错误: 程序包n
+et.minecraft.resources不存在
+  import net.minecraft.resources.ResourceLocation;
+                                ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgePacket.java:6: 错误: 程序包n
+et.minecraft.world.entity.player不存在
+  import net.minecraft.world.entity.player.Player;
+                                          ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\abilities\dodge\DodgePacket.java:10: 错误: 程序包
+CustomPacketPayload不存在
+      public static final CustomPacketPayload.Type<DodgePacket> TYPE =
+                                             ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:4: 错误: 程序包n
+et.minecraft.resources不存在
+  import net.minecraft.resources.ResourceLocation;
+                                ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:5: 错误: 程序包n
+et.minecraft.world.entity.ai.attributes不存在
+  import net.minecraft.world.entity.ai.attributes.Attribute;
+                                                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:6: 错误: 程序包n
+et.minecraft.world.entity.ai.attributes不存在
+  import net.minecraft.world.entity.ai.attributes.AttributeInstance;
+                                                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:7: 错误: 程序包n
+et.minecraft.world.entity.ai.attributes不存在
+  import net.minecraft.world.entity.ai.attributes.AttributeModifier;
+                                                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:8: 错误: 程序包n
+et.minecraft.world.entity.ai.attributes不存在
+  import net.minecraft.world.entity.ai.attributes.RangedAttribute;
+                                                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:9: 错误: 程序包n
+et.minecraft.world.item不存在
+  import net.minecraft.world.item.ItemStack;
+                                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:11: 错误: 程序包
+net.neoforged.neoforge.event.tick不存在
+  import net.neoforged.neoforge.event.tick.PlayerTickEvent;
+                                          ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:12: 错误: 程序包
+net.neoforged.neoforge.registries不存在
+  import net.neoforged.neoforge.registries.DeferredHolder;
+                                          ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\attributes\AgilityAttribute.java:24: 错误: 程序包
+PlayerTickEvent不存在
+      public static void onPlayerTick(PlayerTickEvent.Post event) {
+                                                     ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:30: 错误: 程序包net.m
+inecraft.core不存在
+  import net.minecraft.core.BlockPos;
+                           ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:31: 错误: 程序包net.m
+inecraft.core.particles不存在
+  import net.minecraft.core.particles.BlockParticleOption;
+                                     ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:32: 错误: 程序包net.m
+inecraft.core.particles不存在
+  import net.minecraft.core.particles.ParticleOptions;
+                                     ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:33: 错误: 程序包net.m
+inecraft.core.particles不存在
+  import net.minecraft.core.particles.ParticleTypes;
+                                     ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:34: 错误: 程序包net.m
+inecraft.server.level不存在
+  import net.minecraft.server.level.ServerLevel;
+                                   ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:35: 错误: 程序包net.m
+inecraft.util不存在
+  import net.minecraft.util.RandomSource;
+                           ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:36: 错误: 程序包net.m
+inecraft.world.entity不存在
+  import net.minecraft.world.entity.Entity;
+                                   ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:37: 错误: 程序包net.m
+inecraft.world.level不存在
+  import net.minecraft.world.level.Level;
+                                  ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:38: 错误: 程序包net.m
+inecraft.world.level.block不存在
+  import net.minecraft.world.level.block.Block;
+                                        ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:39: 错误: 程序包net.m
+inecraft.world.level.block不存在
+  import net.minecraft.world.level.block.SoundType;
+                                        ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:40: 错误: 程序包net.m
+inecraft.world.level.block.state不存在
+  import net.minecraft.world.level.block.state.BlockBehaviour;
+                                              ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:41: 错误: 程序包net.m
+inecraft.world.level.block.state不存在
+  import net.minecraft.world.level.block.state.BlockState;
+                                              ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:42: 错误: 程序包net.m
+inecraft.world.level.block.state不存在
+  import net.minecraft.world.level.block.state.StateDefinition;
+                                              ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:43: 错误: 程序包net.m
+inecraft.world.level.block.state.properties不存在
+  import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+                                                         ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:44: 错误: 程序包net.m
+inecraft.world.level.block.state.properties不存在
+  import net.minecraft.world.level.block.state.properties.BooleanProperty;
+                                                         ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:45: 错误: 程序包net.m
+inecraft.world.level.block.state.properties不存在
+  import net.minecraft.world.level.block.state.properties.Property;
+                                                         ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:46: 错误: 程序包net.m
+inecraft.world.level.material不存在
+  import net.minecraft.world.level.material.Fluid;
+                                           ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:47: 错误: 程序包net.m
+inecraft.world.level.material不存在
+  import net.minecraft.world.level.material.Fluids;
+1 actionable task: 1 executed
+                                           ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:48: 错误: 程序包net.m
+inecraft.world.level.material不存在
+  import net.minecraft.world.level.material.MapColor;
+                                           ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:49: 错误: 程序包net.m
+inecraft.world.level.material不存在
+  import net.minecraft.world.level.material.PushReaction;
+                                           ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:50: 错误: 程序包net.m
+inecraft.world.phys不存在
+  import net.minecraft.world.phys.Vec3;
+                                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:51: 错误: 程序包net.n
+eoforged.neoforge.registries不存在
+  import net.neoforged.neoforge.registries.DeferredHolder;
+                                          ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\block\DecayingWebBlock.java:63: 错误: 程序包State
+Definition不存在
+      protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+                                                               ^
+  100 个错误
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 11s

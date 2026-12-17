@@ -1,0 +1,30 @@
+{
+    "type": "tetra:default",
+    "key": "tetra.stats.energy_toughness",
+    "contexts": [ "tetra:workbench", "tetra:holosphere" ],
+    "min": 0,
+    "max": 20,
+    "stat": {
+        "type": "tetra:attribute",
+        "attribute": "tetrawear:energy_toughness"
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "single_decimal",
+        "diff_format": "single_decimal"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.energy_toughness.tooltip",
+        "stats": [
+            {
+                "type": "tetra:attribute",
+                "attribute": "tetrawear:energy_toughness"
+            }
+        ],
+        "formatters": [
+            { "type": "tetra:basic", "format": "single_decimal" }
+        ]
+    },
+    "generateSorter": true
+}

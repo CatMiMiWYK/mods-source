@@ -1,0 +1,496 @@
+﻿Starting a Gradle Daemon, 1 busy and 1 incompatible and 1 stopped Daemons could not be reused, use --status for details
+
+> Configure project :
+Creating Minecraft artifacts without recompilation.
+[neoforge-mirror] rewritten Mojang Meta -> file:/D:/mod移植/2026-11-13/reference/work/local-maven/
+[neoforge-mirror] rewritten NeoForged Releases -> https://bmclapi2.bangbang93.com/maven/
+
+> Task :createMinecraftArtifacts
+Loaded 92 artifacts from D:\mod..\2026-11-21\traveloptics-port\work\tetra_insight-project\build\tmp\createMinecraftArtifacts\nfrt_artifact_manifest.properties
+[1m*** Started working on [4mdownloadJson[23;0m[23;0m
+ [1m[92mDONE [23;0m Completed [4mdownloadJson[23;0m in 0.03s
+[1m*** Started working on [4mdownloadServer[23;0m[23;0m
+[1m*** Started working on [4mdownloadClientMappings[23;0m[23;0m
+[1m*** Started working on [4mdownloadClient[23;0m[23;0m
+ [1m[92mDONE [23;0m Completed [4mdownloadClient[23;0m in 0.04s
+ [1m[92mDONE [23;0m Completed [4mdownloadServer[23;0m in 0.04s
+ [1m[92mDONE [23;0m Completed [4mdownloadClientMappings[23;0m in 0.04s
+[1m*** Started working on [4mstripClient[23;0m[23;0m
+ [1m[92mREUSE[23;0m Used cache of [4mstripClient[23;0m in 0.01s
+[1m*** Started working on [4mmergeMappings[23;0m[23;0m
+ [1m[92mREUSE[23;0m Used cache of [4mmergeMappings[23;0m in 0.00s
+[1m*** Started working on [4mextractServer[23;0m[23;0m
+ [1m[92mREUSE[23;0m Used cache of [4mextractServer[23;0m in 0.00s
+[1m*** Started working on [4mstripServer[23;0m[23;0m
+ [1m[92mREUSE[23;0m Used cache of [4mstripServer[23;0m in 0.00s
+[1m*** Started working on [4mmerge[23;0m[23;0m
+ [1m[92mREUSE[23;0m Used cache of [4mmerge[23;0m in 0.00s
+[1m*** Started working on [4mrename[23;0m[23;0m
+ [1m[92mREUSE[23;0m Used cache of [4mrename[23;0m in 0.00s
+[1m*** Started working on [4mbinaryPatch[23;0m[23;0m
+ [1m[92mREUSE[23;0m Used cache of [4mbinaryPatch[23;0m in 0.00s
+[1m*** Started working on [4mcopyUnpatchedClasses[23;0m[23;0m
+ [1m[92mREUSE[23;0m Used cache of [4mcopyUnpatchedClasses[23;0m in 0.00s
+[1m*** Started working on [4mapplyDevTransforms[23;0m[23;0m
+ [1m[92mREUSE[23;0m Used cache of [4mapplyDevTransforms[23;0m in 0.00s
+[1m*** Started working on [4mbinaryWithNeoForge[23;0m[23;0m
+ [1m[92mREUSE[23;0m Used cache of [4mbinaryWithNeoForge[23;0m in 0.00s
+Performing periodic cache maintenance on C:\Users\ROG\.gradle\caches\neoformruntime
+Cleaning intermediate results cache in C:\Users\ROG\.gradle\caches\neoformruntime\intermediate_results
+ Maximum age: 744h
+ Maximum cache size: 10 GiB
+ [0;2;3m42 files found[23;0m
+ [0;2;3m331 MiB overall size[23;0m
+ [0;2;3m0 expired keys found[23;0m
+[0;2;3m Deleted 18 outdated lock files
+Total runtime: 1.53s
+
+
+> Task :compileJava
+gradlew.bat : D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\te
+trainsight\mixin\tetra\WorkbenchContainerMixin.java:10: 错误: 找不到符号
+所在位置 行:15 字符: 1863
++ ... uild1.log"; & "D:\mod移植\2026-11-13\addons\extraholopage\gradlew.bat"  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\mod移植\2026-1...a:10: 错误: 找不到符号:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+import se.mickelus.mutil.gui.ToggleableSlot;
+                            ^
+  符号:   类 ToggleableSlot
+  位置: 程序包 se.mickelus.mutil.gui
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\WorkbenchContainerMixin.java:25: 错误: 找不到符号
+   private ToggleableSlot[] materialSlots;
+           ^
+  符号:   类 ToggleableSlot
+  位置: 类 WorkbenchContainerMixin
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\cli
+ent\HoloMaterialDossierPanelGui.java:647: 错误: 找不到符号
+      return left != null && right != null && !left.isEmpty() && !right.isEmpty() && ItemStack.isSameItemSameTags(left,
+ right);
+                                                                                              ^
+  符号:   方法 isSameItemSameTags(ItemStack,ItemStack)
+  位置: 类 ItemStack
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\cli
+ent\PaginationRuntimeProbe.java:114: 错误: 找不到符号
+      BasicStatSorter attributeSorter = new BasicStatSorter(attributeGetter, Attributes.ATTACK_DAMAGE.getDescriptionId(
+), StatFormat.twoDecimal);
+                                                                                                     ^
+  符号:   方法 getDescriptionId()
+  位置: 类型为Holder<Attribute>的变量 ATTACK_DAMAGE
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\int
+egration\tetra\FixedConsumableMaterialResolver.java:24: 错误: 找不到符号
+            boolean duplicate = resolved.stream().anyMatch(existing -> ItemStack.isSameItemSameTags(existing, stack) &&
+ existing.getCount() == stack.getCount());
+                                                                                ^
+  符号:   方法 isSameItemSameTags(ItemStack,ItemStack)
+  位置: 类 ItemStack
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\int
+egration\tetra\MaterialCandidateEnumerator.java:128: 错误: 找不到符号
+                     attributeId != null ? attributeId.toString() : ((Attribute)entry.getKey()).getDescriptionId(), mod
+ifier.getOperation().name(), modifier.getAmount()
+                                                                                                                       
+     ^
+  符号:   方法 getOperation()
+  位置: 类型为AttributeModifier的变量 modifier
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\int
+egration\tetra\MaterialCandidateEnumerator.java:128: 错误: 找不到符号
+                     attributeId != null ? attributeId.toString() : ((Attribute)entry.getKey()).getDescriptionId(), mod
+ifier.getOperation().name(), modifier.getAmount()
+                                                                                                                       
+                                     ^
+  符号:   方法 getAmount()
+  位置: 类型为AttributeModifier的变量 modifier
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\int
+egration\tetra\MaterialTranslationGenerator.java:78: 错误: 找不到符号
+               modifier.getOperation().name(),
+                       ^
+  符号:   方法 getOperation()
+  位置: 类型为AttributeModifier的变量 modifier
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\int
+egration\tetra\MaterialTranslationGenerator.java:79: 错误: 找不到符号
+               modifier.getAmount(),
+                       ^
+  符号:   方法 getAmount()
+  位置: 类型为AttributeModifier的变量 modifier
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\int
+egration\tetra\MaterialUsageHierarchyResolver.java:123: 错误: 找不到符号
+            .getValues()
+            ^
+  符号:   方法 getValues()
+  位置: 类型为DefaultedRegistry<Item>的变量 ITEM
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\int
+egration\tetra\TetraDataProbe.java:368: 错误: 找不到符号
+               .filter(matcher -> matcher.predicate().matches(stack))
+                                                     ^
+  符号:   方法 matches(ItemStack)
+  位置: 类 ItemPredicate
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\int
+egration\tetra\TetraDataProbe.java:418: 错误: 不兼容的类型: TetraItemPredicate无法转换为ItemPredicate
+               .forEach(predicate -> specialMaterialBuilder.add(new TetraDataProbe.SpecialMaterialMatcher(safeKey(defin
+ition.key), predicate)));
+                                                                                                                       
+            ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\extraholopage\MyHoloMaterialGroupGuiMixin.java:52: 错误: 不兼容的类型: MyHoloMaterialGroupGuiMixin无法转换为GuiElement
+         (GuiElement)this, this.materialsContainer, "net.yiran.extraholopage.util.MyHoloMaterialGroupGui", category, ma
+terials, this.itemAnimations, 7
+                     ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\extraholopage\MyHoloVariantGroupGuiMixin.java:54: 错误: 不兼容的类型: MyHoloVariantGroupGuiMixin无法转换为GuiElement
+         (GuiElement)this, this.variantsContainer, "net.yiran.extraholopage.util.MyHoloVariantGroupGui", category, outc
+omes, this.itemAnimations, 7
+                     ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\GuiSchematicListMixin.java:61: 错误: 不兼容的类型: GuiSchematicListMixin无法转换为GuiSchematicList
+      ((GuiSchematicList)this).addChild(this.tetraInsight$holoButton);
+                         ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\GuiStatBarMixin.java:52: 错误: 不兼容的类型: GuiStatBarMixin无法转换为GuiStatBar
+      if (((GuiStatBar)this).hasFocus() && this.tetraInsight$effectApplicability != null && cir.getReturnValue() != nul
+l) {
+                       ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloCraftRootGuiMixin.java:92: 错误: 不兼容的类型: HoloCraftRootGuiMixin无法转换为HoloCraftRootGui
+      ((HoloCraftRootGui)this).openFromWorkbench(item, itemStack, slot, null);
+                         ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloCraftRootGuiMixin.java:146: 错误: 不兼容的类型: HoloCraftRootGuiMixin无法转换为HoloCraftRootGui
+         ((HoloCraftRootGui)this).openFromWorkbench(item, itemStack, slot, schematic);
+                            ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloImprovementButtonMixin.java:55: 错误: 不兼容的类型: HoloImprovementButtonMixin无法转换为HoloImprovementButton
+      ((HoloImprovementButton)this).setWidth(this.label.getWidth() + 16);
+                              ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloImprovementGuiMixin.java:320: 错误: 不兼容的类型: HoloImprovementGuiMixin无法转换为GuiElement
+      GuiElement self = (GuiElement)this;
+                                    ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloImprovementGuiMixin.java:458: 错误: 找不到符号
+         return Component.translatable(enchantment.getDescriptionId()).getString();
+                                                  ^
+  符号:   方法 getDescriptionId()
+  位置: 类型为Enchantment的变量 enchantment
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloImprovementListGuiMixin.java:132: 错误: 不兼容的类型: HoloImprovementListGuiMixin无法转换为GuiElement
+      ((GuiElement)this).addChild(this.tetraInsight$visibilityToggle);
+                   ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloImprovementListGuiMixin.java:136: 错误: 不兼容的类型: HoloImprovementListGuiMixin无法转换为GuiElement
+      ((GuiElement)this).addChild(this.tetraInsight$pageControls);
+                   ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloImprovementListGuiMixin.java:138: 错误: 不兼容的类型: HoloImprovementListGuiMixin无法转换为GuiElement
+      ((GuiElement)this).addChild(this.tetraInsight$backButton);
+                   ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloImprovementListGuiMixin.java:158: 错误: 不兼容的类型: HoloImprovementListGuiMixin无法转换为GuiElement
+      if (((GuiElement)this).isVisible()) {
+                       ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloMaterialApplicableMixin.java:46: 错误: 不兼容的类型: HoloMaterialApplicableMixin无法转换为HoloMaterialApplicable
+      HoloMaterialApplicable self = (HoloMaterialApplicable)this;
+                                                            ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloMaterialApplicableMixin.java:66: 错误: 不兼容的类型: HoloMaterialApplicableMixin无法转换为HoloMaterialApplicable
+      HoloMaterialApplicable self = (HoloMaterialApplicable)this;
+                                                            ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloMaterialApplicableMixin.java:89: 错误: 不兼容的类型: HoloMaterialApplicableMixin无法转换为HoloMaterialApplicable
+         HoloMaterialApplicable self = (HoloMaterialApplicable)this;
+                                                               ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloMaterialDetailGuiMixin.java:44: 错误: 不兼容的类型: HoloMaterialDetailGuiMixin无法转换为HoloMaterialDetailGui
+      HoloMaterialDetailGui self = (HoloMaterialDetailGui)this;
+                                                          ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloMaterialGroupGuiMixin.java:48: 错误: 不兼容的类型: HoloMaterialGroupGuiMixin无法转换为GuiElement
+         (GuiElement)this, this.materialsContainer, HoloMaterialGroupGui.class.getName(), category, materials, this.ite
+mAnimations, 7
+                     ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloMaterialListGuiMixin.java:67: 错误: 不兼容的类型: HoloMaterialListGuiMixin无法转换为HoloMaterialListGui
+      HoloMaterialListGui self = (HoloMaterialListGui)this;
+                                                      ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloMaterialTranslationGuiMixin.java:65: 错误: 不兼容的类型: HoloMaterialTranslationGuiMixin无法转换为HoloMaterialTranslati
+onGui
+      if (this.tetraInsight$schematicSnapshot != null && ((HoloMaterialTranslationGui)this).hasFocus()) {
+                                                                                      ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloSchematicGuiMixin.java:80: 错误: 不兼容的类型: HoloSchematicGuiMixin无法转换为HoloSchematicGui
+      HoloSchematicGui self = (HoloSchematicGui)this;
+                                                ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloSchematicGuiMixin.java:165: 错误: 不兼容的类型: HoloSchematicGuiMixin无法转换为HoloSchematicGui
+      HoloSchematicGui self = (HoloSchematicGui)this;
+                                                ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloSchematicGuiMixin.java:182: 错误: 不兼容的类型: HoloSchematicGuiMixin无法转换为HoloSchematicGui
+      return tetraInsight$findToolbarWidth((HoloSchematicGui)this, 0, 0);
+                                                             ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloVariantDetailGuiMixin.java:371: 错误: 找不到符号
+               if (!ItemStack.isSameItemSameTags(candidateMaterials[index], requestedMaterials[index])
+                             ^
+  符号:   方法 isSameItemSameTags(ItemStack,ItemStack)
+  位置: 类 ItemStack
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\HoloVariantGroupGuiMixin.java:52: 错误: 不兼容的类型: HoloVariantGroupGuiMixin无法转换为GuiElement
+         (GuiElement)this, this.variantsContainer, HoloVariantGroupGui.class.getName(), category, outcomes, this.itemAn
+imations, 7
+                     ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\VerticalTabButtonGuiMixin.java:46: 错误: 不兼容的类型: VerticalTabButtonGuiMixin无法转换为VerticalTabButtonGui
+         VerticalTabButtonGui button = (VerticalTabButtonGui)this;
+                                                             ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\VerticalTabButtonGuiMixin.java:92: 错误: 不兼容的类型: VerticalTabButtonGuiMixin无法转换为VerticalTabButtonGui
+         boolean focused = ((VerticalTabButtonGui)this).hasFocus();
+                                                  ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\VerticalTabGroupGuiMixin.java:56: 错误: 不兼容的类型: VerticalTabGroupGuiMixin无法转换为VerticalTabGroupGui
+                  ((VerticalTabGroupGui)this).setActive(index);
+                                        ^
+D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\mix
+in\tetra\WorkbenchContainerMixin.java:35: 错误: 找不到符号
+         ToggleableSlot materialSlot = this.materialSlots[0];
+         ^
+  符号:   类 ToggleableSlot
+  位置: 类 WorkbenchContainerMixin
+注: D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\
+client\TetraInsightClientCommands.java使用了未经检查或不安全的操作。
+注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+注: 某些消息已经过简化; 请使用 -Xdiags:verbose 重新编译以获得完整输出
+41 个错误
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///D:/mod%E7%A7%BB%E6%A4%8D/2026-11-21/traveloptics-port/work/tetra_insight-project/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava' (registered by plugin class 'org.gradle.api.plugins.JavaBasePlugin').
+> Compilation failed; see the compiler output below.
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\i
+ntegration\tetra\TetraDataProbe.java:418: 错误: 不兼容的类型: TetraItemPredicate无法转换为ItemPredicate
+                 .forEach(predicate -> specialMaterialBuilder.add(new TetraDataProbe.SpecialMaterialMatcher(safeKey(def
+inition.key), predicate)));
+                                                                                                                       
+              ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\extraholopage\MyHoloMaterialGroupGuiMixin.java:52: 错误: 不兼容的类型: MyHoloMaterialGroupGuiMixin无法转换为GuiElement
+           (GuiElement)this, this.materialsContainer, "net.yiran.extraholopage.util.MyHoloMaterialGroupGui", category, 
+materials, this.itemAnimations, 7
+                       ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\extraholopage\MyHoloVariantGroupGuiMixin.java:54: 错误: 不兼容的类型: MyHoloVariantGroupGuiMixin无法转换为GuiElement
+           (GuiElement)this, this.variantsContainer, "net.yiran.extraholopage.util.MyHoloVariantGroupGui", category, ou
+tcomes, this.itemAnimations, 7
+                       ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\GuiSchematicListMixin.java:61: 错误: 不兼容的类型: GuiSchematicListMixin无法转换为GuiSchematicList
+        ((GuiSchematicList)this).addChild(this.tetraInsight$holoButton);
+                           ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\GuiStatBarMixin.java:52: 错误: 不兼容的类型: GuiStatBarMixin无法转换为GuiStatBar
+        if (((GuiStatBar)this).hasFocus() && this.tetraInsight$effectApplicability != null && cir.getReturnValue() != n
+ull) {
+                         ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloCraftRootGuiMixin.java:92: 错误: 不兼容的类型: HoloCraftRootGuiMixin无法转换为HoloCraftRootGui
+        ((HoloCraftRootGui)this).openFromWorkbench(item, itemStack, slot, null);
+                           ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloCraftRootGuiMixin.java:146: 错误: 不兼容的类型: HoloCraftRootGuiMixin无法转换为HoloCraftRootGui
+           ((HoloCraftRootGui)this).openFromWorkbench(item, itemStack, slot, schematic);
+                              ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloImprovementButtonMixin.java:55: 错误: 不兼容的类型: HoloImprovementButtonMixin无法转换为HoloImprovementButton
+        ((HoloImprovementButton)this).setWidth(this.label.getWidth() + 16);
+                                ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloImprovementGuiMixin.java:320: 错误: 不兼容的类型: HoloImprovementGuiMixin无法转换为GuiElement
+        GuiElement self = (GuiElement)this;
+                                      ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloImprovementListGuiMixin.java:132: 错误: 不兼容的类型: HoloImprovementListGuiMixin无法转换为GuiElement
+        ((GuiElement)this).addChild(this.tetraInsight$visibilityToggle);
+                     ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloImprovementListGuiMixin.java:136: 错误: 不兼容的类型: HoloImprovementListGuiMixin无法转换为GuiElement
+        ((GuiElement)this).addChild(this.tetraInsight$pageControls);
+                     ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloImprovementListGuiMixin.java:138: 错误: 不兼容的类型: HoloImprovementListGuiMixin无法转换为GuiElement
+        ((GuiElement)this).addChild(this.tetraInsight$backButton);
+                     ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloImprovementListGuiMixin.java:158: 错误: 不兼容的类型: HoloImprovementListGuiMixin无法转换为GuiElement
+        if (((GuiElement)this).isVisible()) {
+                         ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloMaterialApplicableMixin.java:46: 错误: 不兼容的类型: HoloMaterialApplicableMixin无法转换为HoloMaterialApplicable
+        HoloMaterialApplicable self = (HoloMaterialApplicable)this;
+                                                              ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloMaterialApplicableMixin.java:66: 错误: 不兼容的类型: HoloMaterialApplicableMixin无法转换为HoloMaterialApplicable
+        HoloMaterialApplicable self = (HoloMaterialApplicable)this;
+                                                              ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloMaterialApplicableMixin.java:89: 错误: 不兼容的类型: HoloMaterialApplicableMixin无法转换为HoloMaterialApplicable
+           HoloMaterialApplicable self = (HoloMaterialApplicable)this;
+                                                                 ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloMaterialDetailGuiMixin.java:44: 错误: 不兼容的类型: HoloMaterialDetailGuiMixin无法转换为HoloMaterialDetailGui
+        HoloMaterialDetailGui self = (HoloMaterialDetailGui)this;
+                                                            ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloMaterialGroupGuiMixin.java:48: 错误: 不兼容的类型: HoloMaterialGroupGuiMixin无法转换为GuiElement
+           (GuiElement)this, this.materialsContainer, HoloMaterialGroupGui.class.getName(), category, materials, this.i
+temAnimations, 7
+                       ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloMaterialListGuiMixin.java:67: 错误: 不兼容的类型: HoloMaterialListGuiMixin无法转换为HoloMaterialListGui
+        HoloMaterialListGui self = (HoloMaterialListGui)this;
+                                                        ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloMaterialTranslationGuiMixin.java:65: 错误: 不兼容的类型: HoloMaterialTranslationGuiMixin无法转换为HoloMaterialTransla
+tionGui
+        if (this.tetraInsight$schematicSnapshot != null && ((HoloMaterialTranslationGui)this).hasFocus()) {
+                                                                                        ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloSchematicGuiMixin.java:80: 错误: 不兼容的类型: HoloSchematicGuiMixin无法转换为HoloSchematicGui
+        HoloSchematicGui self = (HoloSchematicGui)this;
+                                                  ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloSchematicGuiMixin.java:165: 错误: 不兼容的类型: HoloSchematicGuiMixin无法转换为HoloSchematicGui
+        HoloSchematicGui self = (HoloSchematicGui)this;
+                                                  ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloSchematicGuiMixin.java:182: 错误: 不兼容的类型: HoloSchematicGuiMixin无法转换为HoloSchematicGui
+        return tetraInsight$findToolbarWidth((HoloSchematicGui)this, 0, 0);
+                                                               ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloVariantGroupGuiMixin.java:52: 错误: 不兼容的类型: HoloVariantGroupGuiMixin无法转换为GuiElement
+           (GuiElement)this, this.variantsContainer, HoloVariantGroupGui.class.getName(), category, outcomes, this.item
+Animations, 7
+                       ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\VerticalTabButtonGuiMixin.java:46: 错误: 不兼容的类型: VerticalTabButtonGuiMixin无法转换为VerticalTabButtonGui
+           VerticalTabButtonGui button = (VerticalTabButtonGui)this;
+                                                               ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\VerticalTabButtonGuiMixin.java:92: 错误: 不兼容的类型: VerticalTabButtonGuiMixin无法转换为VerticalTabButtonGui
+           boolean focused = ((VerticalTabButtonGui)this).hasFocus();
+                                                    ^
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\VerticalTabGroupGuiMixin.java:56: 错误: 不兼容的类型: VerticalTabGroupGuiMixin无法转换为VerticalTabGroupGui
+                    ((VerticalTabGroupGui)this).setActive(index);
+                                          ^
+  注: D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsigh
+t\client\TetraInsightClientCommands.java使用了未经检查或不安全的操作。
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\WorkbenchContainerMixin.java:10: 错误: 找不到符号
+  import se.mickelus.mutil.gui.ToggleableSlot;
+                              ^
+    符号:   类 ToggleableSlot
+    位置: 程序包 se.mickelus.mutil.gui
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\WorkbenchContainerMixin.java:25: 错误: 找不到符号
+     private ToggleableSlot[] materialSlots;
+             ^
+    符号:   类 ToggleableSlot
+    位置: 类 WorkbenchContainerMixin
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\WorkbenchContainerMixin.java:35: 错误: 找不到符号
+           ToggleableSlot materialSlot = this.materialSlots[0];
+           ^
+    符号:   类 ToggleableSlot
+    位置: 类 WorkbenchContainerMixin
+  注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+  注: 某些消息已经过简化; 请使用 -Xdiags:verbose 重新编译以获得完整输出
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\c
+lient\HoloMaterialDossierPanelGui.java:647: 错误: 找不到符号
+        return left != null && right != null && !left.isEmpty() && !right.isEmpty() && ItemStack.isSameItemSameTags(lef
+t, right);
+                                                                                                ^
+    符号:   方法 isSameItemSameTags(ItemStack,ItemStack)
+    位置: 类 ItemStack
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\c
+lient\PaginationRuntimeProbe.java:114: 错误: 找不到符号
+        BasicStatSorter attributeSorter = new BasicStatSorter(attributeGetter, Attributes.ATTACK_DAMAGE.getDescriptionI
+d(), StatFormat.twoDecimal);
+                                                                                                       ^
+    符号:   方法 getDescriptionId()
+    位置: 类型为Holder<Attribute>的变量 ATTACK_DAMAGE
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\i
+ntegration\tetra\FixedConsumableMaterialResolver.java:24: 错误: 找不到符号
+              boolean duplicate = resolved.stream().anyMatch(existing -> ItemStack.isSameItemSameTags(existing, stack) 
+&& existing.getCount() == stack.getCount());
+                                                                                  ^
+    符号:   方法 isSameItemSameTags(ItemStack,ItemStack)
+    位置: 类 ItemStack
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\i
+ntegration\tetra\MaterialCandidateEnumerator.java:128: 错误: 找不到符号
+                       attributeId != null ? attributeId.toString() : ((Attribute)entry.getKey()).getDescriptionId(), m
+odifier.getOperation().name(), modifier.getAmount()
+                                                                                                                       
+       ^
+    符号:   方法 getOperation()
+    位置: 类型为AttributeModifier的变量 modifier
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\i
+ntegration\tetra\MaterialCandidateEnumerator.java:128: 错误: 找不到符号
+                       attributeId != null ? attributeId.toString() : ((Attribute)entry.getKey()).getDescriptionId(), m
+odifier.getOperation().name(), modifier.getAmount()
+                                                                                                                       
+                                       ^
+    符号:   方法 getAmount()
+    位置: 类型为AttributeModifier的变量 modifier
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\i
+ntegration\tetra\MaterialTranslationGenerator.java:78: 错误: 找不到符号
+                 modifier.getOperation().name(),
+                         ^
+    符号:   方法 getOperation()
+    位置: 类型为AttributeModifier的变量 modifier
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\i
+ntegration\tetra\MaterialTranslationGenerator.java:79: 错误: 找不到符号
+                 modifier.getAmount(),
+                         ^
+    符号:   方法 getAmount()
+    位置: 类型为AttributeModifier的变量 modifier
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\i
+ntegration\tetra\MaterialUsageHierarchyResolver.java:123: 错误: 找不到符号
+              .getValues()
+              ^
+    符号:   方法 getValues()
+    位置: 类型为DefaultedRegistry<Item>的变量 ITEM
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\i
+ntegration\tetra\TetraDataProbe.java:368: 错误: 找不到符号
+                 .filter(matcher -> matcher.predicate().matches(stack))
+                                                       ^
+    符号:   方法 matches(ItemStack)
+    位置: 类 ItemPredicate
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloImprovementGuiMixin.java:458: 错误: 找不到符号
+           return Component.translatable(enchantment.getDescriptionId()).getString();
+                                                    ^
+    符号:   方法 getDescriptionId()
+    位置: 类型为Enchantment的变量 enchantment
+  D:\mod移植\2026-11-21\traveloptics-port\work\tetra_insight-project\src\main\java\io\github\createdelight\tetrainsight\m
+ixin\tetra\HoloVariantDetailGuiMixin.java:371: 错误: 找不到符号
+                 if (!ItemStack.isSameItemSameTags(candidateMaterials[index], requestedMaterials[index])
+                               ^
+    符号:   方法 isSameItemSameTags(ItemStack,ItemStack)
+    位置: 类 ItemStack
+  41 个错误
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 24s
+2 actionable tasks: 2 executed

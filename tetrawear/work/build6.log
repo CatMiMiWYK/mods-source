@@ -1,0 +1,83 @@
+﻿Starting a Gradle Daemon, 2 incompatible and 3 stopped Daemons could not be reused, use --status for details
+
+> Configure project :
+Creating Minecraft artifacts without recompilation.
+[neoforge-mirror] rewritten Mojang Meta -> file:/D:/mod移植/2026-11-13/reference/work/local-maven/
+[neoforge-mirror] rewritten NeoForged Releases -> https://bmclapi2.bangbang93.com/maven/
+
+> Task :createMinecraftArtifacts UP-TO-DATE
+
+> Task :compileJava
+gradlew.bat : D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeDamageMobEf
+fect.java:49: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+所在位置 行:15 字符: 2125
++ ... k-21.0.12'; & 'D:\mod移植\2026-11-13\addons\tetracompat\gradlew.bat' -p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\mod移植\2026-1...>) 已过时, 且标记为待删除:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
+                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeDamageMobEffect.java:50: 
+警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+        super.initializeClient(consumer);
+             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeKnockbackMobEffect.java:4
+9: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+    public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
+                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeKnockbackMobEffect.java:5
+0: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+        super.initializeClient(consumer);
+             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\evade\EvadeMobEffect.java:43: 警告: [rem
+oval] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+    public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
+                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\evade\EvadeMobEffect.java:44: 警告: [rem
+oval] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+        super.initializeClient(consumer);
+             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\inertia\InertiaMobEffect.java:49: 警告: 
+[removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+    public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
+                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\inertia\InertiaMobEffect.java:50: 警告: 
+[removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+        super.initializeClient(consumer);
+             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotMobEffect
+.java:51: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+    public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
+                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotMobEffect
+.java:52: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+        super.initializeClient(consumer);
+             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepMobEffect.java:79
+: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+    public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
+                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepMobEffect.java:80
+: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+        super.initializeClient(consumer);
+             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\item\ModularArmor.java:136: 警告: [removal] Item
+ 中的 initializeClient(Consumer<IClientItemExtensions>) 已过时, 且标记为待删除
+    public void initializeClient(Consumer<IClientItemExtensions> consumer) {
+                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\item\ModularArmor.java:137: 警告: [removal] Item
+ 中的 initializeClient(Consumer<IClientItemExtensions>) 已过时, 且标记为待删除
+        super.initializeClient(consumer);
+             ^
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+注: 某些输入文件使用了未经检查或不安全的操作。
+注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+14 个警告
+
+[Incubating] Problems report is available at: file:///D:/mod%E7%A7%BB%E6%A4%8D/2026-11-13/addons/tetrawear/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 12s
+2 actionable tasks: 1 executed, 1 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.6.1/userguide/configuration_cache_enabling.html

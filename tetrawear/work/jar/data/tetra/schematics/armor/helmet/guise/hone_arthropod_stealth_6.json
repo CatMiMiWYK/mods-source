@@ -1,0 +1,27 @@
+{
+    "replace": true,
+    "slots": [ "helmet/attachment" ],
+    "materialSlotCount": 0,
+    "hone": true,
+    "rarity": "hone",
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 80,
+        "textureY": 16
+    },
+    "requirement": {
+        "type": "tetra:improvement",
+        "improvement": "guise_hone/arthropod_stealth",
+        "level": 5
+    },
+    "outcomes": [
+        {
+            "experienceCost": 3,
+            "improvements": {
+                "guise_hone/arthropod_stealth": 6
+            }
+        }
+    ]
+}
+

@@ -1,0 +1,35 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "universalscroll"
+version = "1.0.0"
+displayName = "Bai's Treasure Box"
+authors = "Yiran"
+logoFile = "universalscroll.png"
+description = '''
+Bai's Treasure Box: a small white box from the future that holds every Tetra schematic.
+Its All-Purpose Scroll can stand in for any scroll and takes you straight to any loaded schematic.
+'''
+
+[[dependencies.universalscroll]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.universalscroll]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.universalscroll]]
+modId = "tetra"
+type = "required"
+versionRange = "[7.0.0,)"
+ordering = "NONE"
+side = "BOTH"

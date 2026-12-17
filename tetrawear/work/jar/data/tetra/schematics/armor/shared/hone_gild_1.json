@@ -1,0 +1,61 @@
+{
+    "replace": true,
+    "localizationKey": "shared/hone_gild_1",
+    "slots": [
+        "boots/lining",
+        "boots/body",
+        "boots/attachment",
+        "chest/inner",
+        "chest/outer",
+        "chest/arms",
+        "leggings/lining",
+        "leggings/cover",
+        "leggings/attachment",
+        "helmet/lining",
+        "helmet/cover",
+        "helmet/attachment"
+    ],
+    "hone": true,
+    "rarity": "hone",
+    "displayType": "major",
+    "glyph": {
+        "textureX": 112,
+        "textureY": 240
+    },
+    "materialSlotCount": 1,
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:locked",
+                "key": "tetra:hone/gild_1"
+            },
+            {
+                "type": "tetra:not",
+                "requirement": {
+                    "type": "tetra:improvement",
+                    "improvement": "hone_gild"
+                }
+            },
+            {
+                "type": "tetra:slot",
+                "empty": false
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "material": {
+                "items": [ "minecraft:gold_nugget" ],
+                "count": 3
+            },
+            "requiredTools": {
+                "hammer_dig": "minecraft:stone"
+            },
+            "experienceCost": 3,
+            "improvements": {
+                "hone_gild": 1
+            }
+        }
+    ]
+}

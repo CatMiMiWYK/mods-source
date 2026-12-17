@@ -1,0 +1,89 @@
+[
+    {
+        "key": "guise_hone/skeletal_sway",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "effects": {
+            "skeletalSway": 4
+        }
+    },
+    {
+        "key": "guise_hone/skeletal_sway",
+        "level": 2,
+        "aspects": {
+            "honed": 2
+        },
+        "effects": {
+            "skeletalSway": 8
+        }
+    },
+    {
+        "key": "guise_hone/skeletal_sway",
+        "level": 3,
+        "integrity": -1,
+        "aspects": {
+            "honed": 3
+        },
+        "effects": {
+            "skeletalSway": 12
+        }
+    },
+    {
+        "key": "guise_hone/skeletal_sway",
+        "level": 4,
+        "integrity": -1,
+        "aspects": {
+            "honed": 4
+        },
+        "effects": {
+            "skeletalSway": 16
+        }
+    },
+    {
+        "key": "guise_hone/skeletal_sway",
+        "level": 5,
+        "integrity": -2,
+        "aspects": {
+            "honed": 5
+        },
+        "effects": {
+            "skeletalSway": 20
+        }
+    },
+    {
+        "key": "guise_hone/skeletal_sway",
+        "level": 6,
+        "integrity": -2,
+        "aspects": {
+            "honed": 6
+        },
+        "effects": {
+            "skeletalSway": 24
+        }
+    },
+    {
+        "key": "guise_hone/skeletal_sway",
+        "level": 7,
+        "integrity": -3,
+        "aspects": {
+            "honed": 7
+        },
+        "effects": {
+            "skeletalSway": 28
+        }
+    },
+    {
+        "key": "guise_hone/skeletal_sway",
+        "level": 8,
+        "integrity": -3,
+        "aspects": {
+            "honed": 8
+        },
+        "effects": {
+            "skeletalSway": 32
+        }
+    }
+]
+

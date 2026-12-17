@@ -1,0 +1,52 @@
+{
+    "replace": true,
+    "slots": [ "helmet/cover" ],
+    "type": "tetra:basic_major_module",
+    "improvements": [
+        "tetra:armor/helmet/trim",
+        "tetra:armor/helmet/cover/diving_cap/",
+        "tetra:armor/helmet/cover/shared/",
+        "tetra:armor/helmet/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "key": "diving_cap/turtle_scute",
+            "durability": 275,
+            "integrity": -1,
+            "magicCapacity": 50,
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "turtle_glyph",
+                "textureX": 16,
+                "textureY": 16
+            },
+            "attributes": {
+                "generic.armor": 2,
+                "tetrawear:agility": -1
+            },
+            "effects": {
+                "waterBreathing": 10
+            },
+            "aspects": {
+                "armor": 2,
+                "armor_head": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "models": [
+                {
+                    "location": "minecraft:item/turtle_helmet"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "head" ],
+                    "texture": "minecraft:models/armor/turtle_layer_1"
+                }
+            ]
+        }
+    ]
+}

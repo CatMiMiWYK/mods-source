@@ -1,0 +1,43 @@
+[
+    {
+        "key": "shroud/shadow_dance",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "effects": {
+            "shadowstep": [ 0, 2 ]
+        }
+    },
+    {
+        "key": "shroud/shadow_dance",
+        "level": 2,
+        "aspects": {
+            "honed": 2
+        },
+        "effects": {
+            "shadowstep": [ 0, 4 ]
+        }
+    },
+    {
+        "key": "shroud/shadow_dance",
+        "level": 3,
+        "aspects": {
+            "honed": 3
+        },
+        "effects": {
+            "shadowstep": [ 0, 6 ]
+        }
+    },
+    {
+        "key": "shroud/shadow_dance",
+        "level": 4,
+        "aspects": {
+            "honed": 4
+        },
+        "effects": {
+            "shadowstep": [ 0, 8 ]
+        }
+    }
+]
+

@@ -1,0 +1,26 @@
+[
+    {
+        "materials": [ "tetra:dye/" ],
+        "key": "dye/",
+        "group": "dye",
+        "level": 0,
+        "aspects": {
+            "dyed": 1
+        },
+        "extract": {
+            "availableTextures": [ "dye" ],
+            "models": [
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/outer/vest/"
+                },
+                {
+                    "type": "tetra:grid_texture",
+                    "location": "tetrawear:item/module/chest/outer/vest/"
+                }
+            ]
+        }
+    }
+]

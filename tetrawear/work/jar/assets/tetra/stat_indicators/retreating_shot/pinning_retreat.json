@@ -1,0 +1,26 @@
+{
+    "key": "tetra.stats.pinning_retreat",
+    "texture": "tetrawear:textures/gui/glyphs.png",
+    "textureX": 40,
+    "textureY": 144,
+    "stat": {
+        "type": "tetra:effect_efficiency",
+        "effect": "retreatingShot"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.pinning_retreat.tooltip",
+        "stats": [
+            {
+                "type": "tetra:effect_efficiency",
+                "effect": "retreatingShot"
+            }
+        ],
+        "formatters": [
+            {
+                "type": "tetra:basic",
+                "format": "double_decimal"
+            }
+        ]
+    }
+}

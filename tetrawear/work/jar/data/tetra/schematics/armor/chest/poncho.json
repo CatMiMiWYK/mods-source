@@ -1,0 +1,159 @@
+{
+    "replace": true,
+    "slots": [ "chest/arms" ],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 144,
+        "textureY": 16
+    },
+    "translation": {
+        "durability": 1,
+        "magicCapacity": 3
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:fabric/" ],
+            "countFactor": 2,
+            "moduleKey": "armor/chest/poncho",
+            "moduleVariant": "poncho/"
+        },
+
+        {
+            "material": {
+                "items": [ "minecraft:white_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/poncho",
+            "moduleVariant": "poncho/white_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:light_gray_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/poncho",
+            "moduleVariant": "poncho/light_gray_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:gray_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/poncho",
+            "moduleVariant": "poncho/gray_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:black_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/poncho",
+            "moduleVariant": "poncho/black_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:brown_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/poncho",
+            "moduleVariant": "poncho/brown_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:red_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/poncho",
+            "moduleVariant": "poncho/red_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:orange_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/poncho",
+            "moduleVariant": "poncho/orange_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:yellow_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/poncho",
+            "moduleVariant": "poncho/yellow_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:lime_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/poncho",
+            "moduleVariant": "poncho/lime_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:green_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/poncho",
+            "moduleVariant": "poncho/green_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:cyan_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/poncho",
+            "moduleVariant": "poncho/cyan_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:light_blue_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/poncho",
+            "moduleVariant": "poncho/light_blue_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:blue_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/poncho",
+            "moduleVariant": "poncho/blue_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:purple_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/poncho",
+            "moduleVariant": "poncho/purple_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:magenta_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/poncho",
+            "moduleVariant": "poncho/magenta_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:pink_carpet" ],
+                "count": 2
+            },
+            "moduleKey": "armor/chest/poncho",
+            "moduleVariant": "poncho/pink_carpet"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:wandering_trader_spawn_egg" ]
+            },
+            "moduleKey": "armor/chest/poncho",
+            "moduleVariant": "poncho/trader_carpet"
+        }
+    ]
+}

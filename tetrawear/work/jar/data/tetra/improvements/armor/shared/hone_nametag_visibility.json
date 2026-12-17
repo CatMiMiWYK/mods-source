@@ -1,0 +1,45 @@
+[
+    {
+        "key": "wear_hone/nametag_visibility",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "attributes": {
+            "forge:nametag_distance": -5
+        }
+    },
+    {
+        "key": "wear_hone/nametag_visibility",
+        "level": 2,
+        "integrity": -1,
+        "aspects": {
+            "honed": 2
+        },
+        "attributes": {
+            "forge:nametag_distance": -10
+        }
+    },
+    {
+        "key": "wear_hone/nametag_visibility",
+        "level": 3,
+        "integrity": -1,
+        "aspects": {
+            "honed": 3
+        },
+        "attributes": {
+            "forge:nametag_distance": -15
+        }
+    },
+    {
+        "key": "wear_hone/nametag_visibility",
+        "level": 4,
+        "integrity": -2,
+        "aspects": {
+            "honed": 4
+        },
+        "attributes": {
+            "forge:nametag_distance": -20
+        }
+    }
+]

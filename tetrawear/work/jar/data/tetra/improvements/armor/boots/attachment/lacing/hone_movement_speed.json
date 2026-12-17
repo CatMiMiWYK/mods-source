@@ -1,0 +1,90 @@
+[
+    {
+        "key": "boots_lacing_hone/movement_speed",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "attributes": {
+            "**generic.movement_speed": 0.02
+        }
+    },
+    {
+        "key": "boots_lacing_hone/movement_speed",
+        "level": 2,
+        "integrity": -1,
+        "aspects": {
+            "honed": 2
+        },
+        "attributes": {
+            "**generic.movement_speed": 0.04
+        }
+    },
+    {
+        "key": "boots_lacing_hone/movement_speed",
+        "level": 3,
+        "integrity": -1,
+        "aspects": {
+            "honed": 3
+        },
+        "attributes": {
+            "**generic.movement_speed": 0.06
+        }
+    },
+    {
+        "key": "boots_lacing_hone/movement_speed",
+        "level": 4,
+        "integrity": -2,
+        "aspects": {
+            "honed": 4
+        },
+        "attributes": {
+            "**generic.movement_speed": 0.08
+        }
+    },
+    {
+        "key": "boots_lacing_hone/movement_speed",
+        "level": 5,
+        "integrity": -2,
+        "aspects": {
+            "honed": 5
+        },
+        "attributes": {
+            "**generic.movement_speed": 0.1
+        }
+    },
+    {
+        "key": "boots_lacing_hone/movement_speed",
+        "level": 6,
+        "integrity": -3,
+        "aspects": {
+            "honed": 6
+        },
+        "attributes": {
+            "**generic.movement_speed": 0.12
+        }
+    },
+    {
+        "key": "boots_lacing_hone/movement_speed",
+        "level": 7,
+        "integrity": -3,
+        "aspects": {
+            "honed": 7
+        },
+        "attributes": {
+            "**generic.movement_speed": 0.14
+        }
+    },
+    {
+        "key": "boots_lacing_hone/movement_speed",
+        "level": 8,
+        "integrity": -4,
+        "aspects": {
+            "honed": 8
+        },
+        "attributes": {
+            "**generic.movement_speed": 0.16
+        }
+    }
+]
+

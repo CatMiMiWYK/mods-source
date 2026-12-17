@@ -1,0 +1,27 @@
+{
+    "replace": true,
+    "slots": [ "helmet/attachment" ],
+    "materialSlotCount": 0,
+    "hone": true,
+    "rarity": "hone",
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 80,
+        "textureY": 16
+    },
+    "requirement": {
+        "type": "tetra:improvement",
+        "improvement": "guise_hone/skitter",
+        "level": 2
+    },
+    "outcomes": [
+        {
+            "experienceCost": 1,
+            "improvements": {
+                "guise_hone/skitter": 3
+            }
+        }
+    ]
+}
+

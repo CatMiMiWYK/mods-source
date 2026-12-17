@@ -1,0 +1,79 @@
+{
+    "replace": true,
+    "slots": [ "boots/lining" ],
+    "type": "tetra:basic_major_module",
+    "namePriority": "lower",
+    "improvements": [
+        "tetra:armor/boots/lining/standard_lining/",
+        "tetra:armor/boots/lining/shared/",
+        "tetra:armor/boots/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "materials": [ "tetra:fabric/", "tetra:fibre/", "tetra:misc/forged_mesh" ],
+            "key": "standard_lining/",
+            "durability": -20,
+            "integrity": 1,
+            "aspects": {
+                "armor": 2,
+                "armor_feet": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "extract": {
+                "durability": 0.2,
+                "integrity": 1,
+                "magicCapacity": 1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 144
+                },
+                "availableTextures": [ "default", "forged_mesh" ],
+                "models": [
+                    {
+                        "location": "tetrawear:item/module/boots/lining/standard/"
+                    },
+                    {
+                        "type": "tetrawear:humanoid",
+                        "layer": "inner",
+                        "parts": [ "leftLeg", "rightLeg" ],
+                        "texture": "tetrawear:model/module/boots/lining/standard/"
+                    }
+                ]
+            }
+        },
+        {
+            "key": "standard_lining/makeshift",
+            "durability": 20,
+            "integrity": 3,
+            "magicCapacity": 50,
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "textureX": 144
+            },
+            "aspects": {
+                "armor": 2,
+                "armor_feet": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/boots/lining/standard/default",
+                    "tint": "hide"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "leftLeg", "rightLeg" ],
+                    "texture": "tetrawear:model/module/boots/lining/standard/default",
+                    "tint": "hide"
+                }
+            ]
+        }
+    ]
+}

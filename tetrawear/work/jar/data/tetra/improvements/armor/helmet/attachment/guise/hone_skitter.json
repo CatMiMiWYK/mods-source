@@ -1,0 +1,45 @@
+[
+    {
+        "key": "guise_hone/skitter",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "effects": {
+            "skitter": 2
+        }
+    },
+    {
+        "key": "guise_hone/skitter",
+        "level": 2,
+        "aspects": {
+            "honed": 2
+        },
+        "effects": {
+            "skitter": 4
+        }
+    },
+    {
+        "key": "guise_hone/skitter",
+        "level": 3,
+        "integrity": -1,
+        "aspects": {
+            "honed": 3
+        },
+        "effects": {
+            "skitter": 6
+        }
+    },
+    {
+        "key": "guise_hone/skitter",
+        "level": 4,
+        "integrity": -1,
+        "aspects": {
+            "honed": 4
+        },
+        "effects": {
+            "skitter": 8
+        }
+    }
+]
+

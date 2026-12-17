@@ -1,0 +1,54 @@
+{
+    "type": "tetra:default",
+    "key": "tetra.stats.energy_harvest_speed",
+    "contexts": [ "tetra:workbench", "tetra:holosphere" ],
+    "min": 0,
+    "max": 100,
+    "stat": {
+        "type": "tetra:multiply",
+        "stats": [
+            {
+                "type": "tetra:sum",
+                "stats": [
+                    {
+                        "type": "tetra:attribute_multiplier",
+                        "attribute": "tetrawear:energy_harvest_speed"
+                    }
+                ],
+                "offset": -1
+            }
+        ],
+        "factor": 100
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "percentage",
+        "diff_format": "percentage"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.energy_harvest_speed.tooltip",
+        "stats": [
+            {
+                "type": "tetra:multiply",
+                "stats": [
+                    {
+                        "type": "tetra:sum",
+                        "stats": [
+                            {
+                                "type": "tetra:attribute_multiplier",
+                                "attribute": "tetrawear:energy_harvest_speed"
+                            }
+                        ],
+                        "offset": -1
+                    }
+                ],
+                "factor": 100
+            }
+        ],
+        "formatters": [
+            { "type": "tetra:basic", "format": "percentage" }
+        ]
+    },
+    "generateSorter": true
+}

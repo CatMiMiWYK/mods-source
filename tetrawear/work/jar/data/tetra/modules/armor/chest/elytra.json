@@ -1,0 +1,44 @@
+{
+    "replace": true,
+    "slots": [ "chest/outer" ],
+    "type": "tetra:basic_major_module",
+    "namePriority": "HIGH",
+    "improvements": [
+        "tetra:armor/chest/outer/elytra/",
+        "tetra:armor/chest/outer/shared/",
+        "tetra:armor/chest/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "key": "elytra/elytra",
+            "integrity": -2,
+            "durability": 412,
+            "effects": {
+                "elytra": 1
+            },
+            "attributes": {
+                "tetrawear:agility": -2
+            },
+            "aspects": {
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "d6b6c2",
+                "textureX": 32
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/outer/elytra/default"
+                },
+                {
+                    "type": "tetrawear:elytra"
+                }
+            ]
+        }
+    ]
+}

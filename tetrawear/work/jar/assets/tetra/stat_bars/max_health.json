@@ -1,0 +1,33 @@
+{
+    "type": "tetra:default",
+    "key": "tetra.stats.max_health",
+    "contexts": [ "tetra:workbench", "tetra:holosphere" ],
+    "min": -20,
+    "max": 20,
+    "split": true,
+    "stat": {
+        "type": "tetra:attribute",
+        "attribute": "generic.max_health",
+        "ignoreBase": true
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "single_decimal_signed",
+        "diff_format": "single_decimal"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.max_health.tooltip",
+        "stats": [
+            {
+                "type": "tetra:attribute",
+                "attribute": "generic.max_health",
+                "ignoreBase": true
+            }
+        ],
+        "formatters": [
+            { "type": "tetra:basic", "format": "single_decimal_signed" }
+        ]
+    },
+    "generateSorter": true
+}

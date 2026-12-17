@@ -1,0 +1,38 @@
+{
+    "replace": true,
+    "slots": [
+        "helmet/lining"
+    ],
+    "materialSlotCount": 0,
+    "hone": true,
+    "rarity": "hone",
+    "displayType": "major",
+    "glyph": {
+        "textureX": 32,
+        "textureY": 240
+    },
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:improvement",
+                "improvement": "helmet_lining_hone/harvest_speed",
+                "level": 2
+            },
+            {
+                "type": "tetra:aspect",
+                "aspect": "honed",
+                "level": { "min": 12 }
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "experienceCost": 3,
+            "improvements": {
+                "helmet_lining_hone/harvest_speed": 3
+            }
+        }
+    ]
+}
+

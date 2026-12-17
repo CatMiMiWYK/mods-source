@@ -1,0 +1,11 @@
+{
+    "material": {
+        "items": [ "minecraft:phantom_membrane" ],
+        "count": 2
+    },
+    "requiredTools": {
+        "cut": 3
+    },
+    "moduleKey": "chest/elytra",
+    "moduleVariant": "elytra/elytra"
+}

@@ -1,0 +1,69 @@
+{
+    "replace": true,
+    "slots": [ "chest/arms" ],
+    "type": "tetra:basic_major_module",
+    "namePriority": "LOW",
+    "improvements": [
+        "tetra:armor/chest/arms/heavy_shoulderguards/curved/",
+        "tetra:armor/chest/arms/heavy_shoulderguards/shared/",
+        "tetra:armor/chest/arms/shared/",
+        "tetra:armor/chest/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "materials": [ "tetra:skin/", "tetra:scale/" ],
+            "key": "heavy_shoulderguards/",
+            "attributes": {
+                "generic.armor": 0.3,
+                "generic.armor_toughness": 0.5,
+                "tetrawear:agility": -1.5
+            },
+            "integrity": -1,
+            "durability": 52,
+            "aspects": {
+                "armor": 1,
+                "armor_heavy": 1,
+                "armor_chest": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "extract": {
+                "primaryAttributes": {
+                    "generic.armor": 0.25,
+                    "generic.armor_toughness": 0.15
+                },
+                "tertiaryAttributes": {
+                    "generic.armor": 0.25,
+                    "generic.armor_toughness": 0.15
+                },
+                "durability": 0.15,
+                "integrity": -0.2,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 96,
+                    "textureY": 16
+                },
+                "availableTextures": [ "skin", "scale" ],
+                "models": [
+                    {
+                        "location": "tetrawear:item/module/chest/arms/heavy_shoulderguards/"
+                    },
+                    {
+                        "type": "tetrawear:humanoid",
+                        "layer": "inner",
+                        "parts": [ "leftArm", "rightArm" ],
+                        "texture": "tetrawear:model/module/chest/arms/heavy_shoulderguards/base_curved_"
+                    },
+                    {
+                        "type": "tetrawear:custom",
+                        "model": "tetrawear:heavy_shoulderguards/body_curved",
+                        "texture": "tetrawear:model/module/chest/arms/heavy_shoulderguards/spaulders_curved_"
+                    }
+                ]
+            }
+        }
+    ]
+}

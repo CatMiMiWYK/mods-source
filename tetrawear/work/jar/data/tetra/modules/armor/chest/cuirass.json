@@ -1,0 +1,63 @@
+{
+    "replace": true,
+    "slots": [ "chest/outer" ],
+    "type": "tetra:basic_major_module",
+    "improvements": [
+        "tetra:armor/chest/trim",
+        "tetra:armor/chest/outer/cuirass/",
+        "tetra:armor/chest/outer/shared/",
+        "tetra:armor/chest/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "materials": [ "tetra:metal/", "tetra:gem/", "tetra:scale/" ],
+            "key": "cuirass/",
+            "attributes": {
+                "generic.armor": 4.2,
+                "tetrawear:agility": -4,
+                "generic.armor_toughness": -2
+            },
+            "aspects": {
+                "armor": 2,
+                "armor_chest": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "durability": -20,
+            "extract": {
+                "primaryAttributes": {
+                    "generic.armor": 0.6,
+                    "generic.armor_toughness": 0.7
+                },
+                "secondaryAttributes": {
+                    "generic.armor": -0.4
+                },
+                "tertiaryAttributes": {
+                    "generic.armor": -0.3
+                },
+                "durability": 0.8,
+                "integrity": -1,
+                "magicCapacity": 1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 0
+                },
+                "availableTextures": [ "heavy", "shiny", "metal" ],
+                "models": [
+                    {
+                        "location": "tetrawear:item/module/chest/outer/cuirass/"
+                    },
+                    {
+                        "type": "tetrawear:humanoid",
+                        "layer": "outer",
+                        "parts": [ "body" ],
+                        "texture": "tetrawear:model/module/chest/outer/cuirass/"
+                    }
+                ]
+            }
+        }
+    ]
+}

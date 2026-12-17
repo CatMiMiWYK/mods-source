@@ -1,0 +1,68 @@
+{
+    "$schema": "https://tetra.mickelus.se/schemas/1.20/modules/module.schema.json",
+    "replace": true,
+    "slots": [ "leggings/cover" ],
+    "type": "tetra:basic_major_module",
+    "improvements": [
+        "tetra:armor/leggings/cover/heavy_legplates/vent/",
+        "tetra:armor/leggings/cover/heavy_legplates/shared/",
+        "tetra:armor/leggings/cover/shared/",
+        "tetra:armor/leggings/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "tweakKey": "tetra:armor/leggings/heavy_legplates_vent",
+    "variants": [
+        {
+            "materials": [ "tetra:misc/vent_plate" ],
+            "key": "heavy_legplates/",
+            "integrity": -2,
+            "durability": 100,
+            "attributes": {
+                "generic.armor": 6.5,
+                "generic.armor_toughness": 4.5,
+                "tetrawear:agility": -3,
+                "**tetrawear:dodge_strength": -0.2,
+                "**forge:swim_speed": -0.2
+            },
+            "aspects": {
+                "armor": 2,
+                "armor_heavy": 2,
+                "armor_legs": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/leggings/cover/heavy_legplates/vent_default"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "leftLeg", "rightLeg" ],
+                    "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/vent_base_default"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:heavy_legplates/vent_left",
+                    "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/vent_sides_default"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:heavy_legplates/vent_right",
+                    "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/vent_sides_default"
+                }
+            ],
+            "extract": {
+                "durability": 0.8,
+                "magicCapacity": 1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 208,
+                    "textureY": 16
+                }
+            }
+        }
+    ]
+}

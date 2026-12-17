@@ -1,0 +1,40 @@
+[
+    {
+        "materials": [ "tetra:metal/", "tetra:gem/", "tetra:scale/" ],
+        "key": "armwraps/vambraces/",
+        "group": "vambraces",
+        "level": 0,
+        "attributes": {
+            "tetrawear:energy_armor": 0.5,
+            "tetrawear:energy_toughness": 0.3
+        },
+        "aspects": {
+            "active_armor": 1
+        },
+        "extract": {
+            "durability": 0.1,
+            "integrity": -1,
+            "primaryAttributes": {
+                "tetrawear:energy_armor": 0.8,
+                "tetrawear:energy_toughness": 0.3
+            },
+            "secondaryAttributes": {
+                "tetrawear:energy_armor": 0.4,
+                "tetrawear:energy_toughness": 0.2
+            },
+            "availableTextures": [ "metal" ],
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/armwraps/vambraces/",
+                    "renderLayer": "HIGH"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/armwraps/vambraces/"
+                }
+            ]
+        }
+    }
+]

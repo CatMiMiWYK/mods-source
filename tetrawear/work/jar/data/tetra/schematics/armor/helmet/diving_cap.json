@@ -1,0 +1,21 @@
+{
+    "replace": true,
+    "slots": [ "helmet/cover" ],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 16,
+        "textureY": 16
+    },
+    "outcomes": [
+        {
+            "material": {
+                "items": [ "minecraft:scute" ],
+                "count": 5
+            },
+            "moduleKey": "armor/helmet/diving_cap",
+            "moduleVariant": "diving_cap/turtle_scute"
+        }
+    ]
+}

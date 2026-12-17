@@ -1,0 +1,9 @@
+{
+    "item": "tetrawear:modular_leggings",
+    "icon": {
+        "textureLocation": "tetrawear:textures/gui/holo.png",
+        "textureX": 114,
+        "textureY": 0
+    },
+    "position": 10
+}

@@ -1,0 +1,32 @@
+{
+    "replace": true,
+    "slots": [ "boots/sole" ],
+    "type": "tetra:basic_module",
+    "variants": [
+        {
+            "materials": [ "tetra:skin/", "tetra:scale/" ],
+            "key": "snowwalker_sole/",
+            "effects": {
+                "snowWalker": 1
+            },
+            "extract": {
+                "durability": 0.1,
+                "integrity": -1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 40,
+                    "textureY": 112
+                },
+                "availableTextures": [ "default" ],
+                "models": [
+                    {
+                        "type": "tetrawear:humanoid",
+                        "layer": "inner",
+                        "parts": [ "leftLeg", "rightLeg" ],
+                        "texture": "tetrawear:model/module/boots/sole/sole/"
+                    }
+                ]
+            }
+        }
+    ]
+}

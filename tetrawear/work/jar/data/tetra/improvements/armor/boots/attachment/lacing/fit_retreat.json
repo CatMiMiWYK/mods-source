@@ -1,0 +1,22 @@
+[
+    {
+        "materials": [ "tetra:fibre/" ],
+        "key": "lacing/fit_retreat/",
+        "level": 0,
+        "aspects": {
+            "fit": 1,
+            "fit_retreat": 1
+        },
+        "effects": {
+            "retreatingShot": 2
+        },
+        "extract": {
+            "primaryEffects": {
+                "retreatingShot": 1
+            },
+            "tertiaryEffects": {
+                "retreatingShot": 1
+            }
+        }
+    }
+]

@@ -1,0 +1,74 @@
+[
+    {
+        "predicate": {
+            "items": [ "minecraft:leather_chestplate" ]
+        },
+        "item": "tetrawear:modular_chest",
+        "modules": {
+            "chest/inner": ["armor/chest/harness", "harness/makeshift"],
+            "chest/outer": ["armor/chest/vest", "vest/leather"],
+            "chest/arms": ["armor/chest/shoulderguards", "shoulderguards/leather"]
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:chainmail_chestplate" ]
+        },
+        "item": "tetrawear:modular_chest",
+        "modules": {
+            "chest/inner": ["armor/chest/harness", "harness/makeshift"],
+            "chest/outer": ["armor/chest/chainmail", "chainmail/iron"],
+            "chest/arms": ["armor/chest/shoulderguards", "shoulderguards/chainmail"]
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:golden_chestplate" ]
+        },
+        "item": "tetrawear:modular_chest",
+        "modules": {
+            "chest/inner": ["armor/chest/harness", "harness/makeshift"],
+            "chest/outer": ["armor/chest/cuirass", "cuirass/gold"],
+            "chest/arms": ["armor/chest/shoulderguards", "shoulderguards/gold"]
+        },
+        "improvements": {
+            "chest/outer:dazzling": 0
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:iron_chestplate" ]
+        },
+        "item": "tetrawear:modular_chest",
+        "modules": {
+            "chest/inner": ["armor/chest/harness", "harness/makeshift"],
+            "chest/outer": ["armor/chest/cuirass", "cuirass/iron"],
+            "chest/arms": ["armor/chest/shoulderguards", "shoulderguards/iron"]
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:diamond_chestplate" ]
+        },
+        "item": "tetrawear:modular_chest",
+        "modules": {
+            "chest/inner": ["armor/chest/harness", "harness/makeshift"],
+            "chest/outer": ["armor/chest/cuirass", "cuirass/diamond"],
+            "chest/arms": ["armor/chest/shoulderguards", "shoulderguards/diamond"]
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:netherite_chestplate" ]
+        },
+        "item": "tetrawear:modular_chest",
+        "modules": {
+            "chest/inner": ["armor/chest/harness", "harness/makeshift"],
+            "chest/outer": ["armor/chest/cuirass", "cuirass/netherite"],
+            "chest/arms": ["armor/chest/shoulderguards", "shoulderguards/netherite"]
+        },
+        "improvements": {
+            "chest/outer:unyielding": 0
+        }
+    }
+]

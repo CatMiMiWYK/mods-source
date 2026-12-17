@@ -1,0 +1,89 @@
+[
+    {
+        "key": "armwraps_hone/energy_attack_cost",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "attributes": {
+            "**tetrawear:energy_attack_cost": -0.05
+        }
+    },
+    {
+        "key": "armwraps_hone/energy_attack_cost",
+        "level": 2,
+        "aspects": {
+            "honed": 2
+        },
+        "attributes": {
+            "**tetrawear:energy_attack_cost": -0.10
+        }
+    },
+    {
+        "key": "armwraps_hone/energy_attack_cost",
+        "level": 3,
+        "integrity": -1,
+        "aspects": {
+            "honed": 3
+        },
+        "attributes": {
+            "**tetrawear:energy_attack_cost": -0.15
+        }
+    },
+    {
+        "key": "armwraps_hone/energy_attack_cost",
+        "level": 4,
+        "integrity": -1,
+        "aspects": {
+            "honed": 4
+        },
+        "attributes": {
+            "**tetrawear:energy_attack_cost": -0.20
+        }
+    },
+    {
+        "key": "armwraps_hone/energy_attack_cost",
+        "level": 5,
+        "integrity": -2,
+        "aspects": {
+            "honed": 5
+        },
+        "attributes": {
+            "**tetrawear:energy_attack_cost": -0.25
+        }
+    },
+    {
+        "key": "armwraps_hone/energy_attack_cost",
+        "level": 6,
+        "integrity": -2,
+        "aspects": {
+            "honed": 6
+        },
+        "attributes": {
+            "**tetrawear:energy_attack_cost": -0.30
+        }
+    },
+    {
+        "key": "armwraps_hone/energy_attack_cost",
+        "level": 7,
+        "integrity": -3,
+        "aspects": {
+            "honed": 7
+        },
+        "attributes": {
+            "**tetrawear:energy_attack_cost": -0.35
+        }
+    },
+    {
+        "key": "armwraps_hone/energy_attack_cost",
+        "level": 8,
+        "integrity": -3,
+        "aspects": {
+            "honed": 8
+        },
+        "attributes": {
+            "**tetrawear:energy_attack_cost": -0.40
+        }
+    }
+]
+

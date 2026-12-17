@@ -1,0 +1,16 @@
+{
+    "slots": [
+        "boots/lining",
+        "boots/body",
+        "boots/attachment",
+        "chest/inner",
+        "chest/outer",
+        "chest/arms",
+        "leggings/lining",
+        "leggings/cover",
+        "leggings/attachment",
+        "helmet/lining",
+        "helmet/cover",
+        "helmet/attachment"
+    ]
+}

@@ -1,0 +1,55 @@
+{
+    "type": "tetra:default",
+    "key": "tetra.stats.swim_speed",
+    "contexts": [ "tetra:workbench", "tetra:holosphere" ],
+    "min": -100,
+    "max": 100,
+    "split": true,
+    "stat": {
+        "type": "tetra:multiply",
+        "stats": [
+            {
+                "type": "tetra:sum",
+                "stats": [
+                    {
+                        "type": "tetra:attribute",
+                        "attribute": "forge:swim_speed"
+                    }
+                ],
+                "offset": -1
+            }
+        ],
+        "factor": 100
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "percentage_signed",
+        "diff_format": "percentage"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.swim_speed.tooltip",
+        "stats": [
+            {
+                "type": "tetra:multiply",
+                "stats": [
+                    {
+                        "type": "tetra:sum",
+                        "stats": [
+                            {
+                                "type": "tetra:attribute",
+                                "attribute": "forge:swim_speed"
+                            }
+                        ],
+                        "offset": -1
+                    }
+                ],
+                "factor": 100
+            }
+        ],
+        "formatters": [
+            { "type": "tetra:basic", "format": "percentage_signed" }
+        ]
+    },
+    "generateSorter": true
+}

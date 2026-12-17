@@ -1,0 +1,55 @@
+{
+    "type": "tetra:default",
+    "key": "tetra.stats.draw_strength_multiplier",
+    "contexts": [ "tetra:workbench", "tetra:holosphere" ],
+    "min": 0,
+    "max": 100,
+    "stat": {
+        "type": "tetra:multiply",
+        "stats": [
+            {
+                "type": "tetra:sum",
+                "stats": [
+                    {
+                        "type": "tetra:attribute_multiplier",
+                        "attribute": "tetra:draw_strength"
+                    }
+                ],
+                "offset": -1
+            }
+        ],
+        "factor": 100
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "percentage",
+        "diff_format": "percentage"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.draw_strength_multiplier.tooltip",
+        "stats": [
+            {
+                "type": "tetra:multiply",
+                "stats": [
+                    {
+                        "type": "tetra:sum",
+                        "stats": [
+                            {
+                                "type": "tetra:attribute_multiplier",
+                                "attribute": "tetra:draw_strength"
+                            }
+                        ],
+                        "offset": -1
+                    }
+                ],
+                "factor": 100
+            }
+        ],
+        "formatters": [
+            { "type": "tetra:basic", "format": "percentage" }
+        ]
+    },
+    "generateSorter": true
+}
+

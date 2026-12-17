@@ -4,10 +4,7 @@
 **/run/
 **/out/
 **/.idea/
-**/libs/
-*.log
-*.class
 .env
 .env.*
-**/port-notes.md
-**/README*
+*.jar
+!**/gradle/wrapper/gradle-wrapper.jar

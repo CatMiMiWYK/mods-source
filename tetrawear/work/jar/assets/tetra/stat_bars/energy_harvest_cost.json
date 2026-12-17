@@ -1,0 +1,57 @@
+{
+    "type": "tetra:default",
+    "key": "tetra.stats.energy_harvest_cost",
+    "contexts": [ "tetra:workbench", "tetra:holosphere" ],
+    "min": -100,
+    "max": 0,
+    "inverted": true,
+    "stat": {
+        "type": "tetra:multiply",
+        "stats": [
+            {
+                "type": "tetra:sum",
+                "stats": [
+                    {
+                        "type": "tetra:attribute_multiplier",
+                        "attribute": "tetrawear:energy_harvest_cost"
+                    }
+                ],
+                "offset": -1
+            }
+        ],
+        "factor": 100
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "percentage",
+        "diff_format": "percentage",
+        "inverted": true
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.energy_harvest_cost.tooltip",
+        "stats": [
+            {
+                "type": "tetra:multiply",
+                "stats": [
+                    {
+                        "type": "tetra:sum",
+                        "stats": [
+                            {
+                                "type": "tetra:attribute_multiplier",
+                                "attribute": "tetrawear:energy_harvest_cost"
+                            }
+                        ],
+                        "offset": -1
+                    }
+                ],
+                "factor": 100
+            }
+        ],
+        "formatters": [
+            { "type": "tetra:basic", "format": "percentage" }
+        ]
+    },
+    "generateSorter": true
+}
+

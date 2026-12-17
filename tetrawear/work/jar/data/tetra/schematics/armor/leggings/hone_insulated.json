@@ -1,0 +1,45 @@
+{
+    "replace": true,
+    "slots": [ "leggings/lining" ],
+    "materialSlotCount": 1,
+    "hone": true,
+    "rarity": "hone",
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 96
+    },
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:improvement",
+                "improvement": "leggings/insulated",
+                "level": 0
+            },
+            {
+                "type": "tetra:module",
+                "module": "armor/leggings/underpants"
+            },
+            {
+                "type": "tetra:aspect",
+                "aspect": "honed",
+                "level": { "min": 4 }
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "material": {
+                "tag": "minecraft:wool"
+            },
+            "requiredTools": {
+                "cut": "minecraft:iron"
+            },
+            "improvements": {
+                "leggings/insulated": 2
+            }
+        }
+    ]
+}
+

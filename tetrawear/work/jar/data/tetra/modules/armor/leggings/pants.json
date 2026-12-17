@@ -1,0 +1,64 @@
+{
+    "replace": true,
+    "slots": [ "leggings/lining" ],
+    "type": "tetra:basic_major_module",
+    "improvements": [
+        "tetra:armor/leggings/trim",
+        "tetra:armor/leggings/lining/pants/",
+        "tetra:armor/leggings/lining/shared/",
+        "tetra:armor/leggings/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "materials": [ "tetra:skin/" ],
+            "key": "pants/",
+            "attributes": {
+                "generic.armor": 0.2
+            },
+            "aspects": {
+                "armor": 2,
+                "armor_legs": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2,
+                "dyeable": 1
+            },
+            "effects": {
+                "insulating": 1
+            },
+            "durability": -20,
+            "extract": {
+                "primaryAttributes": {
+                    "generic.armor": 0.3
+                },
+                "durability": 0.8,
+                "integrity": 0.7,
+                "magicCapacity": 1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 128
+                },
+                "availableTextures": [ "default" ],
+                "models": [
+                    {
+                        "location": "tetrawear:item/module/leggings/lining/pants/"
+                    },
+                    {
+                        "type": "tetrawear:humanoid",
+                        "layer": "inner",
+                        "parts": [ "body" ],
+                        "texture": "tetrawear:model/module/leggings/lining/pants/"
+                    },
+                    {
+                        "type": "tetrawear:humanoid",
+                        "layer": "inner",
+                        "parts": [ "leftLeg", "rightLeg" ],
+                        "texture": "tetrawear:model/module/leggings/lining/pants/"
+                    }
+                ]
+            }
+        }
+    ]
+}

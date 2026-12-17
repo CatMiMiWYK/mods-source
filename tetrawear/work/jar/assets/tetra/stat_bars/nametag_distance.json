@@ -1,0 +1,40 @@
+{
+    "type": "tetra:default",
+    "key": "tetra.stats.nametag_distance",
+    "contexts": [ "tetra:workbench", "tetra:holosphere" ],
+    "min": -64,
+    "max": 0,
+    "inverted": true,
+    "stat": {
+        "type": "tetra:attribute",
+        "attribute": "forge:nametag_distance",
+        "ignoreBase": true
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "integer",
+        "diff_format": "integer",
+        "inverted": true
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.nametag_distance.tooltip",
+        "stats": [
+            {
+                "type": "tetra:multiply",
+                "stats": [
+                    {
+                        "type": "tetra:attribute",
+                        "attribute": "forge:nametag_distance",
+                        "ignoreBase": true
+                    }
+                ],
+                "factor": -1
+            }
+        ],
+        "formatters": [
+            { "type": "tetra:basic", "format": "integer" }
+        ]
+    },
+    "generateSorter": true
+}

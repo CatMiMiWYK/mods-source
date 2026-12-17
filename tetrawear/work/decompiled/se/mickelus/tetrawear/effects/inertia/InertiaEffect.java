@@ -1,0 +1,46 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.world.effect.MobEffect
+ *  net.minecraft.world.effect.MobEffectInstance
+ *  net.minecraft.world.entity.LivingEntity
+ *  net.minecraft.world.entity.ai.attributes.Attribute
+ *  net.minecraft.world.entity.player.Player
+ *  se.mickelus.tetra.effect.ItemEffect
+ *  se.mickelus.tetra.module.data.EffectData
+ */
+package se.mickelus.tetrawear.effects.inertia;
+
+import net.minecraft.world.effect.MobEffect;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.ai.attributes.Attribute;
+import net.minecraft.world.entity.player.Player;
+import se.mickelus.tetra.effect.ItemEffect;
+import se.mickelus.tetra.module.data.EffectData;
+import se.mickelus.tetrawear.abilities.dodge.DodgeAttributes;
+import se.mickelus.tetrawear.effects.inertia.InertiaMobEffect;
+import se.mickelus.tetrawear.util.ArmorHelper;
+
+public class InertiaEffect {
+    public static final ItemEffect itemEffect = ItemEffect.get((String)"inertia");
+
+    public static void onDodge(Player entity) {
+        EffectData effects = ArmorHelper.getArmorEffects((LivingEntity)entity);
+        int effectLevel = effects.getLevel((Object)itemEffect);
+        if (effectLevel > 0) {
+            InertiaEffect.triggerEffect(entity, effectLevel, entity.m_21133_((Attribute)DodgeAttributes.dodgeStrength.get()));
+        }
+    }
+
+    private static void triggerEffect(Player player, int amplifier, double dodgeStrength) {
+        int durationTicks = (int)(dodgeStrength * 2.0 * 20.0);
+        MobEffectInstance current = player.m_21124_((MobEffect)InertiaMobEffect.instance);
+        if (current != null) {
+            amplifier += current.m_19564_() + 1;
+        }
+        player.m_7292_(new MobEffectInstance((MobEffect)InertiaMobEffect.instance, durationTicks, amplifier - 1, false, false, true));
+    }
+}
+

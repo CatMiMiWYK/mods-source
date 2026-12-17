@@ -1,0 +1,138 @@
+{
+    "replace": true,
+    "slots": [ "leggings/lining" ],
+    "type": "tetra:basic_major_module",
+    "improvements": [
+        "tetra:armor/leggings/lining/underpants/",
+        "tetra:armor/leggings/lining/shared/",
+        "tetra:armor/leggings/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "materials": [ "tetra:fabric/" ],
+            "key": "underpants/",
+            "durability": -20,
+            "integrity": 1,
+            "aspects": {
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "extract": {
+                "durability": 0.2,
+                "integrity": 1,
+                "magicCapacity": 1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 96
+                },
+                "availableTextures": [ "default" ],
+                "models": [
+                    {
+                        "location": "tetrawear:item/module/leggings/lining/underpants/"
+                    },
+                    {
+                        "type": "tetrawear:humanoid",
+                        "layer": "inner",
+                        "priority": "LOW",
+                        "parts": [ "leftLeg", "rightLeg" ],
+                        "texture": "tetrawear:model/module/leggings/lining/underpants/"
+                    }
+                ]
+            }
+        },
+        {
+            "materials": [ "tetra:misc/forged_mesh" ],
+            "key": "underpants/",
+            "durability": 12,
+            "integrity": 1,
+            "aspects": {
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/leggings/lining/underpants/forged_mesh"
+                },
+                {
+                    "type": "tetrawear:skin",
+                    "priority": "LOW",
+                    "parts": [ "leftLeg", "rightLeg" ],
+                    "texture": "tetrawear:model/module/leggings/lining/underpants/forged_mesh"
+                }
+            ],
+            "extract": {
+                "durability": 0.2,
+                "integrity": 1,
+                "magicCapacity": 1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 96
+                }
+            }
+        },
+        {
+            "key": "underpants/makeshift",
+            "durability": 20,
+            "integrity": 3,
+            "magicCapacity": 50,
+            "aspects": {
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "textureX": 96
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/leggings/lining/underpants/default",
+                    "tint": "c7b4ae"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "priority": "LOW",
+                    "parts": [ "leftLeg", "rightLeg" ],
+                    "texture": "tetrawear:model/module/leggings/lining/underpants/default",
+                    "tint": "c7b4ae"
+                }
+            ]
+        },
+        {
+            "key": "underpants/silk",
+            "durability": 20,
+            "integrity": 4,
+            "magicCapacity": 50,
+            "attributes": {
+                "tetrawear:agility": 2,
+                "tetrawear:heat_res": 1
+            },
+            "aspects": {
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "textureX": 96
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/leggings/lining/underpants/wraps",
+                    "tint": "faeebc"
+                },
+                {
+                    "type": "tetrawear:skin",
+                    "parts": [ "leftLeg", "rightLeg", "body" ],
+                    "texture": "tetrawear:model/module/leggings/lining/underpants/wraps",
+                    "tint": "faeebc"
+                }
+            ]
+        }
+    ]
+}

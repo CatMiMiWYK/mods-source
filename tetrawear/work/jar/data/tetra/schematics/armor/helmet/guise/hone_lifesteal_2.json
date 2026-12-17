@@ -1,0 +1,36 @@
+{
+    "replace": true,
+    "slots": [ "helmet/attachment" ],
+    "materialSlotCount": 0,
+    "hone": true,
+    "rarity": "hone",
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 64,
+        "textureY": 16
+    },
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:improvement",
+                "improvement": "guise_hone/lifesteal",
+                "level": 1
+            },
+            {
+                "type": "tetra:aspect",
+                "aspect": "honed",
+                "level": { "min": 8 }
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "experienceCost": 4,
+            "improvements": {
+                "guise_hone/lifesteal": 2
+            }
+        }
+    ]
+}

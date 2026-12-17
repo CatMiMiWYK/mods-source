@@ -1,0 +1,1222 @@
+﻿Starting a Gradle Daemon, 2 incompatible and 3 stopped Daemons could not be reused, use --status for details
+
+> Configure project :
+Creating Minecraft artifacts without recompilation.
+[neoforge-mirror] rewritten Mojang Meta -> file:/D:/mod移植/2026-11-13/reference/work/local-maven/
+[neoforge-mirror] rewritten NeoForged Releases -> https://bmclapi2.bangbang93.com/maven/
+
+> Task :createMinecraftArtifacts UP-TO-DATE
+
+> Task :compileJava
+gradlew.bat : D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\LifestealEffect.java:18:
+ 错误: 找不到符号
+所在位置 行:15 字符: 2125
++ ... k-21.0.12'; & 'D:\mod移植\2026-11-13\addons\tetracompat\gradlew.bat' -p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\mod移植\2026-1...a:18: 错误: 找不到符号:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+import net.minecraft.world.entity.MobType;
+                                 ^
+  符号:   类 MobType
+  位置: 程序包 net.minecraft.world.entity
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyBlockEffect.java:
+31: 错误: 程序包net.minecraftforge.common不存在
+import net.minecraftforge.common.ToolActions;
+                                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyBlockEffect.java:
+33: 错误: 找不到符号
+import net.neoforged.neoforge.event.entity.living.ShieldBlockEvent;
+                                                 ^
+  符号:   类 ShieldBlockEvent
+  位置: 程序包 net.neoforged.neoforge.event.entity.living
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyBlockEffect.java:
+74: 错误: 找不到符号
+    public static void onShieldBlock(ShieldBlockEvent event) {
+                                     ^
+  符号:   类 ShieldBlockEvent
+  位置: 类 EnergyBlockEffect
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyDefensiveEffect.j
+ava:40: 错误: 找不到符号
+import net.neoforged.neoforge.event.entity.living.LivingHurtEvent;
+                                                 ^
+  符号:   类 LivingHurtEvent
+  位置: 程序包 net.neoforged.neoforge.event.entity.living
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyDefensiveEffect.j
+ava:58: 错误: 找不到符号
+    public static void onLivingHurt(LivingHurtEvent event) {
+                                    ^
+  符号:   类 LivingHurtEvent
+  位置: 类 EnergyDefensiveEffect
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyMiningEffect.java
+:32: 错误: 程序包net.minecraftforge.fml不存在
+import net.minecraftforge.fml.DistExecutor;
+                             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\EnergySystem.java:24: 错误: 找不到符号
+import net.neoforged.neoforge.event.TickEvent;
+                                   ^
+  符号:   类 TickEvent
+  位置: 程序包 net.neoforged.neoforge.event
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\EnergySystem.java:26: 错误: 程序包ne
+t.minecraftforge.fml不存在
+import net.minecraftforge.fml.LogicalSide;
+                             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\EnergySystem.java:72: 错误: 程序包Ti
+ckEvent不存在
+    public static void onPlayerTick(TickEvent.PlayerTickEvent event) {
+                                             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\EnergySystem.java:80: 错误: 程序包Ti
+ckEvent不存在
+    public static void onClientTick(TickEvent.ClientTickEvent event) {
+                                             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\stealth\StealthSystem.java:32: 错误: 找不到
+符号
+import net.minecraft.world.entity.MobType;
+                                 ^
+  符号:   类 MobType
+  位置: 程序包 net.minecraft.world.entity
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\stealth\StealthSystem.java:117: 错误: 找不
+到符号
+    static GuiseEntry mobGuise(String key, MobType mobType) {
+                                           ^
+  符号:   类 MobType
+  位置: 类 StealthSystem
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\PlayerTemperature.java:17:
+ 错误: 程序包net.minecraftforge.common.capabilities不存在
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\PlayerTemperature.java:18:
+ 错误: 程序包net.minecraftforge.common.capabilities不存在
+import net.minecraftforge.common.capabilities.CapabilityManager;
+                                             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\PlayerTemperature.java:19:
+ 错误: 程序包net.minecraftforge.common.capabilities不存在
+import net.minecraftforge.common.capabilities.CapabilityToken;
+                                             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\PlayerTemperature.java:26:
+ 错误: 找不到符号
+    public static Capability<IPlayerTemperature> capability = CapabilityManager.get((CapabilityToken)new CapabilityToke
+n<IPlayerTemperature>(){});
+                  ^
+  符号:   类 Capability
+  位置: 类 PlayerTemperature
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\TemperatureSystem.java:30:
+ 错误: 程序包net.minecraftforge.common.capabilities不存在
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\TemperatureSystem.java:31:
+ 错误: 程序包net.minecraftforge.common.capabilities不存在
+import net.minecraftforge.common.capabilities.ICapabilityProvider;
+                                             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\TemperatureSystem.java:32:
+ 错误: 程序包net.minecraftforge.common.util不存在
+import net.minecraftforge.common.util.LazyOptional;
+                                     ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\TemperatureSystem.java:33:
+ 错误: 找不到符号
+import net.neoforged.neoforge.event.AttachCapabilitiesEvent;
+                                   ^
+  符号:   类 AttachCapabilitiesEvent
+  位置: 程序包 net.neoforged.neoforge.event
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\TemperatureSystem.java:34:
+ 错误: 找不到符号
+import net.neoforged.neoforge.event.TickEvent;
+                                   ^
+  符号:   类 TickEvent
+  位置: 程序包 net.neoforged.neoforge.event
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\TemperatureSystem.java:45:
+ 错误: 程序包TickEvent不存在
+    public static void onPlayerTick(TickEvent.PlayerTickEvent event) {
+                                             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\TemperatureSystem.java:52:
+ 错误: 找不到符号
+    public static void onAttachCapabilities(AttachCapabilitiesEvent<Entity> event) {
+                                            ^
+  符号:   类 AttachCapabilitiesEvent
+  位置: 类 TemperatureSystem
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\ConfigHandler.java:246: 错误: 找不到符号
+            ModularHelmetArmor.instance.ifPresent(item -> item.updateConfig(this.honeHelmetBase.get(), this.honeHelmetI
+ntegrityMultiplier.get()));
+                                       ^
+  符号:   方法 ifPresent((item)->it[...]et()))
+  位置: 类型为DeferredHolder<Item,ModularHelmetArmor>的变量 instance
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\ConfigHandler.java:247: 错误: 找不到符号
+            ModularChestArmor.instance.ifPresent(item -> item.updateConfig(this.honeChestBase.get(), this.honeChestInte
+grityMultiplier.get()));
+                                      ^
+  符号:   方法 ifPresent((item)->it[...]et()))
+  位置: 类型为DeferredHolder<Item,ModularChestArmor>的变量 instance
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\ConfigHandler.java:248: 错误: 找不到符号
+            ModularLeggingsArmor.instance.ifPresent(item -> item.updateConfig(this.honeLeggingsBase.get(), this.honeLeg
+gingsIntegrityMultiplier.get()));
+                                         ^
+  符号:   方法 ifPresent((item)->it[...]et()))
+  位置: 类型为DeferredHolder<Item,ModularLeggingsArmor>的变量 instance
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\ConfigHandler.java:249: 错误: 找不到符号
+            ModularBootsArmor.instance.ifPresent(item -> item.updateConfig(this.honeBootsBase.get(), this.honeBootsInte
+grityMultiplier.get()));
+                                      ^
+  符号:   方法 ifPresent((item)->it[...]et()))
+  位置: 类型为DeferredHolder<Item,ModularBootsArmor>的变量 instance
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeDamageMobEffect.java:35: 
+错误: 找不到符号
+        this.addAttributeModifier(Attributes.ATTACK_DAMAGE, "e424e71e-97a0-4479-b4bb-0d83a527f18b", 0.05, AttributeModi
+fier.Operation.MULTIPLY_TOTAL);
+                                                                                                                       
+              ^
+  符号:   变量 MULTIPLY_TOTAL
+  位置: 类 Operation
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeDamageMobEffect.java:40: 
+警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+    public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
+                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeDamageMobEffect.java:41: 
+警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+        super.initializeClient(consumer);
+             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeEffect.java:39: 错误: 不兼容的类
+型: Object无法转换为ItemEffect
+            ChargeEffect.triggerEffect(entity, effects.getLevel((Object)itemEffect), (int)effects.getEfficiency((Object
+)itemEffect), entity.getAttributeValue((Attribute)DodgeAttributes.dodgeStrength.get()));
+                                                                                                                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeEffect.java:39: 错误: 不兼容的类
+型: Object无法转换为ItemEffect
+            ChargeEffect.triggerEffect(entity, effects.getLevel((Object)itemEffect), (int)effects.getEfficiency((Object
+)itemEffect), entity.getAttributeValue((Attribute)DodgeAttributes.dodgeStrength.get()));
+                                                                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeEffect.java:39: 错误: 不兼容的类
+型: Attribute无法转换为Holder<Attribute>
+            ChargeEffect.triggerEffect(entity, effects.getLevel((Object)itemEffect), (int)effects.getEfficiency((Object
+)itemEffect), entity.getAttributeValue((Attribute)DodgeAttributes.dodgeStrength.get()));
+                                                                                                                       
+                                       ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeEffect.java:46: 错误: 不兼容的类
+型: MobEffect无法转换为Holder<MobEffect>
+            player.addEffect(new MobEffectInstance((MobEffect)ChargeDamageMobEffect.instance, durationTicks, damageAmpl
+ifier - 1, false, false, true));
+                                                   ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeEffect.java:49: 错误: 不兼容的类
+型: MobEffect无法转换为Holder<MobEffect>
+            player.addEffect(new MobEffectInstance((MobEffect)ChargeKnockbackMobEffect.instance, durationTicks, knockba
+ckAmplifier - 1, false, false, false));
+                                                   ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeEffect.java:56: 错误: 不兼容的类
+型: MobEffect无法转换为Holder<MobEffect>
+            if (event.getEntity().getEffect((MobEffect)ChargeDamageMobEffect.instance) != null) {
+                                            ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeEffect.java:57: 错误: 不兼容的类
+型: MobEffect无法转换为Holder<MobEffect>
+                TetraWearMod.serverScheduler.schedule(0, () -> event.getEntity().removeEffect((MobEffect)ChargeDamageMo
+bEffect.instance));
+                                                                                              ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeEffect.java:59: 错误: 不兼容的类
+型: MobEffect无法转换为Holder<MobEffect>
+            if (event.getEntity().getEffect((MobEffect)ChargeKnockbackMobEffect.instance) != null) {
+                                            ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeEffect.java:60: 错误: 不兼容的类
+型: MobEffect无法转换为Holder<MobEffect>
+                TetraWearMod.serverScheduler.schedule(0, () -> event.getEntity().removeEffect((MobEffect)ChargeKnockbac
+kMobEffect.instance));
+                                                                                              ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeKnockbackMobEffect.java:3
+5: 错误: 找不到符号
+        this.addAttributeModifier(Attributes.ATTACK_DAMAGE, "277f99d3-0ed3-4bb2-8496-89491f0eb8aa", 0.05, AttributeModi
+fier.Operation.MULTIPLY_TOTAL);
+                                                                                                                       
+              ^
+  符号:   变量 MULTIPLY_TOTAL
+  位置: 类 Operation
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeKnockbackMobEffect.java:4
+0: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+    public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
+                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeKnockbackMobEffect.java:4
+1: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+        super.initializeClient(consumer);
+             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\DampenFallEffect.java:33: 错误: 不兼容的类型: 
+Object无法转换为ItemEffect
+        if (event.getDistance() > 3.0f && (livingEntity = event.getEntity()) instanceof Player && (player = (Player)liv
+ingEntity).isCrouching() && (level = ArmorHelper.getArmorEffects((LivingEntity)player).getLevel((Object)effect)) > 0) {
+                                                                                                                       
+                                                                                                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\DampenFallEffect.java:36: 错误: 不兼容的类型: 
+Object无法转换为ItemEffect
+            float velocityFactor = reduction * ArmorHelper.getArmorEffects((LivingEntity)player).getEfficiency((Object)
+effect);
+                                                                                                               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\evade\EvadeEffect.java:35: 错误: 不兼容的类型:
+ Object无法转换为ItemEffect
+        int effectLevel = effects.getLevel((Object)itemEffect);
+                                           ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\evade\EvadeEffect.java:37: 错误: 不兼容的类型:
+ Attribute无法转换为Holder<Attribute>
+            EvadeEffect.triggerEffect(entity, effectLevel, entity.getAttributeValue((Attribute)DodgeAttributes.dodgeStr
+ength.get()));
+                                                                                    ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\evade\EvadeEffect.java:43: 错误: 不兼容的类型:
+ MobEffect无法转换为Holder<MobEffect>
+        player.addEffect(new MobEffectInstance((MobEffect)EvadeMobEffect.instance, durationTicks, effectLevel - 1, fals
+e, false, true));
+                                               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\evade\EvadeEffect.java:49: 错误: 不兼容的类型:
+ MobEffect无法转换为Holder<MobEffect>
+        if (!event.getEntity().level().isClientSide() && (current = event.getEntity().getEffect((MobEffect)EvadeMobEffe
+ct.instance)) != null) {
+                                                                                                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\evade\EvadeEffect.java:51: 错误: 不兼容的类型:
+ MobEffect无法转换为Holder<MobEffect>
+            event.getEntity().removeEffect((MobEffect)EvadeMobEffect.instance);
+                                           ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\evade\EvadeEffect.java:53: 错误: 不兼容的类型:
+ MobEffect无法转换为Holder<MobEffect>
+                event.getEntity().addEffect(new MobEffectInstance((MobEffect)EvadeMobEffect.instance, current.getDurati
+on(), current.getAmplifier() - 1, false, false, true));
+                                                                  ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\evade\EvadeMobEffect.java:35: 警告: [rem
+oval] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+    public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
+                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\evade\EvadeMobEffect.java:36: 警告: [rem
+oval] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+        super.initializeClient(consumer);
+             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\HarvestSpeedEffect.java:26: 错误: 不兼容的类型
+: Object无法转换为ItemEffect
+        if (effects.contains((Object)effect)) {
+                             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\HarvestSpeedEffect.java:27: 错误: 不兼容的类型
+: Object无法转换为ItemEffect
+            event.setNewSpeed(event.getNewSpeed() * Math.max(0.0f, 1.0f + (float)effects.getLevel((Object)effect) / 100
+.0f));
+                                                                                                  ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\inertia\InertiaEffect.java:31: 错误: 不兼容
+的类型: Object无法转换为ItemEffect
+        int effectLevel = effects.getLevel((Object)itemEffect);
+                                           ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\inertia\InertiaEffect.java:33: 错误: 不兼容
+的类型: Attribute无法转换为Holder<Attribute>
+            InertiaEffect.triggerEffect(entity, effectLevel, entity.getAttributeValue((Attribute)DodgeAttributes.dodgeS
+trength.get()));
+                                                                                      ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\inertia\InertiaEffect.java:39: 错误: 不兼容
+的类型: MobEffect无法转换为Holder<MobEffect>
+        MobEffectInstance current = player.getEffect((MobEffect)InertiaMobEffect.instance);
+                                                     ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\inertia\InertiaEffect.java:43: 错误: 不兼容
+的类型: MobEffect无法转换为Holder<MobEffect>
+        player.addEffect(new MobEffectInstance((MobEffect)InertiaMobEffect.instance, durationTicks, amplifier - 1, fals
+e, false, true));
+                                               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\inertia\InertiaMobEffect.java:35: 错误: 
+找不到符号
+        this.addAttributeModifier(Attributes.MOVEMENT_SPEED, "3058f49b-aefa-4989-8f8b-f2e9e8ef1c39", 0.05, AttributeMod
+ifier.Operation.MULTIPLY_TOTAL);
+                                                                                                                       
+               ^
+  符号:   变量 MULTIPLY_TOTAL
+  位置: 类 Operation
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\inertia\InertiaMobEffect.java:40: 警告: 
+[removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+    public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
+                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\inertia\InertiaMobEffect.java:41: 警告: 
+[removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+        super.initializeClient(consumer);
+             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\InsulatedEffect.java:15: 错误: 不兼容的类型: O
+bject无法转换为ItemEffect
+        return ArmorHelper.getArmorEffects(entity).getLevel((Object)ArmorItemEffect.insulating) > 0;
+                                                            ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\LifestealEffect.java:34: 错误: 不兼容的类型: O
+bject无法转换为ItemEffect
+            int effectLevel = ArmorHelper.getArmorEffects(killer).getLevel((Object)lifesteal);
+                                                                           ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\LifestealEffect.java:35: 错误: 不兼容的类型: O
+bject无法转换为ItemEffect
+            double efficiency = ArmorHelper.getArmorEffects(killer).getEfficiency((Object)lifesteal);
+                                                                                  ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\LifestealEffect.java:36: 错误: 找不到符号
+            if (effectLevel > 0 && event.getEntity().getMobType() != MobType.UNDEAD) {
+                                                    ^
+  符号:   方法 getMobType()
+  位置: 类 LivingEntity
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\LifestealEffect.java:36: 错误: 找不到符号
+            if (effectLevel > 0 && event.getEntity().getMobType() != MobType.UNDEAD) {
+                                                                     ^
+  符号:   变量 MobType
+  位置: 类 LifestealEffect
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotEffect.ja
+va:48: 错误: 不兼容的类型: Object无法转换为ItemEffect
+        if (direction == DodgeDirection.back && (effectLevel = (effects = ArmorHelper.getArmorEffects((LivingEntity)ent
+ity)).getLevel((Object)itemEffect)) > 0) {
+                                                                                                                       
+               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotEffect.ja
+va:49: 错误: 不兼容的类型: Attribute无法转换为Holder<Attribute>
+            RetreatingShotEffect.triggerEffect(entity, effectLevel, entity.getAttributeValue((Attribute)DodgeAttributes
+.dodgeStrength.get()));
+                                                                                             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotEffect.ja
+va:55: 错误: 不兼容的类型: MobEffect无法转换为Holder<MobEffect>
+        player.addEffect(new MobEffectInstance((MobEffect)RetreatingShotMobEffect.instance, durationTicks, effectLevel 
+- 1, false, false, true));
+                                               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotEffect.ja
+va:60: 错误: 不兼容的类型: MobEffect无法转换为Holder<MobEffect>
+        if (!event.getShooter().level().isClientSide() && event.getShooter().getEffect((MobEffect)RetreatingShotMobEffe
+ct.instance) != null) {
+                                                                                       ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotEffect.ja
+va:61: 错误: 不兼容的类型: MobEffect无法转换为Holder<MobEffect>
+            event.getShooter().removeEffect((MobEffect)RetreatingShotMobEffect.instance);
+                                            ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotEffect.ja
+va:62: 错误: 不兼容的类型: Object无法转换为ItemEffect
+            short slowDuration = (short)(ArmorHelper.getArmorEffects(event.getShooter()).getEfficiency((Object)itemEffe
+ct) * 20.0f);
+                                                                                                       ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotMobEffect
+.java:37: 错误: 找不到符号
+        this.addAttributeModifier((Attribute)TetraAttributes.drawSpeed.get(), "df6b65c1-8b59-46ab-8601-5346c9a7779d", -
+0.05, AttributeModifier.Operation.MULTIPLY_TOTAL);
+                                                                                                                       
+                                 ^
+  符号:   变量 MULTIPLY_TOTAL
+  位置: 类 Operation
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotMobEffect
+.java:42: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+    public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
+                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotMobEffect
+.java:43: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+        super.initializeClient(consumer);
+             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepEffect.java:47: 错
+误: 不兼容的类型: Object无法转换为ItemEffect
+        int effectLevel = effects.getLevel((Object)itemEffect);
+                                           ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepEffect.java:49: 错
+误: 不兼容的类型: Object无法转换为ItemEffect
+            ShadowstepEffect.triggerEffect(entity, effectLevel, effects.getEfficiency((Object)itemEffect), entity.getAt
+tributeValue((Attribute)DodgeAttributes.dodgeStrength.get()));
+                                                                                      ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepEffect.java:49: 错
+误: 不兼容的类型: Attribute无法转换为Holder<Attribute>
+            ShadowstepEffect.triggerEffect(entity, effectLevel, effects.getEfficiency((Object)itemEffect), entity.getAt
+tributeValue((Attribute)DodgeAttributes.dodgeStrength.get()));
+                                                                                                                       
+             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepEffect.java:55: 错
+误: 不兼容的类型: MobEffect无法转换为Holder<MobEffect>
+        player.addEffect(new MobEffectInstance((MobEffect)ShadowstepMobEffect.instance, durationTicks, effectLevel - 1,
+ false, false, true));
+                                               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepMobEffect.java:49
+: 错误: 找不到符号
+        this.addAttributeModifier((Attribute)StealthAttribute.attribute.get(), "f1d55a4b-be77-463a-876c-8d72284b84bc", 
+0.1, AttributeModifier.Operation.MULTIPLY_TOTAL);
+                                                                                                                       
+                                ^
+  符号:   变量 MULTIPLY_TOTAL
+  位置: 类 Operation
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepMobEffect.java:57
+: 错误: ShadowstepMobEffect中的applyEffectTick(LivingEntity,int)无法覆盖MobEffect中的applyEffectTick(LivingEntity,int)
+    public void applyEffectTick(LivingEntity entity, int amplifier) {
+                ^
+  返回类型void与boolean不兼容
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepMobEffect.java:60
+: 错误: 不兼容的类型: switch 表达式中的类型错误
+                case 0 -> new DustParticleOptions(ShadowstepEffect.particleColor, 1.0f);
+                          ^
+    DustParticleOptions无法转换为SimpleParticleType
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepMobEffect.java:69
+: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+    public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
+                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepMobEffect.java:70
+: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+        super.initializeClient(consumer);
+             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\SkeletalSwayEffect.java:40: 错误: 不兼容的类型
+: Object无法转换为ItemEffect
+        int effectLevel = ArmorHelper.getArmorEffects(victim).getLevel((Object)skeletalSway);
+                                                                       ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\SkeletalSwayEffect.java:44: 错误: 不兼容的类型
+: Entity无法转换为Level
+            level = event.getSource().getEntity();
+                                               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\SkeletalSwayEffect.java:45: 错误: 不兼容的类型
+: Level无法转换为LivingEntity
+            if (level instanceof LivingEntity) {
+                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\SkeletalSwayEffect.java:47: 错误: 不兼容的类型
+: Level无法转换为LivingEntity
+                LivingEntity attacker = (LivingEntity)level;
+                                                      ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\SkeletalSwayEffect.java:54: 错误: 不兼容的类型
+: Object无法转换为ItemEffect
+                    float bonusRolls = ArmorHelper.getArmorEffects(victim).getLevel((Object)shadowSway);
+                                                                                    ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\SkitterEffect.java:36: 错误: 不兼容的类型: Obj
+ect无法转换为ItemEffect
+        int effectLevel = effects.getLevel((Object)itemEffect);
+                                           ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\SkitterEffect.java:38: 错误: 不兼容的类型: Att
+ribute无法转换为Holder<Attribute>
+            SkitterEffect.triggerEffect(entity, effectLevel, entity.getAttributeValue((Attribute)DodgeAttributes.dodgeS
+trength.get()));
+                                                                                      ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\WebbingArmorEffect.java:32: 错误: 不兼容的类型
+: Entity无法转换为Level
+            level = event.getSource().getEntity();
+                                               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\WebbingArmorEffect.java:33: 错误: 不兼容的类型
+: Level无法转换为LivingEntity
+            if (level instanceof LivingEntity) {
+                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\WebbingArmorEffect.java:34: 错误: 不兼容的类型
+: Level无法转换为LivingEntity
+                LivingEntity attacker = (LivingEntity)level;
+                                                      ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\WebbingArmorEffect.java:35: 错误: 不兼容的类型
+: Object无法转换为ItemEffect
+                int effectLevel = ArmorHelper.getArmorEffects(victim).getLevel((Object)webbingArmor);
+                                                                               ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\WebbingArmorEffect.java:36: 错误: 不兼容的类型
+: Object无法转换为ItemEffect
+                double probability = ArmorHelper.getArmorEffects(victim).getEfficiency((Object)webbingArmor);
+                                                                                       ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\WebWalkerEffect.java:31: 错误: ResourceL
+ocation(String,String) 在 ResourceLocation 中是 private 访问控制
+    public static final TagKey<Block> webTag = BlockTags.create((ResourceLocation)new ResourceLocation("tetrawear", "we
+b_walkable"));
+                                                                                  ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\WebWalkerEffect.java:39: 错误: 不兼容的类型: O
+bject无法转换为ItemEffect
+            if (livingEntity.stuckSpeedMultiplier.lengthSqr() > 1.0E-7 && livingEntity.stuckSpeedMultiplier.lengthSqr()
+ < 1.0 && (effectLevel = ArmorHelper.getArmorEffects(livingEntity).getLevel((Object)webWalker)) > 0) {
+                                                                                                                       
+                                                                            ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\WitheringArmorEffect.java:33: 错误: 不兼容的
+类型: Object无法转换为ItemEffect
+            int effectLevel = ArmorHelper.getArmorEffects(victim).getLevel((Object)witheringArmor);
+                                                                           ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\WitheringArmorEffect.java:34: 错误: 不兼容的
+类型: Object无法转换为ItemEffect
+            double probability = ArmorHelper.getArmorEffects(victim).getEfficiency((Object)witheringArmor);
+                                                                                   ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\item\ModularArmor.java:136: 警告: [removal] Item
+ 中的 initializeClient(Consumer<IClientItemExtensions>) 已过时, 且标记为待删除
+    public void initializeClient(Consumer<IClientItemExtensions> consumer) {
+                ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\item\ModularArmor.java:137: 警告: [removal] Item
+ 中的 initializeClient(Consumer<IClientItemExtensions>) 已过时, 且标记为待删除
+        super.initializeClient(consumer);
+             ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\model\data\TrimItemModelData.java:51: 错误: 找不到符
+号
+        String trimMaterialAffix = Optional.ofNullable(TrimHelper.getTrim(registry, itemStack)).map(trim -> ((TrimMater
+ial)trim.material().get()).assetName()).orElse("iron");
+                                                                                                                       
+                   ^
+  符号:   方法 get()
+  位置: 接口 Holder<TrimMaterial>
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\model\ModularRenderLayer.java:132: 错误: 不兼容的类型:
+ HumanoidModel无法转换为M
+                        this.elytraRenderer.renderModel((ElytraModelData)moduleModel, (HumanoidModel)this.getParentMode
+l(), matrixStack, buffer, packedLight, entity, hasGlint, limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitch)
+;
+                                                                                      ^
+  其中, M,T是类型变量:
+    M扩展已在类 ModularRenderLayer中声明的HumanoidModel<T>
+    T扩展已在类 ModularRenderLayer中声明的LivingEntity
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyAttackEffect.java
+:105: 错误: 找不到符号
+            damageAttribute.addTransientModifier(new AttributeModifier(exhaustedModifierIdentifier, "tetrawear_energy_e
+xhaustion_penalty", exhaustMultiplier, AttributeModifier.Operation.MULTIPLY_TOTAL));
+                                                                                                                       
+                                                                  ^
+  符号:   变量 MULTIPLY_TOTAL
+  位置: 类 Operation
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyAttackEffect.java
+:110: 错误: 不兼容的类型: Attribute无法转换为Holder<Attribute>
+        AttributeInstance energyDamageAttribute = player.getAttribute((Attribute)EnergyAttributes.energyAttackDamageAtt
+ribute.get());
+                                                                      ^
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyAttackEffect.java
+:115: 错误: 方法引用无效
+            Map<AttributeModifier.Operation, List<AttributeModifier>> groupedModifiers = energyDamageAttribute.getModif
+iers().stream().collect(Collectors.groupingBy(AttributeModifier::getOperation));
+                                                                                                                       
+                                              ^
+  找不到符号
+    符号:   方法 getOperation()
+    位置: 类 AttributeModifier
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyAttackEffect.java
+:116: 错误: 找不到符号
+            double additionAmount = groupedModifiers.getOrDefault(AttributeModifier.Operation.ADDITION, Collections.emp
+tyList()).stream().mapToDouble(AttributeModifier::getAmount).sum();
+                                                                                             ^
+  符号:   变量 ADDITION
+  位置: 类 Operation
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyAttackEffect.java
+:116: 错误: 方法引用无效
+            double additionAmount = groupedModifiers.getOrDefault(AttributeModifier.Operation.ADDITION, Collections.emp
+tyList()).stream().mapToDouble(AttributeModifier::getAmount).sum();
+                                                                                                                       
+                               ^
+  找不到符号
+    符号:   方法 getAmount()
+    位置: 类 AttributeModifier
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyAttackEffect.java
+:118: 错误: 找不到符号
+                damageAttribute.addTransientModifier(new AttributeModifier(additionModifierIdentifier, "tetrawear_energ
+y_attack_bonus", additionAmount, AttributeModifier.Operation.ADDITION));
+                                                                                                                       
+                                                            ^
+  符号:   变量 ADDITION
+  位置: 类 Operation
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyAttackEffect.java
+:120: 错误: 找不到符号
+            if ((multiplyBaseAmount = groupedModifiers.getOrDefault(AttributeModifier.Operation.MULTIPLY_BASE, Collecti
+ons.emptyList()).stream().mapToDouble(AttributeModifier::getAmount).sum()) != 0.0) {
+                                                                                               ^
+  符号:   变量 MULTIPLY_BASE
+  位置: 类 Operation
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyAttackEffect.java
+:120: 错误: 方法引用无效
+            if ((multiplyBaseAmount = groupedModifiers.getOrDefault(AttributeModifier.Operation.MULTIPLY_BASE, Collecti
+ons.emptyList()).stream().mapToDouble(AttributeModifier::getAmount).sum()) != 0.0) {
+                                                                                                                       
+                                      ^
+  找不到符号
+    符号:   方法 getAmount()
+    位置: 类 AttributeModifier
+D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyAttackEffect.java
+:121: 错误: 找不到符号
+                damageAttribute.addTransientModifier(new AttributeModifier(multiplyBaseModifierIdentifier, "tetrawear_e
+nergy_attack_bonus", multiplyBaseAmount, AttributeModifier.Operation.MULTIPLY_BASE));
+                                                                                                                       
+                                                                    ^
+  符号:   变量 MULTIPLY_BASE
+  位置: 类 Operation
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+注: 某些输入文件使用了未经检查或不安全的操作。
+注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+注: 某些消息已经过简化; 请使用 -Xdiags:verbose 重新编译以获得完整输出
+100 个错误
+14 个警告
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///D:/mod%E7%A7%BB%E6%A4%8D/2026-11-13/addons/tetrawear/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava' (registered by plugin class 'org.gradle.api.plugins.JavaBasePlugin').
+> Compilation failed; see the compiler output below.
+  注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyAttackEffect.ja
+va:115: 错误: 方法引用无效
+              Map<AttributeModifier.Operation, List<AttributeModifier>> groupedModifiers = energyDamageAttribute.getMod
+ifiers().stream().collect(Collectors.groupingBy(AttributeModifier::getOperation));
+                                                                                                                       
+                                                ^
+    找不到符号
+      符号:   方法 getOperation()
+      位置: 类 AttributeModifier
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyAttackEffect.ja
+va:116: 错误: 方法引用无效
+              double additionAmount = groupedModifiers.getOrDefault(AttributeModifier.Operation.ADDITION, Collections.e
+mptyList()).stream().mapToDouble(AttributeModifier::getAmount).sum();
+                                                                                                                       
+                                 ^
+    找不到符号
+      符号:   方法 getAmount()
+      位置: 类 AttributeModifier
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyAttackEffect.ja
+va:120: 错误: 方法引用无效
+              if ((multiplyBaseAmount = groupedModifiers.getOrDefault(AttributeModifier.Operation.MULTIPLY_BASE, Collec
+tions.emptyList()).stream().mapToDouble(AttributeModifier::getAmount).sum()) != 0.0) {
+                                                                                                                       
+                                        ^
+    找不到符号
+      符号:   方法 getAmount()
+      位置: 类 AttributeModifier
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepMobEffect.java:
+57: 错误: ShadowstepMobEffect中的applyEffectTick(LivingEntity,int)无法覆盖MobEffect中的applyEffectTick(LivingEntity,int)
+      public void applyEffectTick(LivingEntity entity, int amplifier) {
+                  ^
+    返回类型void与boolean不兼容
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeEffect.java:39: 错误: 不兼容
+的类型: Object无法转换为ItemEffect
+              ChargeEffect.triggerEffect(entity, effects.getLevel((Object)itemEffect), (int)effects.getEfficiency((Obje
+ct)itemEffect), entity.getAttributeValue((Attribute)DodgeAttributes.dodgeStrength.get()));
+                                                                                                                  ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeEffect.java:39: 错误: 不兼容
+的类型: Object无法转换为ItemEffect
+              ChargeEffect.triggerEffect(entity, effects.getLevel((Object)itemEffect), (int)effects.getEfficiency((Obje
+ct)itemEffect), entity.getAttributeValue((Attribute)DodgeAttributes.dodgeStrength.get()));
+                                                                  ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeEffect.java:39: 错误: 不兼容
+的类型: Attribute无法转换为Holder<Attribute>
+              ChargeEffect.triggerEffect(entity, effects.getLevel((Object)itemEffect), (int)effects.getEfficiency((Obje
+ct)itemEffect), entity.getAttributeValue((Attribute)DodgeAttributes.dodgeStrength.get()));
+                                                                                                                       
+                                         ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeEffect.java:46: 错误: 不兼容
+的类型: MobEffect无法转换为Holder<MobEffect>
+              player.addEffect(new MobEffectInstance((MobEffect)ChargeDamageMobEffect.instance, durationTicks, damageAm
+plifier - 1, false, false, true));
+                                                     ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeEffect.java:49: 错误: 不兼容
+的类型: MobEffect无法转换为Holder<MobEffect>
+              player.addEffect(new MobEffectInstance((MobEffect)ChargeKnockbackMobEffect.instance, durationTicks, knock
+backAmplifier - 1, false, false, false));
+                                                     ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeEffect.java:56: 错误: 不兼容
+的类型: MobEffect无法转换为Holder<MobEffect>
+              if (event.getEntity().getEffect((MobEffect)ChargeDamageMobEffect.instance) != null) {
+                                              ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeEffect.java:57: 错误: 不兼容
+的类型: MobEffect无法转换为Holder<MobEffect>
+                  TetraWearMod.serverScheduler.schedule(0, () -> event.getEntity().removeEffect((MobEffect)ChargeDamage
+MobEffect.instance));
+                                                                                                ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeEffect.java:59: 错误: 不兼容
+的类型: MobEffect无法转换为Holder<MobEffect>
+              if (event.getEntity().getEffect((MobEffect)ChargeKnockbackMobEffect.instance) != null) {
+                                              ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeEffect.java:60: 错误: 不兼容
+的类型: MobEffect无法转换为Holder<MobEffect>
+                  TetraWearMod.serverScheduler.schedule(0, () -> event.getEntity().removeEffect((MobEffect)ChargeKnockb
+ackMobEffect.instance));
+                                                                                                ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\DampenFallEffect.java:33: 错误: 不兼容的类型
+: Object无法转换为ItemEffect
+          if (event.getDistance() > 3.0f && (livingEntity = event.getEntity()) instanceof Player && (player = (Player)l
+ivingEntity).isCrouching() && (level = ArmorHelper.getArmorEffects((LivingEntity)player).getLevel((Object)effect)) > 0)
+ {
+                                                                                                                       
+                                                                                                  ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\DampenFallEffect.java:36: 错误: 不兼容的类型
+: Object无法转换为ItemEffect
+              float velocityFactor = reduction * ArmorHelper.getArmorEffects((LivingEntity)player).getEfficiency((Objec
+t)effect);
+                                                                                                                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\evade\EvadeEffect.java:35: 错误: 不兼容的类
+型: Object无法转换为ItemEffect
+          int effectLevel = effects.getLevel((Object)itemEffect);
+                                             ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\evade\EvadeEffect.java:37: 错误: 不兼容的类
+型: Attribute无法转换为Holder<Attribute>
+              EvadeEffect.triggerEffect(entity, effectLevel, entity.getAttributeValue((Attribute)DodgeAttributes.dodgeS
+trength.get()));
+                                                                                      ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\evade\EvadeEffect.java:43: 错误: 不兼容的类
+型: MobEffect无法转换为Holder<MobEffect>
+          player.addEffect(new MobEffectInstance((MobEffect)EvadeMobEffect.instance, durationTicks, effectLevel - 1, fa
+lse, false, true));
+                                                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\evade\EvadeEffect.java:49: 错误: 不兼容的类
+型: MobEffect无法转换为Holder<MobEffect>
+          if (!event.getEntity().level().isClientSide() && (current = event.getEntity().getEffect((MobEffect)EvadeMobEf
+fect.instance)) != null) {
+                                                                                                  ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\evade\EvadeEffect.java:51: 错误: 不兼容的类
+型: MobEffect无法转换为Holder<MobEffect>
+              event.getEntity().removeEffect((MobEffect)EvadeMobEffect.instance);
+                                             ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\evade\EvadeEffect.java:53: 错误: 不兼容的类
+型: MobEffect无法转换为Holder<MobEffect>
+                  event.getEntity().addEffect(new MobEffectInstance((MobEffect)EvadeMobEffect.instance, current.getDura
+tion(), current.getAmplifier() - 1, false, false, true));
+                                                                    ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\HarvestSpeedEffect.java:26: 错误: 不兼容的
+类型: Object无法转换为ItemEffect
+          if (effects.contains((Object)effect)) {
+                               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\HarvestSpeedEffect.java:27: 错误: 不兼容的
+类型: Object无法转换为ItemEffect
+              event.setNewSpeed(event.getNewSpeed() * Math.max(0.0f, 1.0f + (float)effects.getLevel((Object)effect) / 1
+00.0f));
+                                                                                                    ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\inertia\InertiaEffect.java:31: 错误: 不
+兼容的类型: Object无法转换为ItemEffect
+          int effectLevel = effects.getLevel((Object)itemEffect);
+                                             ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\inertia\InertiaEffect.java:33: 错误: 不
+兼容的类型: Attribute无法转换为Holder<Attribute>
+              InertiaEffect.triggerEffect(entity, effectLevel, entity.getAttributeValue((Attribute)DodgeAttributes.dodg
+eStrength.get()));
+                                                                                        ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\inertia\InertiaEffect.java:39: 错误: 不
+兼容的类型: MobEffect无法转换为Holder<MobEffect>
+          MobEffectInstance current = player.getEffect((MobEffect)InertiaMobEffect.instance);
+                                                       ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\inertia\InertiaEffect.java:43: 错误: 不
+兼容的类型: MobEffect无法转换为Holder<MobEffect>
+          player.addEffect(new MobEffectInstance((MobEffect)InertiaMobEffect.instance, durationTicks, amplifier - 1, fa
+lse, false, true));
+                                                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\InsulatedEffect.java:15: 错误: 不兼容的类型:
+ Object无法转换为ItemEffect
+          return ArmorHelper.getArmorEffects(entity).getLevel((Object)ArmorItemEffect.insulating) > 0;
+                                                              ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\LifestealEffect.java:34: 错误: 不兼容的类型:
+ Object无法转换为ItemEffect
+              int effectLevel = ArmorHelper.getArmorEffects(killer).getLevel((Object)lifesteal);
+                                                                             ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\LifestealEffect.java:35: 错误: 不兼容的类型:
+ Object无法转换为ItemEffect
+              double efficiency = ArmorHelper.getArmorEffects(killer).getEfficiency((Object)lifesteal);
+                                                                                    ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotEffect.
+java:48: 错误: 不兼容的类型: Object无法转换为ItemEffect
+          if (direction == DodgeDirection.back && (effectLevel = (effects = ArmorHelper.getArmorEffects((LivingEntity)e
+ntity)).getLevel((Object)itemEffect)) > 0) {
+                                                                                                                       
+                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotEffect.
+java:49: 错误: 不兼容的类型: Attribute无法转换为Holder<Attribute>
+              RetreatingShotEffect.triggerEffect(entity, effectLevel, entity.getAttributeValue((Attribute)DodgeAttribut
+es.dodgeStrength.get()));
+                                                                                               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotEffect.
+java:55: 错误: 不兼容的类型: MobEffect无法转换为Holder<MobEffect>
+          player.addEffect(new MobEffectInstance((MobEffect)RetreatingShotMobEffect.instance, durationTicks, effectLeve
+l - 1, false, false, true));
+                                                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotEffect.
+java:60: 错误: 不兼容的类型: MobEffect无法转换为Holder<MobEffect>
+          if (!event.getShooter().level().isClientSide() && event.getShooter().getEffect((MobEffect)RetreatingShotMobEf
+fect.instance) != null) {
+                                                                                         ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotEffect.
+java:61: 错误: 不兼容的类型: MobEffect无法转换为Holder<MobEffect>
+              event.getShooter().removeEffect((MobEffect)RetreatingShotMobEffect.instance);
+                                              ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotEffect.
+java:62: 错误: 不兼容的类型: Object无法转换为ItemEffect
+              short slowDuration = (short)(ArmorHelper.getArmorEffects(event.getShooter()).getEfficiency((Object)itemEf
+fect) * 20.0f);
+                                                                                                         ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepEffect.java:47:
+ 错误: 不兼容的类型: Object无法转换为ItemEffect
+          int effectLevel = effects.getLevel((Object)itemEffect);
+                                             ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepEffect.java:49:
+ 错误: 不兼容的类型: Object无法转换为ItemEffect
+              ShadowstepEffect.triggerEffect(entity, effectLevel, effects.getEfficiency((Object)itemEffect), entity.get
+AttributeValue((Attribute)DodgeAttributes.dodgeStrength.get()));
+                                                                                        ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepEffect.java:49:
+ 错误: 不兼容的类型: Attribute无法转换为Holder<Attribute>
+              ShadowstepEffect.triggerEffect(entity, effectLevel, effects.getEfficiency((Object)itemEffect), entity.get
+AttributeValue((Attribute)DodgeAttributes.dodgeStrength.get()));
+                                                                                                                       
+               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepEffect.java:55:
+ 错误: 不兼容的类型: MobEffect无法转换为Holder<MobEffect>
+          player.addEffect(new MobEffectInstance((MobEffect)ShadowstepMobEffect.instance, durationTicks, effectLevel - 
+1, false, false, true));
+                                                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepMobEffect.java:
+60: 错误: 不兼容的类型: switch 表达式中的类型错误
+                  case 0 -> new DustParticleOptions(ShadowstepEffect.particleColor, 1.0f);
+                            ^
+      DustParticleOptions无法转换为SimpleParticleType
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\SkeletalSwayEffect.java:40: 错误: 不兼容的
+类型: Object无法转换为ItemEffect
+          int effectLevel = ArmorHelper.getArmorEffects(victim).getLevel((Object)skeletalSway);
+                                                                         ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\SkeletalSwayEffect.java:44: 错误: 不兼容的
+类型: Entity无法转换为Level
+              level = event.getSource().getEntity();
+                                                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\SkeletalSwayEffect.java:45: 错误: 不兼容的
+类型: Level无法转换为LivingEntity
+              if (level instanceof LivingEntity) {
+                  ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\SkeletalSwayEffect.java:47: 错误: 不兼容的
+类型: Level无法转换为LivingEntity
+                  LivingEntity attacker = (LivingEntity)level;
+                                                        ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\SkeletalSwayEffect.java:54: 错误: 不兼容的
+类型: Object无法转换为ItemEffect
+                      float bonusRolls = ArmorHelper.getArmorEffects(victim).getLevel((Object)shadowSway);
+                                                                                      ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\SkitterEffect.java:36: 错误: 不兼容的类型: O
+bject无法转换为ItemEffect
+          int effectLevel = effects.getLevel((Object)itemEffect);
+                                             ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\SkitterEffect.java:38: 错误: 不兼容的类型: A
+ttribute无法转换为Holder<Attribute>
+              SkitterEffect.triggerEffect(entity, effectLevel, entity.getAttributeValue((Attribute)DodgeAttributes.dodg
+eStrength.get()));
+                                                                                        ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\WebbingArmorEffect.java:32: 错误: 不兼容的
+类型: Entity无法转换为Level
+              level = event.getSource().getEntity();
+                                                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\WebbingArmorEffect.java:33: 错误: 不兼容的
+类型: Level无法转换为LivingEntity
+              if (level instanceof LivingEntity) {
+                  ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\WebbingArmorEffect.java:34: 错误: 不兼容的
+类型: Level无法转换为LivingEntity
+                  LivingEntity attacker = (LivingEntity)level;
+                                                        ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\WebbingArmorEffect.java:35: 错误: 不兼容的
+类型: Object无法转换为ItemEffect
+                  int effectLevel = ArmorHelper.getArmorEffects(victim).getLevel((Object)webbingArmor);
+                                                                                 ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\WebbingArmorEffect.java:36: 错误: 不兼容的
+类型: Object无法转换为ItemEffect
+                  double probability = ArmorHelper.getArmorEffects(victim).getEfficiency((Object)webbingArmor);
+                                                                                         ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\WebWalkerEffect.java:39: 错误: 不兼容的类型:
+ Object无法转换为ItemEffect
+              if (livingEntity.stuckSpeedMultiplier.lengthSqr() > 1.0E-7 && livingEntity.stuckSpeedMultiplier.lengthSqr
+() < 1.0 && (effectLevel = ArmorHelper.getArmorEffects(livingEntity).getLevel((Object)webWalker)) > 0) {
+                                                                                                                       
+                                                                              ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\WitheringArmorEffect.java:33: 错误: 不兼
+容的类型: Object无法转换为ItemEffect
+              int effectLevel = ArmorHelper.getArmorEffects(victim).getLevel((Object)witheringArmor);
+                                                                             ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\WitheringArmorEffect.java:34: 错误: 不兼
+容的类型: Object无法转换为ItemEffect
+              double probability = ArmorHelper.getArmorEffects(victim).getEfficiency((Object)witheringArmor);
+                                                                                     ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\model\ModularRenderLayer.java:132: 错误: 不兼容的类
+型: HumanoidModel无法转换为M
+                          this.elytraRenderer.renderModel((ElytraModelData)moduleModel, (HumanoidModel)this.getParentMo
+del(), matrixStack, buffer, packedLight, entity, hasGlint, limbSwing, limbSwingAmount, ageInTicks, netHeadYaw, headPitc
+h);
+                                                                                        ^
+    其中, M,T是类型变量:
+      M扩展已在类 ModularRenderLayer中声明的HumanoidModel<T>
+      T扩展已在类 ModularRenderLayer中声明的LivingEntity
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyAttackEffect.ja
+va:110: 错误: 不兼容的类型: Attribute无法转换为Holder<Attribute>
+          AttributeInstance energyDamageAttribute = player.getAttribute((Attribute)EnergyAttributes.energyAttackDamageA
+ttribute.get());
+                                                                        ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\LifestealEffect.java:18: 错误: 找不到符号
+  import net.minecraft.world.entity.MobType;
+                                   ^
+    符号:   类 MobType
+    位置: 程序包 net.minecraft.world.entity
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyBlockEffect.jav
+a:33: 错误: 找不到符号
+  import net.neoforged.neoforge.event.entity.living.ShieldBlockEvent;
+                                                   ^
+    符号:   类 ShieldBlockEvent
+    位置: 程序包 net.neoforged.neoforge.event.entity.living
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyBlockEffect.jav
+a:74: 错误: 找不到符号
+      public static void onShieldBlock(ShieldBlockEvent event) {
+                                       ^
+    符号:   类 ShieldBlockEvent
+    位置: 类 EnergyBlockEffect
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyDefensiveEffect
+.java:40: 错误: 找不到符号
+  import net.neoforged.neoforge.event.entity.living.LivingHurtEvent;
+                                                   ^
+    符号:   类 LivingHurtEvent
+    位置: 程序包 net.neoforged.neoforge.event.entity.living
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyDefensiveEffect
+.java:58: 错误: 找不到符号
+      public static void onLivingHurt(LivingHurtEvent event) {
+                                      ^
+    符号:   类 LivingHurtEvent
+    位置: 类 EnergyDefensiveEffect
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\EnergySystem.java:24: 错误: 找不到
+符号
+  import net.neoforged.neoforge.event.TickEvent;
+                                     ^
+    符号:   类 TickEvent
+    位置: 程序包 net.neoforged.neoforge.event
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\stealth\StealthSystem.java:32: 错误: 找
+不到符号
+  import net.minecraft.world.entity.MobType;
+                                   ^
+    符号:   类 MobType
+    位置: 程序包 net.minecraft.world.entity
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\stealth\StealthSystem.java:117: 错误: 
+找不到符号
+      static GuiseEntry mobGuise(String key, MobType mobType) {
+                                             ^
+    符号:   类 MobType
+    位置: 类 StealthSystem
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\PlayerTemperature.java:2
+6: 错误: 找不到符号
+      public static Capability<IPlayerTemperature> capability = CapabilityManager.get((CapabilityToken)new CapabilityTo
+ken<IPlayerTemperature>(){});
+                    ^
+    符号:   类 Capability
+    位置: 类 PlayerTemperature
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\TemperatureSystem.java:3
+3: 错误: 找不到符号
+  import net.neoforged.neoforge.event.AttachCapabilitiesEvent;
+                                     ^
+    符号:   类 AttachCapabilitiesEvent
+    位置: 程序包 net.neoforged.neoforge.event
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\TemperatureSystem.java:3
+4: 错误: 找不到符号
+  import net.neoforged.neoforge.event.TickEvent;
+                                     ^
+    符号:   类 TickEvent
+    位置: 程序包 net.neoforged.neoforge.event
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\TemperatureSystem.java:5
+2: 错误: 找不到符号
+      public static void onAttachCapabilities(AttachCapabilitiesEvent<Entity> event) {
+                                              ^
+    符号:   类 AttachCapabilitiesEvent
+    位置: 类 TemperatureSystem
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeDamageMobEffect.java:35
+: 错误: 找不到符号
+          this.addAttributeModifier(Attributes.ATTACK_DAMAGE, "e424e71e-97a0-4479-b4bb-0d83a527f18b", 0.05, AttributeMo
+difier.Operation.MULTIPLY_TOTAL);
+                                                                                                                       
+                ^
+    符号:   变量 MULTIPLY_TOTAL
+    位置: 类 Operation
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeKnockbackMobEffect.java
+:35: 错误: 找不到符号
+          this.addAttributeModifier(Attributes.ATTACK_DAMAGE, "277f99d3-0ed3-4bb2-8496-89491f0eb8aa", 0.05, AttributeMo
+difier.Operation.MULTIPLY_TOTAL);
+                                                                                                                       
+                ^
+    符号:   变量 MULTIPLY_TOTAL
+    位置: 类 Operation
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\inertia\InertiaMobEffect.java:35: 错误
+: 找不到符号
+          this.addAttributeModifier(Attributes.MOVEMENT_SPEED, "3058f49b-aefa-4989-8f8b-f2e9e8ef1c39", 0.05, AttributeM
+odifier.Operation.MULTIPLY_TOTAL);
+                                                                                                                       
+                 ^
+    符号:   变量 MULTIPLY_TOTAL
+    位置: 类 Operation
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\LifestealEffect.java:36: 错误: 找不到符号
+              if (effectLevel > 0 && event.getEntity().getMobType() != MobType.UNDEAD) {
+                                                                       ^
+    符号:   变量 MobType
+    位置: 类 LifestealEffect
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotMobEffe
+ct.java:37: 错误: 找不到符号
+          this.addAttributeModifier((Attribute)TetraAttributes.drawSpeed.get(), "df6b65c1-8b59-46ab-8601-5346c9a7779d",
+ -0.05, AttributeModifier.Operation.MULTIPLY_TOTAL);
+                                                                                                                       
+                                   ^
+    符号:   变量 MULTIPLY_TOTAL
+    位置: 类 Operation
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepMobEffect.java:
+49: 错误: 找不到符号
+          this.addAttributeModifier((Attribute)StealthAttribute.attribute.get(), "f1d55a4b-be77-463a-876c-8d72284b84bc"
+, 0.1, AttributeModifier.Operation.MULTIPLY_TOTAL);
+                                                                                                                       
+                                  ^
+    符号:   变量 MULTIPLY_TOTAL
+    位置: 类 Operation
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyAttackEffect.ja
+va:105: 错误: 找不到符号
+              damageAttribute.addTransientModifier(new AttributeModifier(exhaustedModifierIdentifier, "tetrawear_energy
+_exhaustion_penalty", exhaustMultiplier, AttributeModifier.Operation.MULTIPLY_TOTAL));
+                                                                                                                       
+                                                                    ^
+    符号:   变量 MULTIPLY_TOTAL
+    位置: 类 Operation
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyAttackEffect.ja
+va:116: 错误: 找不到符号
+              double additionAmount = groupedModifiers.getOrDefault(AttributeModifier.Operation.ADDITION, Collections.e
+mptyList()).stream().mapToDouble(AttributeModifier::getAmount).sum();
+                                                                                               ^
+    符号:   变量 ADDITION
+    位置: 类 Operation
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyAttackEffect.ja
+va:118: 错误: 找不到符号
+                  damageAttribute.addTransientModifier(new AttributeModifier(additionModifierIdentifier, "tetrawear_ene
+rgy_attack_bonus", additionAmount, AttributeModifier.Operation.ADDITION));
+                                                                                                                       
+                                                              ^
+    符号:   变量 ADDITION
+    位置: 类 Operation
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyAttackEffect.ja
+va:120: 错误: 找不到符号
+              if ((multiplyBaseAmount = groupedModifiers.getOrDefault(AttributeModifier.Operation.MULTIPLY_BASE, Collec
+tions.emptyList()).stream().mapToDouble(AttributeModifier::getAmount).sum()) != 0.0) {
+                                                                                                 ^
+    符号:   变量 MULTIPLY_BASE
+    位置: 类 Operation
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyAttackEffect.ja
+va:121: 错误: 找不到符号
+                  damageAttribute.addTransientModifier(new AttributeModifier(multiplyBaseModifierIdentifier, "tetrawear
+_energy_attack_bonus", multiplyBaseAmount, AttributeModifier.Operation.MULTIPLY_BASE));
+                                                                                                                       
+                                                                      ^
+    符号:   变量 MULTIPLY_BASE
+    位置: 类 Operation
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\WebWalkerEffect.java:31: 错误: Resourc
+eLocation(String,String) 在 ResourceLocation 中是 private 访问控制
+      public static final TagKey<Block> webTag = BlockTags.create((ResourceLocation)new ResourceLocation("tetrawear", "
+web_walkable"));
+                                                                                    ^
+  注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+  注: 某些输入文件使用或覆盖了已过时的 API。
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeDamageMobEffect.java:40
+: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+      public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
+                  ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeDamageMobEffect.java:41
+: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+          super.initializeClient(consumer);
+               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeKnockbackMobEffect.java
+:40: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+      public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
+                  ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\charge\ChargeKnockbackMobEffect.java
+:41: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+          super.initializeClient(consumer);
+               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\evade\EvadeMobEffect.java:35: 警告: [r
+emoval] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+      public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
+                  ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\evade\EvadeMobEffect.java:36: 警告: [r
+emoval] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+          super.initializeClient(consumer);
+               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\inertia\InertiaMobEffect.java:40: 警告
+: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+      public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
+                  ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\inertia\InertiaMobEffect.java:41: 警告
+: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+          super.initializeClient(consumer);
+               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotMobEffe
+ct.java:42: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+      public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
+                  ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\retreatingshot\RetreatingShotMobEffe
+ct.java:43: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+          super.initializeClient(consumer);
+               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepMobEffect.java:
+69: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+      public void initializeClient(Consumer<IClientMobEffectExtensions> consumer) {
+                  ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\shadowstep\ShadowstepMobEffect.java:
+70: 警告: [removal] MobEffect 中的 initializeClient(Consumer<IClientMobEffectExtensions>) 已过时, 且标记为待删除
+          super.initializeClient(consumer);
+               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\item\ModularArmor.java:136: 警告: [removal] It
+em 中的 initializeClient(Consumer<IClientItemExtensions>) 已过时, 且标记为待删除
+      public void initializeClient(Consumer<IClientItemExtensions> consumer) {
+                  ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\item\ModularArmor.java:137: 警告: [removal] It
+em 中的 initializeClient(Consumer<IClientItemExtensions>) 已过时, 且标记为待删除
+          super.initializeClient(consumer);
+               ^
+  注: 某些消息已经过简化; 请使用 -Xdiags:verbose 重新编译以获得完整输出
+  注: 某些输入文件使用了未经检查或不安全的操作。
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\ConfigHandler.java:246: 错误: 找不到符号
+              ModularHelmetArmor.instance.ifPresent(item -> item.updateConfig(this.honeHelmetBase.get(), this.honeHelme
+tIntegrityMultiplier.get()));
+                                         ^
+    符号:   方法 ifPresent((item)->it[...]et()))
+    位置: 类型为DeferredHolder<Item,ModularHelmetArmor>的变量 instance
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\ConfigHandler.java:247: 错误: 找不到符号
+              ModularChestArmor.instance.ifPresent(item -> item.updateConfig(this.honeChestBase.get(), this.honeChestIn
+tegrityMultiplier.get()));
+                                        ^
+    符号:   方法 ifPresent((item)->it[...]et()))
+    位置: 类型为DeferredHolder<Item,ModularChestArmor>的变量 instance
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\ConfigHandler.java:248: 错误: 找不到符号
+              ModularLeggingsArmor.instance.ifPresent(item -> item.updateConfig(this.honeLeggingsBase.get(), this.honeL
+eggingsIntegrityMultiplier.get()));
+                                           ^
+    符号:   方法 ifPresent((item)->it[...]et()))
+    位置: 类型为DeferredHolder<Item,ModularLeggingsArmor>的变量 instance
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\ConfigHandler.java:249: 错误: 找不到符号
+              ModularBootsArmor.instance.ifPresent(item -> item.updateConfig(this.honeBootsBase.get(), this.honeBootsIn
+tegrityMultiplier.get()));
+                                        ^
+    符号:   方法 ifPresent((item)->it[...]et()))
+    位置: 类型为DeferredHolder<Item,ModularBootsArmor>的变量 instance
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\effects\LifestealEffect.java:36: 错误: 找不到符号
+              if (effectLevel > 0 && event.getEntity().getMobType() != MobType.UNDEAD) {
+                                                      ^
+    符号:   方法 getMobType()
+    位置: 类 LivingEntity
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\model\data\TrimItemModelData.java:51: 错误: 找不
+到符号
+          String trimMaterialAffix = Optional.ofNullable(TrimHelper.getTrim(registry, itemStack)).map(trim -> ((TrimMat
+erial)trim.material().get()).assetName()).orElse("iron");
+                                                                                                                       
+                     ^
+    符号:   方法 get()
+    位置: 接口 Holder<TrimMaterial>
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyBlockEffect.jav
+a:31: 错误: 程序包net.minecraftforge.common不存在
+  import net.minecraftforge.common.ToolActions;
+                                  ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\effects\EnergyMiningEffect.ja
+va:32: 错误: 程序包net.minecraftforge.fml不存在
+  import net.minecraftforge.fml.DistExecutor;
+                               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\EnergySystem.java:26: 错误: 程序包
+net.minecraftforge.fml不存在
+  import net.minecraftforge.fml.LogicalSide;
+                               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\EnergySystem.java:72: 错误: 程序包
+TickEvent不存在
+      public static void onPlayerTick(TickEvent.PlayerTickEvent event) {
+2 actionable tasks: 1 executed, 1 up-to-date
+                                               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\energy\EnergySystem.java:80: 错误: 程序包
+TickEvent不存在
+      public static void onClientTick(TickEvent.ClientTickEvent event) {
+                                               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\PlayerTemperature.java:1
+7: 错误: 程序包net.minecraftforge.common.capabilities不存在
+  import net.minecraftforge.common.capabilities.Capability;
+                                               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\PlayerTemperature.java:1
+8: 错误: 程序包net.minecraftforge.common.capabilities不存在
+  import net.minecraftforge.common.capabilities.CapabilityManager;
+                                               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\PlayerTemperature.java:1
+9: 错误: 程序包net.minecraftforge.common.capabilities不存在
+  import net.minecraftforge.common.capabilities.CapabilityToken;
+                                               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\TemperatureSystem.java:3
+0: 错误: 程序包net.minecraftforge.common.capabilities不存在
+  import net.minecraftforge.common.capabilities.Capability;
+                                               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\TemperatureSystem.java:3
+1: 错误: 程序包net.minecraftforge.common.capabilities不存在
+  import net.minecraftforge.common.capabilities.ICapabilityProvider;
+                                               ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\TemperatureSystem.java:3
+2: 错误: 程序包net.minecraftforge.common.util不存在
+  import net.minecraftforge.common.util.LazyOptional;
+                                       ^
+  D:\mod移植\2026-11-13\addons\tetrawear\src\main\java\se\mickelus\tetrawear\systems\temperature\TemperatureSystem.java:4
+5: 错误: 程序包TickEvent不存在
+      public static void onPlayerTick(TickEvent.PlayerTickEvent event) {
+                                               ^
+  100 个错误
+  14 个警告
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 9s

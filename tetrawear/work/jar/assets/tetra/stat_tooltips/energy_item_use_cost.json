@@ -1,0 +1,6 @@
+{
+    "type": "tetra:attribute_override",
+    "attribute": "tetrawear:energy_item_use_cost",
+    "operation": "MULTIPLY_TOTAL",
+    "inverted": true
+}

@@ -1,0 +1,23 @@
+{
+    "replace": true,
+    "slots": ["leggings/lining"],
+    "materialSlotCount": 1,
+    "displayType": "improvement",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 96
+    },
+    "outcomes": [
+        {
+            "improvements": {
+                "leggings/insulated": 0
+            },
+            "material": {
+                "tag": "minecraft:wool"
+            },
+            "requiredTools": {
+                "cut": "minecraft:stone"
+            }
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+[
+    {
+        "improvement": "heavy_shoulderguards/adjustable",
+        "key": "heavy_shoulderguards/adjustable",
+        "steps": 10,
+        "properties": {
+            "attributes": {
+                "generic.attack_speed": -0.05
+            },
+            "effects": {
+                "harvestSpeed": 1
+            }
+        }
+    }
+]

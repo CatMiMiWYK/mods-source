@@ -1,0 +1,32 @@
+{
+    "key": "tetra.stats.charge_knockback",
+    "texture": "tetrawear:textures/gui/glyphs.png",
+    "textureX": 32,
+    "textureY": 144,
+    "stat": {
+        "type": "tetra:effect_efficiency",
+        "effect": "charge"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.charge_knockback.tooltip",
+        "stats": [
+            {
+                "type": "tetra:multiply",
+                "stats": [
+                    {
+                        "type": "tetra:effect_efficiency",
+                        "effect": "charge"
+                    }
+                ],
+                "factor": 5
+            }
+        ],
+        "formatters": [
+            {
+                "type": "tetra:basic",
+                "format": "percentage"
+            }
+        ]
+    }
+}

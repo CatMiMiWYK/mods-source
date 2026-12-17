@@ -1,0 +1,33 @@
+{
+    "replace": true,
+    "slots": ["chest/outer"],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 0
+    },
+    "translation": {
+        "primaryAttributes": {
+            "generic.armor": 3,
+            "generic.armor_toughness": 3
+        },
+        "secondaryAttributes": {
+            "generic.armor": -2
+        },
+        "tertiaryAttributes": {
+            "generic.armor": -2
+        },
+        "durability": 1,
+        "integrity": -3,
+        "magicCapacity": 3
+    },
+    "outcomes": [
+        {
+            "materials": ["tetra:metal/", "tetra:gem/", "tetra:scale/"],
+            "countFactor": 6,
+            "moduleKey": "armor/chest/cuirass",
+            "moduleVariant": "cuirass/"
+        }
+    ]
+}

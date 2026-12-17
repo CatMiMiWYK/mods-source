@@ -1,0 +1,29 @@
+{
+    "replace": true,
+    "slots": ["chest/inner"],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 16
+    },
+    "translation": {
+        "durability": 1,
+        "integrity": 3,
+        "magicCapacity": 3
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:skin/", "tetra:fabric/" ],
+            "countFactor": 2,
+            "moduleKey": "armor/chest/harness",
+            "moduleVariant": "harness/"
+        },
+        {
+            "materials": [ "tetra:fibre/" ],
+            "countFactor": 4,
+            "moduleKey": "armor/chest/harness",
+            "moduleVariant": "harness/"
+        }
+    ]
+}

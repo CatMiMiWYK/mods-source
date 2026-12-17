@@ -1,0 +1,58 @@
+{
+    "replace": true,
+    "slots": [ "helmet/cover" ],
+    "type": "tetra:basic_major_module",
+    "improvements": [
+        "tetra:armor/helmet/trim",
+        "tetra:armor/helmet/cover/cap/",
+        "tetra:armor/helmet/cover/shared/",
+        "tetra:armor/helmet/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "materials": [ "tetra:skin/" ],
+            "key": "cap/",
+            "attributes": {
+                "generic.armor": 0.5
+            },
+            "aspects": {
+                "armor": 2,
+                "armor_head": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2,
+                "dyeable": 1
+            },
+            "effects": {
+                "insulating": 1
+            },
+            "durability": -15,
+            "extract": {
+                "primaryAttributes": {
+                    "generic.armor": 0.1
+                },
+                "durability": 0.25,
+                "integrity": -1,
+                "magicCapacity": 1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 208
+                },
+                "availableTextures": [ "default" ],
+                "models": [
+                    {
+                        "location": "tetrawear:item/module/helmet/cover/cap/"
+                    },
+                    {
+                        "type": "tetrawear:humanoid",
+                        "layer": "outer",
+                        "parts": [ "head" ],
+                        "texture": "tetrawear:model/module/helmet/cover/cap/"
+                    }
+                ]
+            }
+        }
+    ]
+}

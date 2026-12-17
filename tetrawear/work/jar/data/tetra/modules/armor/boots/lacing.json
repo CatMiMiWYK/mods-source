@@ -1,0 +1,42 @@
+{
+    "replace": true,
+    "slots": [ "boots/attachment" ],
+    "type": "tetra:basic_major_module",
+    "improvements": [
+        "tetra:armor/boots/attachment/lacing/",
+        "tetra:armor/boots/attachment/shared/",
+        "tetra:armor/boots/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "materials": [ "tetra:fibre/" ],
+            "key": "lacing/",
+            "attributes": {
+                "**generic.movement_speed": 0.01
+            },
+            "aspects": {
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "extract": {
+                "secondaryAttributes": {
+                    "**generic.movement_speed": 0.005
+                },
+                "tertiaryAttributes": {
+                    "**generic.movement_speed": 0.005
+                },
+                "durability": 0.1,
+                "integrity": -1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 48,
+                    "textureY": 32
+                }
+            }
+        }
+    ]
+}
+

@@ -1,0 +1,25 @@
+[
+    {
+        "key": "guise_hone/withering_level",
+        "level": 1,
+        "integrity": -1,
+        "aspects": {
+            "honed": 1
+        },
+        "effects": {
+            "witheringArmor": [ 1, 0 ]
+        }
+    },
+    {
+        "key": "guise_hone/withering_level",
+        "level": 2,
+        "integrity": -2,
+        "aspects": {
+            "honed": 2
+        },
+        "effects": {
+            "witheringArmor": [ 2, 0 ]
+        }
+    }
+]
+

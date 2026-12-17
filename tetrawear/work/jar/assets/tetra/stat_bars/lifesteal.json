@@ -1,0 +1,35 @@
+{
+    "type": "tetra:default",
+    "key": "tetra.stats.lifesteal",
+    "contexts": [ "tetra:workbench", "tetra:holosphere" ],
+    "min": 0,
+    "max": 20,
+    "stat": {
+        "type": "tetra:effect_level",
+        "effect": "lifesteal"
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "integer",
+        "diff_format": "integer"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.lifesteal.tooltip",
+        "stats": [
+            {
+                "type": "tetra:effect_level",
+                "effect": "lifesteal"
+            },
+            {
+                "type": "tetra:effect_efficiency",
+                "effect": "lifesteal"
+            }
+        ],
+        "formatters": [
+            { "type": "tetra:basic", "format": "integer" },
+            { "type": "tetra:basic", "format": "single_decimal" }
+        ]
+    },
+    "generateSorter": true
+}
