@@ -1,0 +1,22 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://tetra.mickelus.se/schemas/1.20/stats/stat_getter/effect_efficiency.schema.json",
+    "title": "Effect efficiency stat getter",
+    "description": "A stat getter that returns efficiency of the given effect.",
+    "type": "object",
+    "properties": {
+        "type": {
+            "const": "tetra:effect_efficiency"
+        },
+        "effect": {
+            "type": "string",
+            "$comment": "Identifier for the item effect to get the efficiency of."
+        },
+        "showNegative": {
+            "type": "boolean",
+            "description": "If true, the bar using the getter will show even if the value is negative.",
+            "default": false
+        }
+    },
+    "required": [ "effect" ]
+}

@@ -1,0 +1,30 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://tetra.mickelus.se/schemas/1.20/crafting_effects/crafting_effect.schema.json",
+    "title": "Crafting effect",
+    "description": "A definition of a datadriven crafting effect, crafting effects can be used to make things happen as players modify a modular item.",
+    "type": "object",
+    "properties": {
+        "replace": {
+            "description": "Marks if this should replace or merge with existing entries (if any) for this schematic definition. The default behaviour for crafting effects added by other mods and datapacks is to merge values set by those into the existing entry (if any). By setting replace to true it's possible to completely replace crafting effects registered by tetra, which can be useful when one wants to remove something.",
+            "type": "boolean"
+        },
+        "active": {
+            "description": "Can be set to false to stop this crafting effect from being triggered directly, but it can still be triggered by other crafting effects.",
+            "type": "boolean",
+            "default": true
+        },
+        "requirement": {
+            "$ref": "requirements/ref.schema.json",
+            "$comment": "Determines under which conditions the crafting effect should apply"
+        },
+        "outcomes": {
+            "type": "array",
+            "description": "Determines what happens when the crafting effect applies.",
+            "items": {
+                "$ref": "outcomes/ref.schema.json"
+            }
+        }
+    },
+    "required": [ "outcomes" ]
+}

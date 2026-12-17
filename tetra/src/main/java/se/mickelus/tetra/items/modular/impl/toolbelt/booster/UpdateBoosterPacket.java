@@ -1,0 +1,63 @@
+package se.mickelus.tetra.items.modular.impl.toolbelt.booster;
+
+import net.minecraft.network.FriendlyByteBuf;
+import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.ItemStack;
+import se.mickelus.mutil.network.AbstractPacket;
+import se.mickelus.tetra.TetraMod;
+import se.mickelus.tetra.items.modular.impl.toolbelt.ToolbeltHelper;
+import se.mickelus.tetra.util.ItemStackTagHelper;
+
+import javax.annotation.ParametersAreNonnullByDefault;
+
+@ParametersAreNonnullByDefault
+public class UpdateBoosterPacket extends AbstractPacket {
+    public static final CustomPacketPayload.Type<UpdateBoosterPacket> TYPE = new CustomPacketPayload.Type<>(ResourceLocation.fromNamespaceAndPath(TetraMod.MOD_ID, "update_booster"));
+
+    private boolean active;
+    private boolean charged;
+
+    public UpdateBoosterPacket() {
+    }
+
+    public UpdateBoosterPacket(boolean active) {
+        this(active, false);
+    }
+
+    public UpdateBoosterPacket(boolean active, boolean charged) {
+        this.active = active;
+        this.charged = charged;
+    }
+
+    @Override
+    public Type<UpdateBoosterPacket> type() {
+        return TYPE;
+    }
+
+    @Override
+    public void toBytes(FriendlyByteBuf buffer) {
+        buffer.writeBoolean(active);
+        buffer.writeBoolean(charged);
+    }
+
+    @Override
+    public void fromBytes(FriendlyByteBuf buffer) {
+        active = buffer.readBoolean();
+        charged = buffer.readBoolean();
+    }
+
+    @Override
+    public void handle(Player player) {
+        ItemStack itemStack = ToolbeltHelper.findToolbelt(player);
+
+        if (!itemStack.isEmpty() && UtilBooster.canBoost(itemStack)) {
+            ItemStackTagHelper.mutate(itemStack, tag -> UtilBooster.setActive(tag, active, charged));
+
+            // UtilToolbelt.updateBauble(player);
+        }
+
+    }
+
+}

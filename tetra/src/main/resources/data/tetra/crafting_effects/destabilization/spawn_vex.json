@@ -1,0 +1,30 @@
+{
+    "replace": true,
+    "active": false,
+    "outcomes": [
+        {
+            "type": "tetra:spawn_entity",
+            "entity": {
+                "id": "minecraft:vex",
+                "LifeTicks": 80,
+                "ActiveEffects": [
+                    {
+                        "id": "tetra:unstable_power",
+                        "show_particles": false,
+                        "duration": 1799,
+                        "amplifier": 1
+                    }
+                ]
+            },
+            "particle": {
+                "type": "minecraft:dust",
+                "color": [
+                    0.9333,
+                    0.332,
+                    0.5976
+                ],
+                "scale": 1.0
+            }
+        }
+    ]
+}

@@ -1,0 +1,34 @@
+[
+    {
+        "key": "bowstring/release_latch",
+        "integrity": -1,
+        "attributes": {
+            "tetra:draw_speed": -0.1
+        },
+        "effects": {
+            "releaseLatch": 1
+        },
+        "models": [
+            {
+                "type": "tetra:filtered_grid_texture",
+                "location": "tetra:item/module/bow/string/improvements/latch",
+                "filter": "undrawn"
+            },
+            {
+                "type": "tetra:filtered_grid_texture",
+                "location": "tetra:item/module/bow/string/improvements/latch_0",
+                "filter": "draw_0"
+            },
+            {
+                "type": "tetra:filtered_grid_texture",
+                "location": "tetra:item/module/bow/string/improvements/latch_1",
+                "filter": "draw_1"
+            },
+            {
+                "type": "tetra:filtered_grid_texture",
+                "location": "tetra:item/module/bow/string/improvements/latch_2",
+                "filter": "draw_2"
+            }
+        ]
+    }
+]

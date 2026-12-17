@@ -6,6 +6,8 @@
 
 | 目录 | modid | 说明 |
 |---|---|---|
+| tetra | tetra | 本体源码（ARR 许可，条款见目录内 README） |
+| mutil | mutil | 本体依赖库（MIT） |
 | art_of_forging | art_of_forging | 锻造扩展 |
 | extraholopage | extraholopage | 全息球页面扩展 |
 | fluxoftetra | fluxoftetra | 模块化工具扩展 |
