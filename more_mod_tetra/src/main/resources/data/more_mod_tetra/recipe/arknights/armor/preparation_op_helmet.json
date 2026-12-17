@@ -1,0 +1,22 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "AAA",
+        "A A"
+    ],
+    "key": {
+        "A": {
+            "item": "more_mod_tetra:rhodes_island_standard_ingot"
+        }
+    },
+    "result": {
+        "id": "torchesbecomesunlight:preparation_op_helmet",
+        "count": 1
+    },
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "torchesbecomesunlight"
+        }
+    ]
+}

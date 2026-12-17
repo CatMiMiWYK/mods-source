@@ -1,5 +1,5 @@
 {
-	"type": "crafting_shaped",
+	"type": "minecraft:crafting_shaped",
 	"pattern": [
 	    "ddd",
         "bab",
@@ -7,20 +7,20 @@
 	],
 	"key": {
 		"a": {
-			"item": "minecraft:netherite_ingot"
+			"item": "minecraft:diamond"
 		},
 		"b": {
-			"item": "minecraft:crying_obsidian"
+			"item": "minecraft:obsidian"
 		},
 		"c": {
 			"item": "minecraft:clay_ball"
 		},
 		"d": {
-			"item": "minecraft:diamond"
+			"item": "minecraft:gold_ingot"
 		}
 	},
 	"result": {
-		"id": "tetrawhetstone:overwhetstone",
-		"count": 2
+		"id": "tetrawhetstone:whetstone",
+		"count": 1
 	}
 }

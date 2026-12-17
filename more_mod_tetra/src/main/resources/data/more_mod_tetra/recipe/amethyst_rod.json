@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "  A",
+        " A ",
+        "A  "
+    ],
+    "key": {
+        "A": {
+            "item": "minecraft:amethyst_shard"
+        }
+    },
+    "result": {
+        "id": "more_mod_tetra:amethyst_rod",
+        "count": 2
+    }
+}
