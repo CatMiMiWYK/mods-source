@@ -1,0 +1,49 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Client",
+      "presentation": {
+        "group": "Mod Development - tetra_gateways",
+        "order": 0
+      },
+      "projectName": "tetra_gateways",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@D:\\mod移植\\2026-11-13\\addons\\tetra_gateways\\build\\moddev\\clientRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@D:\\mod移植\\2026-11-13\\addons\\tetra_gateways\\build\\moddev\\clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003dtetra_gateways%%D:\\mod移植\\2026-11-13\\addons\\tetra_gateways\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    },
+    {
+      "type": "java",
+      "request": "launch",
+      "name": "Server",
+      "presentation": {
+        "group": "Mod Development - tetra_gateways",
+        "order": 1
+      },
+      "projectName": "tetra_gateways",
+      "mainClass": "net.neoforged.devlaunch.Main",
+      "args": [
+        "@D:\\mod移植\\2026-11-13\\addons\\tetra_gateways\\build\\moddev\\serverRunProgramArgs.txt"
+      ],
+      "vmArgs": [
+        "@D:\\mod移植\\2026-11-13\\addons\\tetra_gateways\\build\\moddev\\serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003dtetra_gateways%%D:\\mod移植\\2026-11-13\\addons\\tetra_gateways\\bin\\main"
+      ],
+      "cwd": "${workspaceFolder}\\run",
+      "env": {},
+      "console": "internalConsole",
+      "shortenCommandLine": "none"
+    }
+  ]
+}

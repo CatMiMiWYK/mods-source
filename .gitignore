@@ -4,7 +4,6 @@
 **/run/
 **/out/
 **/.idea/
-**/.vscode/
 **/libs/
 *.log
 *.class
