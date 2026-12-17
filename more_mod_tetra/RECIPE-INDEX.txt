@@ -1,0 +1,24 @@
+more_mod_tetra 配方文件分布标注（勿与构建产物混淆）
+
+data/more_mod_tetra/recipes   合计 124 个 .json
+  根级（直接位于该目录）      37
+  iron                       27
+  arknights                  17
+  tetra_curios               14
+  cataclysm                   8
+  fake_tconstruct             7
+  iceandfire                  7
+  alexscaves                  3
+  enigmaticlegacy             2
+  goety                       1
+  l2complements               1
+  小计（子目录）              87
+  37 + 87 = 124
+
+data/tetra/recipes            合计  43 个 .json
+  more_mod_tetra             43
+
+核对结论（2026-12-17）
+  仓库 data/more_mod_tetra/recipes 与构建产物 more_mod_tetra-1.21-1.21.1-2.4.22.jar 内同路径比对：
+  仅 jar 有 0 个，仅源码有 0 个，差集为 0。
+  在 GitHub 网页上该目录根级只显示 37 个文件，其余 87 个位于上列子目录中，并非缺失。
