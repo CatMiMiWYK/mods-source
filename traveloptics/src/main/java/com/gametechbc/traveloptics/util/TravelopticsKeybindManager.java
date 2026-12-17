@@ -15,16 +15,19 @@ public class TravelopticsKeybindManager {
 
    @OnlyIn(Dist.CLIENT)
    public static void updateKeyStates() {
-      snapshot(TravelopticsKeybinds.KEY_Z);
-      snapshot(TravelopticsKeybinds.KEY_X);
-      snapshot(TravelopticsKeybinds.KEY_C);
-      snapshot(TravelopticsKeybinds.KEY_B);
+      // GUI（聊天/背包等）打开时不接收技能按键，避免按键状态滞留或被误触发
+      Minecraft mc = Minecraft.getInstance();
+      boolean acceptInput = mc.screen == null && mc.player != null;
+      snapshot(TravelopticsKeybinds.KEY_Z, acceptInput);
+      snapshot(TravelopticsKeybinds.KEY_X, acceptInput);
+      snapshot(TravelopticsKeybinds.KEY_C, acceptInput);
+      snapshot(TravelopticsKeybinds.KEY_B, acceptInput);
    }
 
    @OnlyIn(Dist.CLIENT)
-   private static void snapshot(KeyMapping key) {
+   private static void snapshot(KeyMapping key, boolean acceptInput) {
       PREVIOUS_STATES.put(key, CURRENT_STATES.getOrDefault(key, false));
-      CURRENT_STATES.put(key, key.isDown());
+      CURRENT_STATES.put(key, acceptInput && key.isDown());
    }
 
    @OnlyIn(Dist.CLIENT)
@@ -40,7 +43,8 @@ public class TravelopticsKeybindManager {
    @OnlyIn(Dist.CLIENT)
    public static boolean isKeyDown(int keyType) {
       KeyMapping key = getKey(keyType);
-      return key != null && key.isDown();
+      // 使用每 tick 快照而非 KeyMapping.isDown()，保证 GUI 打开时按键不生效
+      return key != null && CURRENT_STATES.getOrDefault(key, false);
    }
 
    @OnlyIn(Dist.CLIENT)

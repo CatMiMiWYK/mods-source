@@ -1,0 +1,32 @@
+{
+    "replace": true,
+    "slots": [
+        "helmet/cover",
+        "chest/outer",
+        "chest/arms",
+        "leggings/lining",
+        "boots/body"
+    ],
+    "materialSlotCount": 1,
+    "displayType": "improvement",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 80,
+        "textureY": 32
+    },
+    "requirement": {
+        "type": "tetra:aspect",
+        "aspect": "dyed"
+    },
+    "outcomes": [
+        {
+            "material": {
+                "items": [ "minecraft:water_bucket" ],
+                "count": 1
+            },
+            "improvements": {
+                "dummy_improvement_value": 0
+            }
+        }
+    ]
+}

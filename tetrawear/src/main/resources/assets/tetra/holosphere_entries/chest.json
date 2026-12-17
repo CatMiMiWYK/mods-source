@@ -1,0 +1,9 @@
+{
+    "item": "tetrawear:modular_chest",
+    "icon": {
+        "textureLocation": "tetrawear:textures/gui/holo.png",
+        "textureX": 38,
+        "textureY": 0
+    },
+    "position": 9
+}

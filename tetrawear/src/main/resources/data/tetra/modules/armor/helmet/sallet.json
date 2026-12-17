@@ -1,0 +1,63 @@
+{
+    "replace": true,
+    "slots": [ "helmet/cover" ],
+    "type": "tetra:basic_major_module",
+    "improvements": [
+        "tetra:armor/helmet/trim",
+        "tetra:armor/helmet/cover/sallet/",
+        "tetra:armor/helmet/cover/shared/",
+        "tetra:armor/helmet/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "materials": [ "tetra:metal/", "tetra:gem/", "tetra:scale/" ],
+            "key": "sallet/",
+            "attributes": {
+                "generic.armor": 0.8,
+                "tetrawear:agility": -4,
+                "generic.armor_toughness": -1.5
+            },
+            "aspects": {
+                "armor": 2,
+                "armor_head": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "durability": 100,
+            "extract": {
+                "primaryAttributes": {
+                    "generic.armor": 0.5,
+                    "generic.armor_toughness": 0.6
+                },
+                "secondaryAttributes": {
+                    "generic.armor": -0.3
+                },
+                "tertiaryAttributes": {
+                    "generic.armor": -0.1
+                },
+                "durability": 0.15,
+                "integrity": -1,
+                "magicCapacity": 1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 224
+                },
+                "availableTextures": [ "heavy", "shiny", "metal" ],
+                "models": [
+                    {
+                        "location": "tetrawear:item/module/helmet/cover/sallet/"
+                    },
+                    {
+                        "type": "tetrawear:humanoid",
+                        "layer": "outer",
+                        "parts": [ "head" ],
+                        "texture": "tetrawear:model/module/helmet/cover/sallet/"
+                    }
+                ]
+            }
+        }
+    ]
+}

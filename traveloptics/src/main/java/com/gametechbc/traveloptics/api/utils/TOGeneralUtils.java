@@ -345,14 +345,16 @@ public class TOGeneralUtils {
                player.setHealth(0.0F);
                Entity killer = source.getEntity();
                LivingEntity killCredit = player.getKillCredit();
-               if (killCredit != null) {
-                  killCredit.awardKillScore(player, 0, source);
+               int deathScore = ((LivingEntityAccessor)player).getDeathScore();
+               if (deathScore >= 0 && killCredit != null) {
+                  killCredit.awardKillScore(player, deathScore, source);
                }
 
                if (player.isSleeping()) {
                   player.stopSleeping();
                }
 
+               ((LivingEntityAccessor)player).setDead(true);
                player.setHealth(0.0F);
                player.getCombatTracker().recheckStatus();
                Component deathMessage = player.getCombatTracker().getDeathMessage();

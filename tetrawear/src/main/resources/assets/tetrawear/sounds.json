@@ -1,0 +1,10 @@
+{
+    "exhausted": {
+        "subtitle": "tetrawear.subtitle.exhausted",
+        "sounds": [ "tetrawear:exhausted" ]
+    },
+    "dodge": {
+        "subtitle": "tetrawear.subtitle.dodge",
+        "sounds": [ "tetrawear:dodge" ]
+    }
+}

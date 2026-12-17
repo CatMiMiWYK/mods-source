@@ -4,20 +4,15 @@ import net.neoforged.neoforge.common.ModConfigSpec;
 
 /**
  * Registration-time values (item properties, armor materials, attribute containers) are created
- * before NeoForge loads COMMON configs in 1.21, so {@link ModConfigSpec.ConfigValue#get()} cannot be used there.
- * This helper reads the value's default from the built spec instead of the loaded file.
+ * during registry events. The configs used here are therefore registered as
+ * {@code ModConfig.Type.STARTUP}, which NeoForge loads before registry events, so the loaded
+ * user value can be read directly at construction time.
  */
 public final class ConfigDefaults {
    private ConfigDefaults() {
    }
 
-   @SuppressWarnings("unchecked")
    public static <T> T get(ModConfigSpec spec, ModConfigSpec.ConfigValue<T> value) {
-      Object specValue = spec.getSpec().get(value.getPath());
-      if (specValue instanceof ModConfigSpec.ValueSpec valueSpec) {
-         return (T)valueSpec.getDefault();
-      }
-
-      return (T)specValue;
+      return value.get();
    }
 }

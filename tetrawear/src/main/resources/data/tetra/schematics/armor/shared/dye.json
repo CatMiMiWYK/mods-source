@@ -1,0 +1,41 @@
+{
+    "replace": true,
+    "slots": [
+        "helmet/cover",
+        "chest/outer",
+        "chest/arms",
+        "leggings/lining",
+        "boots/body"
+    ],
+    "materialSlotCount": 1,
+    "displayType": "improvement",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 64,
+        "textureY": 32
+    },
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:aspect",
+                "aspect": "dyeable"
+            },
+            {
+                "type": "tetra:not",
+                "requirement": {
+                    "type": "tetra:aspect",
+                    "aspect": "dyed"
+                }
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:dye/" ],
+            "improvements": {
+                "dye/": 0
+            }
+        }
+    ]
+}

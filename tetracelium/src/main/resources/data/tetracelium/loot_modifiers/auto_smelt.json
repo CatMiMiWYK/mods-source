@@ -1,0 +1,1 @@
+{"neoforge:conditions":[{"type":"neoforge:mod_loaded","modid":"twilightforest"}],"type":"twilightforest:fiery_pick_smelting","conditions":[{"condition":"minecraft:match_tool","predicate":{"type":"tetra:item_effect","effect":"autoSmelt"}}]}

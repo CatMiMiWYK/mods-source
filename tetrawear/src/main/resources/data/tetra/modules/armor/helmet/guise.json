@@ -1,0 +1,142 @@
+{
+    "replace": true,
+    "slots": [ "helmet/attachment" ],
+    "type": "tetra:basic_major_module",
+    "namePriority": "LOW",
+    "improvements": [
+        "tetra:armor/helmet/attachment/guise/",
+        "tetra:armor/helmet/attachment/shared/",
+        "tetra:armor/helmet/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "key": "guise/skeleton",
+            "durability": 32,
+            "integrity": -1,
+            "magicCapacity": 89,
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "textureX": 48,
+                "textureY": 16
+            },
+            "attributes": {
+                "generic.armor": 1,
+                "tetrawear:stealth": 0.04
+            },
+            "effects": {
+                "undeadStealth": 20
+            },
+            "aspects": {
+                "stealth_wear": 1,
+                "armor": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/helmet/cover/guise/skeleton"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "head" ],
+                    "texture": "tetrawear:model/module/helmet/cover/guise/skeleton"
+                }
+            ]
+        },
+        {
+            "key": "guise/wither_skeleton",
+            "durability": 72,
+            "integrity": -1,
+            "magicCapacity": 94,
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "textureX": 64,
+                "textureY": 16,
+                "tint": "999999"
+            },
+            "attributes": {
+                "generic.armor": 1,
+                "tetrawear:stealth": 0.04
+            },
+            "effects": {
+                "undeadStealth": 10,
+                "netherStealth": 20
+            },
+            "aspects": {
+                "stealth_wear": 1,
+                "armor": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/helmet/cover/guise/wither_skeleton"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "head" ],
+                    "texture": "tetrawear:model/module/helmet/cover/guise/wither_skeleton"
+                }
+            ]
+        },
+        {
+            "key": "guise/spider",
+            "durability": 24,
+            "integrity": -1,
+            "magicCapacity": 99,
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "textureX": 80,
+                "textureY": 16,
+                "tint": "a60202"
+            },
+            "attributes": {
+                "tetrawear:stealth": 0.04
+            },
+            "effects": {
+                "arthropodStealth": 20
+            },
+            "aspects": {
+                "stealth_wear": 1,
+                "armor": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/helmet/cover/guise/spider"
+                },
+                {
+                    "location": "tetrawear:item/module/helmet/cover/guise/spider_eyes",
+                    "emission": 10
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "head" ],
+                    "texture": "tetrawear:model/module/helmet/cover/guise/spider"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "hat" ],
+                    "texture": "tetrawear:model/module/helmet/cover/guise/spider"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "hat" ],
+                    "texture": "tetrawear:model/module/helmet/cover/guise/spider_eyes",
+                    "emission": 15
+                }
+            ]
+        }
+    ]
+}

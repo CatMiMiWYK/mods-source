@@ -1,0 +1,14 @@
+{
+    "replace": true,
+    "requirement": {
+        "type": "tetra:schematic",
+        "schematic": "armor/boots/lacing/fit_retreat"
+    },
+    "outcomes": [
+        {
+            "type": "tetrawear:material_improvement",
+            "prefix": "lacing/fit_retreat/",
+            "level": 0
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "key": "tetra.stats.shadow_sway",
+    "texture": "tetrawear:textures/gui/glyphs.png",
+    "textureX": 24,
+    "textureY": 144,
+    "stat": {
+        "type": "tetra:effect_level",
+        "effect": "shadowSway"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.shadow_sway.tooltip",
+        "stats": [
+            {
+                "type": "tetra:effect_level",
+                "effect": "shadowSway"
+            }
+        ],
+        "formatters": [
+            {
+                "type": "tetra:basic",
+                "format": "integer"
+            }
+        ]
+    }
+}

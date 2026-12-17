@@ -1,0 +1,6 @@
+{
+    "type": "tetra:attribute_override",
+    "attribute": "tetra:draw_speed",
+    "operation": "MULTIPLY_TOTAL",
+    "inverted": true
+}

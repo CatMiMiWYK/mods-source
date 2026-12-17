@@ -1,0 +1,58 @@
+{
+    "replace": true,
+    "slots": [ "chest/outer" ],
+    "type": "tetra:basic_major_module",
+    "improvements": [
+        "tetra:armor/chest/trim",
+        "tetra:armor/chest/outer/vest/",
+        "tetra:armor/chest/outer/shared/",
+        "tetra:armor/chest/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "materials": [ "tetra:skin/" ],
+            "key": "vest/",
+            "attributes": {
+                "generic.armor": 0.2
+            },
+            "aspects": {
+                "armor": 2,
+                "armor_chest": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2,
+                "dyeable": 1
+            },
+            "effects": {
+                "insulating": 1
+            },
+            "durability": -20,
+            "extract": {
+                "primaryAttributes": {
+                    "generic.armor": 0.3
+                },
+                "durability": 0.8,
+                "integrity": -1,
+                "magicCapacity": 1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 48
+                },
+                "availableTextures": [ "default" ],
+                "models": [
+                    {
+                        "location": "tetrawear:item/module/chest/outer/vest/"
+                    },
+                    {
+                        "type": "tetrawear:humanoid",
+                        "layer": "outer",
+                        "parts": [ "body" ],
+                        "texture": "tetrawear:model/module/chest/outer/vest/"
+                    }
+                ]
+            }
+        }
+    ]
+}

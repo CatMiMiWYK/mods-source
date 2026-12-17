@@ -46,6 +46,7 @@ import io.redspace.ironsspellbooks.api.events.SpellPreCastEvent;
 import io.redspace.ironsspellbooks.api.registry.SchoolRegistry;
 import io.redspace.ironsspellbooks.api.registry.SpellRegistry;
 import io.redspace.ironsspellbooks.api.spells.AbstractSpell;
+import io.redspace.ironsspellbooks.api.spells.SchoolType;
 import io.redspace.ironsspellbooks.damage.ISSDamageTypes;
 import io.redspace.ironsspellbooks.item.weapons.StaffItem;
 import io.redspace.ironsspellbooks.registries.ItemRegistry;
@@ -104,6 +105,8 @@ import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent.RightClick
 import net.neoforged.neoforge.event.level.BlockEvent.BreakEvent;
 import net.neoforged.neoforge.event.level.BlockEvent.EntityPlaceEvent;
 import net.neoforged.bus.api.EventPriority;
+import io.redspace.ironsspellbooks.entity.mobs.IMagicSummon;
+import net.neoforged.neoforge.event.entity.EntityLeaveLevelEvent;
 import net.neoforged.bus.api.SubscribeEvent;
 
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -447,7 +450,7 @@ public class ForgeServerEvents {
    public static void onSpellCrit(Pre event) {
       LivingEntity caster = event.getCaster();
       LivingEntity target = event.getTarget();
-      if (caster.hasEffect(TravelopticsEffects.ABYSSAL_STRIKE)) {
+      if (caster != null && caster.hasEffect(TravelopticsEffects.ABYSSAL_STRIKE)) {
          event.addCritChance(0.3);
          if (target != null && target.hasEffect(ModEffect.EFFECTABYSSAL_CURSE)) {
             event.addCritDamage(0.5);
@@ -458,8 +461,15 @@ public class ForgeServerEvents {
    @SubscribeEvent
    public static void onSpellPreCast(SpellPreCastEvent event) {
       Player player = event.getEntity();
+      if (player == null) {
+         return;
+      }
+      AbstractSpell counterspell = SpellRegistry.COUNTERSPELL_SPELL.get();
+      String counterspellId = counterspell == null ? null : counterspell.getSpellId();
+      String spellId = event.getSpellId();
       if (player.hasEffect(TravelopticsEffects.ZAEVORATH_DEVOUR)
-         && !event.getSpellId().equals(((AbstractSpell)SpellRegistry.COUNTERSPELL_SPELL.get()).getSpellId())) {
+         && spellId != null
+         && !spellId.equals(counterspellId)) {
          event.setCanceled(true);
          if (!player.level().isClientSide()) {
             player.displayClientMessage(Component.translatable("entity.traveloptics.message.zaevorath.devour.spell_disabled").withStyle(ChatFormatting.RED), true);
@@ -470,14 +480,17 @@ public class ForgeServerEvents {
    @SubscribeEvent
    public static void onSpellCast(SpellOnCastEvent event) {
       Player player = event.getEntity();
-      if (event.getSchoolType().equals(SchoolRegistry.LIGHTNING.get())) {
-         AABB searchBox = player.getBoundingBox().inflate(0.5);
+      SchoolType schoolType = event.getSchoolType();
+      SchoolType lightning = SchoolRegistry.LIGHTNING.get();
+      if (player == null || schoolType == null || lightning == null || !schoolType.equals(lightning)) {
+         return;
+      }
+      AABB searchBox = player.getBoundingBox().inflate(0.5);
 
-         for (BrinePoolEntity pool : player.level()
-            .getEntitiesOfClass(BrinePoolEntity.class, searchBox, poolx -> poolx.getOwnerUUID() != null && poolx.getOwnerUUID().equals(player.getUUID()))) {
-            if (!pool.isElectrified() && pool.getStage() >= 1) {
-               pool.setElectrified(true);
-            }
+      for (BrinePoolEntity pool : player.level()
+         .getEntitiesOfClass(BrinePoolEntity.class, searchBox, poolx -> poolx.getOwnerUUID() != null && poolx.getOwnerUUID().equals(player.getUUID()))) {
+         if (!pool.isElectrified() && pool.getStage() >= 1) {
+            pool.setElectrified(true);
          }
       }
    }
@@ -653,5 +666,14 @@ public class ForgeServerEvents {
             entity -> entity.getType() == TravelopticsEntities.NIGHTWARDEN_BOSS.get() || entity.getType() == TravelopticsEntities.NIGHTWARDEN_DEFEATED.get()
          )
          .isEmpty();
+   }
+
+   @SubscribeEvent
+   public static void onEntityLeaveLevel(EntityLeaveLevelEvent event) {
+      Entity entity = event.getEntity();
+      if (entity instanceof IMagicSummon summon
+            && entity.getClass().getName().startsWith("com.gametechbc.traveloptics.")) {
+         summon.onRemovedHelper(entity);
+      }
    }
 }

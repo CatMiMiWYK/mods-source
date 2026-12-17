@@ -10,9 +10,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "This chest was placed for immersion"
-                },
+                "minecraft:custom_name": "{\"text\":\"This chest was placed for immersion\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -25,9 +23,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "We ran out of budget here"
-                },
+                "minecraft:custom_name": "{\"text\":\"We ran out of budget here\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -40,9 +36,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "Thanks for checking. Still empty"
-                },
+                "minecraft:custom_name": "{\"text\":\"Thanks for checking. Still empty\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -55,9 +49,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "Invisible Loot™"
-                },
+                "minecraft:custom_name": "{\"text\":\"Invisible Loot™\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -70,9 +62,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "You are the real treasure ❤"
-                },
+                "minecraft:custom_name": "{\"text\":\"You are the real treasure ❤\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -85,9 +75,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "This chest adapted to greed. It removed itself"
-                },
+                "minecraft:custom_name": "{\"text\":\"This chest adapted to greed. It removed itself\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -100,9 +88,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "You’ve earned... the experience of opening this chest"
-                },
+                "minecraft:custom_name": "{\"text\":\"You’ve earned... the experience of opening this chest\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -115,9 +101,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "Shhh. This is the quiet chest"
-                },
+                "minecraft:custom_name": "{\"text\":\"Shhh. This is the quiet chest\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -130,9 +114,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "Developer notes: remember to add loot here"
-                },
+                "minecraft:custom_name": "{\"text\":\"Developer notes: remember to add loot here\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -145,9 +127,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "All loot was converted into dark matter"
-                },
+                "minecraft:custom_name": "{\"text\":\"All loot was converted into dark matter\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -160,9 +140,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "Chest under construction. Please wait"
-                },
+                "minecraft:custom_name": "{\"text\":\"Chest under construction. Please wait\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -175,9 +153,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "Chest emptied due to budget cuts"
-                },
+                "minecraft:custom_name": "{\"text\":\"Chest emptied due to budget cuts\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -190,9 +166,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "Loot sold separately"
-                },
+                "minecraft:custom_name": "{\"text\":\"Loot sold separately\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -205,9 +179,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "Insert legendary item here"
-                },
+                "minecraft:custom_name": "{\"text\":\"Insert legendary item here\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -220,9 +192,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "Curiosity killed the loot"
-                },
+                "minecraft:custom_name": "{\"text\":\"Curiosity killed the loot\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -235,9 +205,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "Yes, it’s empty. No, it’s not a bug"
-                },
+                "minecraft:custom_name": "{\"text\":\"Yes, it’s empty. No, it’s not a bug\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -250,9 +218,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "We were gonna put something here... then we didn’t"
-                },
+                "minecraft:custom_name": "{\"text\":\"We were gonna put something here... then we didn’t\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -265,9 +231,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "Sealed by forgotten magic. Or laziness. Maybe both"
-                },
+                "minecraft:custom_name": "{\"text\":\"Sealed by forgotten magic. Or laziness. Maybe both\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -280,9 +244,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "Chest debug complete. Loot variable = null"
-                },
+                "minecraft:custom_name": "{\"text\":\"Chest debug complete. Loot variable = null\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -295,9 +257,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "Chest contents corrupted by eldritch patch notes"
-                },
+                "minecraft:custom_name": "{\"text\":\"Chest contents corrupted by eldritch patch notes\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -310,9 +270,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "Void Cathedral economy collapsed. Blame inflation"
-                },
+                "minecraft:custom_name": "{\"text\":\"Void Cathedral economy collapsed. Blame inflation\"}",
                 "minecraft:repair_cost": 0
               }
             }
@@ -325,9 +283,7 @@
             {
               "function": "minecraft:set_components",
               "components": {
-                "minecraft:custom_name": {
-                  "text": "Loot budget spent making boss animations"
-                },
+                "minecraft:custom_name": "{\"text\":\"Loot budget spent making boss animations\"}",
                 "minecraft:repair_cost": 0
               }
             }

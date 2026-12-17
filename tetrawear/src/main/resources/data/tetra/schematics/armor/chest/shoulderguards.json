@@ -1,0 +1,27 @@
+{
+    "replace": true,
+    "slots": [ "chest/arms" ],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 112,
+        "textureY": 16
+    },
+    "translation": {
+        "primaryAttributes": {
+            "generic.armor": 1
+        },
+        "durability": 1,
+        "integrity": -3,
+        "magicCapacity": 3
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:metal/", "tetra:gem/", "tetra:skin/", "tetra:scale/" ],
+            "countFactor": 2,
+            "moduleKey": "armor/chest/shoulderguards",
+            "moduleVariant": "shoulderguards/"
+        }
+    ]
+}

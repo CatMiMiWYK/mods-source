@@ -1,0 +1,19 @@
+[
+    {
+        "key": "trim",
+        "models": [
+            {
+                "type": "tetrawear:trim_model",
+                "layer": "outer",
+                "core": true,
+                "parts": [ "body" ]
+            },
+            {
+                "type": "tetrawear:trim_item",
+                "texture": "minecraft:trims/items/chestplate_trim_",
+                "renderLayer": "HIGH",
+                "armorMaterial": "iron"
+            }
+        ]
+    }
+]

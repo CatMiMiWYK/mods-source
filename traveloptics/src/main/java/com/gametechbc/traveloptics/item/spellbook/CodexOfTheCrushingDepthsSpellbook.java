@@ -15,6 +15,7 @@ import io.redspace.ironsspellbooks.api.registry.AttributeRegistry;
 import io.redspace.ironsspellbooks.api.registry.SpellDataRegistryHolder;
 import io.redspace.ironsspellbooks.api.registry.SpellRegistry;
 import io.redspace.ironsspellbooks.api.spells.AbstractSpell;
+import io.redspace.ironsspellbooks.api.spells.SchoolType;
 import io.redspace.ironsspellbooks.api.spells.SpellRarity;
 import io.redspace.ironsspellbooks.item.UniqueSpellBook;
 import io.redspace.ironsspellbooks.item.weapons.AttributeContainer;
@@ -24,6 +25,7 @@ import java.util.List;
 import java.util.UUID;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.Style;
 import net.minecraft.world.entity.ai.attributes.Attribute;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier.Operation;
@@ -54,12 +56,13 @@ public class CodexOfTheCrushingDepthsSpellbook extends UniqueSpellBook {
       AffinityData affinityData = AffinityData.getAffinityData(itemStack);
       AbstractSpell spell = affinityData.getSpell();
       if (spell != SpellRegistry.none()) {
+         SchoolType school = spell.getSchoolType();
          int i = TooltipsUtils.indexOfComponent(lines, "tooltip.irons_spellbooks.spellbook_spell_count");
          lines.add(
             i < 0 ? lines.size() : i + 1,
             Component.translatable(
                   "tooltip.irons_spellbooks.enhance_spell_level",
-                  new Object[]{spell.getDisplayName(MinecraftInstanceHelper.instance.player()).withStyle(spell.getSchoolType().getDisplayName().getStyle())}
+                  new Object[]{spell.getDisplayName(MinecraftInstanceHelper.instance.player()).withStyle(school != null ? school.getDisplayName().getStyle() : Style.EMPTY)}
                )
                .withStyle(ChatFormatting.RED)
          );

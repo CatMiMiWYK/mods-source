@@ -1,0 +1,739 @@
+{
+    "replace": true,
+    "slots": [ "chest/inner" ],
+    "type": "tetra:basic_major_module",
+    "namePriority": "LOWER",
+    "improvements": [
+        "tetra:armor/chest/inner/undercoat/",
+        "tetra:armor/chest/inner/shared/",
+        "tetra:armor/chest/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "materials": [ "tetra:fabric/" ],
+            "key": "undercoat/",
+            "attributes": {
+                "tetrawear:cold_res": 1
+            },
+            "integrity": 4,
+            "durability": 22,
+            "aspects": {
+                "environmental_protection": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "extract": {
+                "durability": 0.1,
+                "magicCapacity": 1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 176,
+                    "textureY": 16
+                },
+                "availableTextures": [ "default" ],
+                "models": [
+                    {
+                        "location": "tetrawear:item/module/chest/inner/undercoat/"
+                    },
+                    {
+                        "type": "tetrawear:humanoid",
+                        "layer": "inner",
+                        "parts": [ "body" ],
+                        "texture": "tetrawear:model/module/chest/inner/undercoat/body_"
+                    },
+                    {
+                        "type": "tetrawear:custom",
+                        "model": "tetrawear:undercoat/skirt",
+                        "texture": "tetrawear:model/module/chest/inner/undercoat/skirt_"
+                    }
+                ]
+            }
+        },
+        {
+            "materials": [ "tetra:misc/forged_mesh" ],
+            "key": "undercoat/",
+            "durability": 22,
+            "integrity": 1,
+            "aspects": {
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/undercoat/forged_mesh"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/body_forged_mesh"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:undercoat/skirt",
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/skirt_forged_mesh"
+                }
+            ],
+            "extract": {
+                "durability": 0.2,
+                "integrity": 1,
+                "magicCapacity": 1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 176,
+                    "textureY": 16
+                }
+            }
+        },
+        {
+            "key": "undercoat/black_carpet",
+            "category": "fabric",
+            "magicCapacity": 90,
+            "integrity": 4,
+            "attributes": {
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "7f7f7f",
+                "textureX": 176,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/undercoat/carpet/black"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/body_black"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:undercoat/skirt",
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/skirt_black"
+                }
+            ]
+        },
+        {
+            "key": "undercoat/blue_carpet",
+            "category": "fabric",
+            "magicCapacity": 90,
+            "integrity": 4,
+            "attributes": {
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "6c7ed6",
+                "textureX": 176,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/undercoat/carpet/blue"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/body_blue"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:undercoat/skirt",
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/skirt_blue"
+                }
+            ]
+        },
+        {
+            "key": "undercoat/brown_carpet",
+            "category": "fabric",
+            "magicCapacity": 90,
+            "integrity": 4,
+            "attributes": {
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "9d7649",
+                "textureX": 176,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/undercoat/carpet/brown"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/body_brown"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:undercoat/skirt",
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/skirt_brown"
+                }
+            ]
+        },
+        {
+            "key": "undercoat/cyan_carpet",
+            "category": "fabric",
+            "magicCapacity": 90,
+            "integrity": 4,
+            "attributes": {
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "6cc6d6",
+                "textureX": 176,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/undercoat/carpet/cyan"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/body_cyan"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:undercoat/skirt",
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/skirt_cyan"
+                }
+            ]
+        },
+        {
+            "key": "undercoat/gray_carpet",
+            "category": "fabric",
+            "magicCapacity": 90,
+            "integrity": 4,
+            "attributes": {
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "a0a0a0",
+                "textureX": 176,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/undercoat/carpet/gray"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/body_gray"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:undercoat/skirt",
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/skirt_gray"
+                }
+            ]
+        },
+        {
+            "key": "undercoat/green_carpet",
+            "category": "fabric",
+            "magicCapacity": 90,
+            "integrity": 4,
+            "attributes": {
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "81cc7a",
+                "textureX": 176,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/undercoat/carpet/green"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/body_green"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:undercoat/skirt",
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/skirt_green"
+                }
+            ]
+        },
+        {
+            "key": "undercoat/light_blue_carpet",
+            "category": "fabric",
+            "magicCapacity": 90,
+            "integrity": 4,
+            "attributes": {
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "96c3fa",
+                "textureX": 176,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/undercoat/carpet/light_blue"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/body_light_blue"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:undercoat/skirt",
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/skirt_light_blue"
+                }
+            ]
+        },
+        {
+            "key": "undercoat/light_gray_carpet",
+            "category": "fabric",
+            "magicCapacity": 90,
+            "integrity": 4,
+            "attributes": {
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "e4e4e4",
+                "textureX": 176,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/undercoat/carpet/light_gray"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/body_light_gray"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:undercoat/skirt",
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/skirt_light_gray"
+                }
+            ]
+        },
+        {
+            "key": "undercoat/lime_carpet",
+            "category": "fabric",
+            "magicCapacity": 90,
+            "integrity": 4,
+            "attributes": {
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "afd66c",
+                "textureX": 176,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/undercoat/carpet/lime"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/body_lime"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:undercoat/skirt",
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/skirt_lime"
+                }
+            ]
+        },
+        {
+            "key": "undercoat/magenta_carpet",
+            "category": "fabric",
+            "magicCapacity": 90,
+            "integrity": 4,
+            "attributes": {
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "d977ee",
+                "textureX": 176,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/undercoat/carpet/magenta"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/body_magenta"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:undercoat/skirt",
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/skirt_magenta"
+                }
+            ]
+        },
+        {
+            "key": "undercoat/orange_carpet",
+            "category": "fabric",
+            "magicCapacity": 90,
+            "integrity": 4,
+            "attributes": {
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "eeb277",
+                "textureX": 176,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/undercoat/carpet/orange"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/body_orange"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:undercoat/skirt",
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/skirt_orange"
+                }
+            ]
+        },
+        {
+            "key": "undercoat/pink_carpet",
+            "category": "fabric",
+            "magicCapacity": 90,
+            "integrity": 4,
+            "attributes": {
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "e46e98",
+                "textureX": 176,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/undercoat/carpet/pink"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/body_pink"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:undercoat/skirt",
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/skirt_pink"
+                }
+            ]
+        },
+        {
+            "key": "undercoat/purple_carpet",
+            "category": "fabric",
+            "magicCapacity": 90,
+            "integrity": 4,
+            "attributes": {
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "8a6cd6",
+                "textureX": 176,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/undercoat/carpet/purple"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/body_purple"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:undercoat/skirt",
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/skirt_purple"
+                }
+            ]
+        },
+        {
+            "key": "undercoat/red_carpet",
+            "category": "fabric",
+            "magicCapacity": 90,
+            "integrity": 4,
+            "attributes": {
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "ee7777",
+                "textureX": 176,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/undercoat/carpet/red"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/body_red"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:undercoat/skirt",
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/skirt_red"
+                }
+            ]
+        },
+        {
+            "key": "undercoat/trader_carpet",
+            "category": "fabric",
+            "magicCapacity": 90,
+            "integrity": 4,
+            "attributes": {
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "375482",
+                "textureX": 176,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/undercoat/carpet/trader"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/body_trader"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:undercoat/skirt",
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/skirt_trader"
+                }
+            ]
+        },
+        {
+            "key": "undercoat/white_carpet",
+            "category": "fabric",
+            "magicCapacity": 90,
+            "integrity": 4,
+            "attributes": {
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "ffffff",
+                "textureX": 176,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/undercoat/carpet/white"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/body_white"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:undercoat/skirt",
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/skirt_white"
+                }
+            ]
+        },
+        {
+            "key": "undercoat/yellow_carpet",
+            "category": "fabric",
+            "magicCapacity": 90,
+            "integrity": 4,
+            "attributes": {
+                "tetrawear:cold_res": 1
+            },
+            "durability": 40,
+            "aspects": {
+                "environmental_protection": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "tint": "d5d66c",
+                "textureX": 176,
+                "textureY": 16
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/undercoat/carpet/yellow"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/body_yellow"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:undercoat/skirt",
+                    "texture": "tetrawear:model/module/chest/inner/undercoat/carpet/skirt_yellow"
+                }
+            ]
+        }
+    ]
+}

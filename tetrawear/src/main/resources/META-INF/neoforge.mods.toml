@@ -1,0 +1,44 @@
+modLoader = "javafml"
+loaderVersion = "${loader_version_range}"
+license = "ARR"
+
+[[mods]]
+modId = "tetrawear"
+version = "${version}"
+displayName = "tetrawear"
+authors = "Mickelus"
+description = '''Adds modular wearable items for tetra, along with some supporting features to make for more variation when crafting armor.'''
+
+[[mixins]]
+config = "tetrawear.mixins.json"
+
+[[accessTransformers]]
+file = "META-INF/accesstransformer.cfg"
+
+[[dependencies.tetrawear]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.tetrawear]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.tetrawear]]
+modId = "mutil"
+type = "required"
+versionRange = "[7.0.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.tetrawear]]
+modId = "tetra"
+type = "required"
+versionRange = "[7.0.0,)"
+ordering = "AFTER"
+side = "BOTH"

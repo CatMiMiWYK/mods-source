@@ -93,15 +93,15 @@ public class AbyssalTidecallerItem extends UnbreakableGeoMagicSword {
          return net.minecraft.tags.BlockTags.INCORRECT_FOR_NETHERITE_TOOL;
       }
       public int getUses() {
-         return 2250;
+         return (Integer)WeaponConfig.abyssalTidecallerDurability.get();
       }
 
       public float getSpeed() {
-         return -3.0F;
+         return (float)(-3.0 * (Double)WeaponConfig.abyssalTidecallerAttackSpeedMultiplier.get());
       }
 
       public float getAttackDamageBonus() {
-         return 21.0F;
+         return (float)(21.0 * (Double)WeaponConfig.abyssalTidecallerDamageMultiplier.get());
       }
 
       public int getLevel() {

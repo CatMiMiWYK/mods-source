@@ -1,0 +1,36 @@
+{
+    "replace": true,
+    "slots": [ "chest/inner" ],
+    "materialSlotCount": 1,
+    "displayType": "improvement",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 192,
+        "textureY": 16
+    },
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:module",
+                "module": "armor/chest/undercoat"
+            },
+            {
+                "type": "tetra:not",
+                "requirement": {
+                    "type": "tetra:module",
+                    "variant": "undercoat/forged_mesh"
+                }
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:fibre/" ],
+            "countFactor": 4,
+            "improvements": {
+                "undercoat/reinforced/": 0
+            }
+        }
+    ]
+}

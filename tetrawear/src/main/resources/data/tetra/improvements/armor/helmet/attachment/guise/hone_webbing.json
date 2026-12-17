@@ -1,0 +1,89 @@
+[
+    {
+        "key": "guise_hone/webbing",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "effects": {
+            "webbingArmor": [ 1, 0.04 ]
+        }
+    },
+    {
+        "key": "guise_hone/webbing",
+        "level": 2,
+        "aspects": {
+            "honed": 2
+        },
+        "effects": {
+            "webbingArmor": [ 1, 0.08 ]
+        }
+    },
+    {
+        "key": "guise_hone/webbing",
+        "level": 3,
+        "integrity": -1,
+        "aspects": {
+            "honed": 3
+        },
+        "effects": {
+            "webbingArmor": [ 1, 0.12 ]
+        }
+    },
+    {
+        "key": "guise_hone/webbing",
+        "level": 4,
+        "integrity": -1,
+        "aspects": {
+            "honed": 4
+        },
+        "effects": {
+            "webbingArmor": [ 1, 0.16 ]
+        }
+    },
+    {
+        "key": "guise_hone/webbing",
+        "level": 5,
+        "integrity": -2,
+        "aspects": {
+            "honed": 5
+        },
+        "effects": {
+            "webbingArmor": [ 1, 0.20 ]
+        }
+    },
+    {
+        "key": "guise_hone/webbing",
+        "level": 6,
+        "integrity": -2,
+        "aspects": {
+            "honed": 6
+        },
+        "effects": {
+            "webbingArmor": [ 1, 0.24 ]
+        }
+    },
+    {
+        "key": "guise_hone/webbing",
+        "level": 7,
+        "integrity": -3,
+        "aspects": {
+            "honed": 7
+        },
+        "effects": {
+            "webbingArmor": [ 1, 0.28 ]
+        }
+    },
+    {
+        "key": "guise_hone/webbing",
+        "level": 8,
+        "integrity": -3,
+        "aspects": {
+            "honed": 8
+        },
+        "effects": {
+            "webbingArmor": [ 1, 0.32 ]
+        }
+    }
+]
+

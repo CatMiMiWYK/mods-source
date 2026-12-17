@@ -1,0 +1,37 @@
+{
+    "replace": true,
+    "slots": [ "leggings/lining" ],
+    "materialSlotCount": 0,
+    "hone": true,
+    "rarity": "hone",
+    "displayType": "major",
+    "glyph": {
+        "textureX": 16,
+        "textureY": 240
+    },
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:aspect",
+                "aspect": "honed",
+                "level": { "min": 4 }
+            },
+            {
+                "type": "tetra:not",
+                "requirement": {
+                    "type": "tetra:improvement",
+                    "improvement": "leggings_lining_hone/dodge_energy_cost"
+                }
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "experienceCost": 1,
+            "improvements": {
+                "leggings_lining_hone/dodge_energy_cost": 1
+            }
+        }
+    ]
+}

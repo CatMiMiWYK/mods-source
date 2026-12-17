@@ -1,0 +1,32 @@
+{
+    "type": "tetra:default",
+    "key": "tetra.stats.skitter",
+    "contexts": [ "tetra:workbench", "tetra:holosphere" ],
+    "min": 0,
+    "max": 20,
+    "stat": {
+        "type": "tetra:effect_level",
+        "effect": "skitter"
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "integer",
+        "diff_format": "integer"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.skitter.tooltip",
+        "stats": [
+            {
+                "type": "tetra:effect_level",
+                "effect": "skitter"
+            }
+        ],
+        "formatters": [
+            { "type": "tetra:basic", "format": "integer" }
+        ]
+    },
+    "indicators": [ "tetra:guise_hone/skitter" ],
+    "generateSorter": true
+}
+

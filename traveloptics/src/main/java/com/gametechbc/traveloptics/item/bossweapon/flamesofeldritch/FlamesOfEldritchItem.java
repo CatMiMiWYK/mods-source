@@ -107,15 +107,15 @@ public class FlamesOfEldritchItem extends UnbreakableGeoMagicSword {
          return net.minecraft.tags.BlockTags.INCORRECT_FOR_NETHERITE_TOOL;
       }
       public int getUses() {
-         return 2250;
+         return (Integer)WeaponConfig.flamesOfEldritchDurability.get();
       }
 
       public float getSpeed() {
-         return -2.6F;
+         return (float)(-2.6 * (Double)WeaponConfig.flamesOfEldritchAttackSpeedMultiplier.get());
       }
 
       public float getAttackDamageBonus() {
-         return 14.0F;
+         return (float)(14.0 * (Double)WeaponConfig.flamesOfEldritchDamageMultiplier.get());
       }
 
       public int getLevel() {

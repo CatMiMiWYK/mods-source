@@ -1,0 +1,37 @@
+[
+    {
+        "materials": [ "tetra:metal/", "tetra:wood/" ],
+        "key": "armwraps/stabilizers/",
+        "group": "stabilizers",
+        "level": 0,
+        "attributes": {
+            "**tetrawear:energy_harvest_speed": 0.02
+        },
+        "aspects": {
+            "armwraps_stabilizers": 1
+        },
+        "extract": {
+            "durability": 0.1,
+            "integrity": -1,
+            "secondaryAttributes": {
+                "**tetrawear:energy_harvest_speed": 0.03
+            },
+            "tertiaryAttributes": {
+                "**tetrawear:energy_harvest_speed": 0.02
+            },
+            "availableTextures": [ "default" ],
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/armwraps/stabilizers/"
+                },
+                {
+                    "type": "tetrawear:skin",
+                    "parts": [ "leftArm", "rightArm" ],
+                    "texture": "tetrawear:model/module/chest/arms/armwraps/stabilizers/",
+                    "slimTexture": "tetrawear:model/module/chest/arms/armwraps/stabilizers/slim_"
+                }
+            ]
+        }
+    }
+]
+

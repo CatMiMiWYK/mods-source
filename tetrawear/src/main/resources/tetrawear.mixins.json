@@ -1,0 +1,18 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "se.mickelus.tetrawear.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "mixins": [
+        "EntityMixin",
+        "LivingEntityMixin",
+        "PlayerMixin",
+        "PowderSnowBlockMixin",
+        "ServerPlayerGameModeMixin"
+    ],
+    "client": [
+        "MultiPlayerGameModeMixin"
+    ],
+    "injectors": {
+    }
+}

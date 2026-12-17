@@ -1,0 +1,23 @@
+[
+    {
+        "key": "leggings/insulated",
+        "level": 0,
+        "integrity": -1,
+        "attributes": {
+            "tetrawear:agility": -1,
+            "tetrawear:cold_res": 1
+        }
+    },
+    {
+        "key": "leggings/insulated",
+        "level": 2,
+        "integrity": -1,
+        "effects": {
+            "insulating": 1
+        },
+        "attributes": {
+            "tetrawear:agility": -1,
+            "tetrawear:cold_res": 1
+        }
+    }
+]

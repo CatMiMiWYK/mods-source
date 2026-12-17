@@ -11,22 +11,11 @@
               "function": "minecraft:set_components",
               "components": {
                 "minecraft:written_book_content": {
-                  "title": {
-                    "raw": "The Other Way",
-                    "filtered": "The Other Way"
-                  },
+                  "title": "The Other Way",
                   "author": "?????",
                   "pages": [
-                    {
-                      "raw": {
-                        "text": "The barrier was made from old, raw power - something that couldn't be broken by force alone. I needed to overthink it.\n\nSo I studied. I let go of everything else. Spent YEARS pushing past every limit anyone ever told me existed."
-                      }
-                    },
-                    {
-                      "raw": {
-                        "text": "I was no longer \"just\" a mage. \n\nI am now a man ready to tear the stars apart just to reach her again."
-                      }
-                    }
+                    "{\"text\":\"The barrier was made from old, raw power - something that couldn't be broken by force alone. I needed to overthink it.\\n\\nSo I studied. I let go of everything else. Spent YEARS pushing past every limit anyone ever told me existed.\"}",
+                    "{\"text\":\"I was no longer \\\"just\\\" a mage. \\n\\nI am now a man ready to tear the stars apart just to reach her again.\"}"
                   ],
                   "resolved": true,
                   "generation": 0

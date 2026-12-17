@@ -447,15 +447,15 @@ public class CursedWraithbladeItem extends UnbreakableGeoMagicSword implements U
          return net.minecraft.tags.BlockTags.INCORRECT_FOR_NETHERITE_TOOL;
       }
       public int getUses() {
-         return 2250;
+         return (Integer)WeaponConfig.cursedWraithbladeDurability.get();
       }
 
       public float getSpeed() {
-         return -2.7F;
+         return (float)(-2.7 * (Double)WeaponConfig.cursedWraithbladeAttackSpeedMultiplier.get());
       }
 
       public float getAttackDamageBonus() {
-         return 17.0F;
+         return (float)(17.0 * (Double)WeaponConfig.cursedWraithbladeDamageMultiplier.get());
       }
 
       public int getLevel() {

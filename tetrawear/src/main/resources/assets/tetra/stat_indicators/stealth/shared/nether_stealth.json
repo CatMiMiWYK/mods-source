@@ -1,0 +1,26 @@
+{
+    "key": "tetra.stats.nether_stealth",
+    "texture": "tetrawear:textures/gui/glyphs.png",
+    "textureX": 8,
+    "textureY": 144,
+    "stat": {
+        "type": "tetra:effect_level",
+        "effect": "netherStealth"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.nether_stealth.tooltip",
+        "stats": [
+            {
+                "type": "tetra:effect_level",
+                "effect": "netherStealth"
+            }
+        ],
+        "formatters": [
+            {
+                "type": "tetra:basic",
+                "format": "percentage"
+            }
+        ]
+    }
+}

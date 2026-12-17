@@ -2,7 +2,7 @@
   "__comment": "items in this tag are able to cast Reversal Spell",
   "replace": false,
   "values": [
-    "#forge:tools",
+    "#c:tools",
     "#minecraft:swords",
     "minecraft:diamond_sword",
     "minecraft:iron_sword",

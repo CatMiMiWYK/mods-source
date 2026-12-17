@@ -1,0 +1,89 @@
+[
+    {
+        "key": "guise_hone/undead_stealth",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "effects": {
+            "undeadStealth": 8
+        }
+    },
+    {
+        "key": "guise_hone/undead_stealth",
+        "level": 2,
+        "aspects": {
+            "honed": 2
+        },
+        "effects": {
+            "undeadStealth": 16
+        }
+    },
+    {
+        "key": "guise_hone/undead_stealth",
+        "level": 3,
+        "integrity": -1,
+        "aspects": {
+            "honed": 3
+        },
+        "effects": {
+            "undeadStealth": 24
+        }
+    },
+    {
+        "key": "guise_hone/undead_stealth",
+        "level": 4,
+        "integrity": -1,
+        "aspects": {
+            "honed": 4
+        },
+        "effects": {
+            "undeadStealth": 32
+        }
+    },
+    {
+        "key": "guise_hone/undead_stealth",
+        "level": 5,
+        "integrity": -2,
+        "aspects": {
+            "honed": 5
+        },
+        "effects": {
+            "undeadStealth": 40
+        }
+    },
+    {
+        "key": "guise_hone/undead_stealth",
+        "level": 6,
+        "integrity": -2,
+        "aspects": {
+            "honed": 6
+        },
+        "effects": {
+            "undeadStealth": 48
+        }
+    },
+    {
+        "key": "guise_hone/undead_stealth",
+        "level": 7,
+        "integrity": -3,
+        "aspects": {
+            "honed": 7
+        },
+        "effects": {
+            "undeadStealth": 56
+        }
+    },
+    {
+        "key": "guise_hone/undead_stealth",
+        "level": 8,
+        "integrity": -3,
+        "aspects": {
+            "honed": 8
+        },
+        "effects": {
+            "undeadStealth": 64
+        }
+    }
+]
+

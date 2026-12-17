@@ -1,0 +1,31 @@
+{
+    "type": "tetra:default",
+    "key": "tetra.stats.web_walker",
+    "contexts": [ "tetra:workbench", "tetra:holosphere" ],
+    "min": 0,
+    "max": 100,
+    "stat": {
+        "type": "tetra:effect_level",
+        "effect": "webWalker"
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "percentage",
+        "diff_format": "percentage"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.web_walker.tooltip",
+        "stats": [
+            {
+                "type": "tetra:effect_level",
+                "effect": "webWalker"
+            }
+        ],
+        "formatters": [
+            { "type": "tetra:basic", "format": "percentage" }
+        ]
+    },
+    "generateSorter": true
+}
+

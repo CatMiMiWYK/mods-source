@@ -11,17 +11,10 @@
               "function": "minecraft:set_components",
               "components": {
                 "minecraft:written_book_content": {
-                  "title": {
-                    "raw": "Regret",
-                    "filtered": "Regret"
-                  },
+                  "title": "Regret",
                   "author": "Unknown Mage",
                   "pages": [
-                    {
-                      "raw": {
-                        "text": "No one ever showed me her body. No one ever told me she was gone. I know she is out there, somewhere. And if I have to tear the End apart to find her, I will..."
-                      }
-                    }
+                    "{\"text\":\"No one ever showed me her body. No one ever told me she was gone. I know she is out there, somewhere. And if I have to tear the End apart to find her, I will...\"}"
                   ],
                   "resolved": true,
                   "generation": 0

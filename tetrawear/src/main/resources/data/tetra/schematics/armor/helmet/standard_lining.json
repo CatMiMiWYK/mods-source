@@ -1,0 +1,30 @@
+{
+    "replace": true,
+    "slots": [ "helmet/lining" ],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 0,
+        "textureY": 16
+    },
+    "translation": {
+        "durability": 1,
+        "integrity": 3,
+        "magicCapacity": 3
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:fabric/", "tetra:misc/forged_mesh" ],
+            "countFactor": 1,
+            "moduleKey": "armor/helmet/standard_lining",
+            "moduleVariant": "helmet/standard_lining/"
+        },
+        {
+            "materials": [ "tetra:fibre/" ],
+            "countFactor": 3,
+            "moduleKey": "armor/helmet/standard_lining",
+            "moduleVariant": "helmet/standard_lining/"
+        }
+    ]
+}

@@ -11,37 +11,14 @@
               "function": "minecraft:set_components",
               "components": {
                 "minecraft:written_book_content": {
-                  "title": {
-                    "raw": "Journal #3",
-                    "filtered": "Journal #3"
-                  },
+                  "title": "Journal #3",
                   "author": "GameTechBC",
                   "pages": [
-                    {
-                      "raw": {
-                        "text": "I call him...\n\nHe who gave up being, to keep a promise."
-                      }
-                    },
-                    {
-                      "raw": {
-                        "text": "IF you're reading this, and you are that someone, look for a weird spike on a pedestal.\nIt's not ordinary. If you're worthy enough, you can use that to save him from the stasis. But understand what that means."
-                      }
-                    },
-                    {
-                      "raw": {
-                        "text": "You won't be waking him.\n\nYou'll be setting him free - by ending what remains of him here.\n\nWhatever left of his body can't hold on much longer.\n\nThat magic.. that stasis.. it's not life."
-                      }
-                    },
-                    {
-                      "raw": {
-                        "text": "It's a prison made of everything he lost.\n\n\nIt's not saving him  for us. Maybe it's just something we can do for him - so he can rest easier. Closer to the one he lost."
-                      }
-                    },
-                    {
-                      "raw": {
-                        "text": "\n\n\nWhatever you decide - do it for the right reasons. Not glory. Not power. But for the quiet, unseen stories that still deserve an ending..."
-                      }
-                    }
+                    "{\"text\":\"I call him...\\n\\nHe who gave up being, to keep a promise.\"}",
+                    "{\"text\":\"IF you're reading this, and you are that someone, look for a weird spike on a pedestal.\\nIt's not ordinary. If you're worthy enough, you can use that to save him from the stasis. But understand what that means.\"}",
+                    "{\"text\":\"You won't be waking him.\\n\\nYou'll be setting him free - by ending what remains of him here.\\n\\nWhatever left of his body can't hold on much longer.\\n\\nThat magic.. that stasis.. it's not life.\"}",
+                    "{\"text\":\"It's a prison made of everything he lost.\\n\\n\\nIt's not saving him  for us. Maybe it's just something we can do for him - so he can rest easier. Closer to the one he lost.\"}",
+                    "{\"text\":\"\\n\\n\\nWhatever you decide - do it for the right reasons. Not glory. Not power. But for the quiet, unseen stories that still deserve an ending...\"}"
                   ],
                   "resolved": true,
                   "generation": 0

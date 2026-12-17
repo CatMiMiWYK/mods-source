@@ -1,0 +1,40 @@
+{
+    "replace": true,
+    "slots": [ "chest/arms" ],
+    "materialSlotCount": 1,
+    "displayType": "improvement",
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:module",
+                "module": "armor/chest/shroud"
+            },
+            {
+                "type": "tetra:not",
+                "requirement": {
+                    "type": "tetra:improvement",
+                    "improvement": "shroud/shadowstep"
+                }
+            }
+        ]
+    },
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 160,
+        "textureY": 16
+    },
+    "outcomes": [
+        {
+            "material": {
+                "items": [ "minecraft:torchflower" ],
+                "count": 4
+            },
+            "experienceCost": 3,
+            "improvements": {
+                "shroud/shadowstep": 1
+            }
+        }
+    ]
+}
+

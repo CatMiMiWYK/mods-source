@@ -1,0 +1,19 @@
+[
+    {
+        "materials": [ "tetra:fibre/" ],
+        "key": "lacing/fit_charge/",
+        "level": 0,
+        "aspects": {
+            "fit": 1,
+            "fit_charge": 1
+        },
+        "effects": {
+            "charge": 1
+        },
+        "extract": {
+            "primaryEffects": {
+                "charge": 3
+            }
+        }
+    }
+]

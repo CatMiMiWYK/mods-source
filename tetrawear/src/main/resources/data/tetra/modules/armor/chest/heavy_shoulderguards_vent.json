@@ -1,0 +1,63 @@
+{
+    "replace": true,
+    "slots": [ "chest/arms" ],
+    "type": "tetra:basic_major_module",
+    "namePriority": "LOW",
+    "improvements": [
+        "tetra:armor/chest/arms/heavy_shoulderguards/vent/",
+        "tetra:armor/chest/arms/heavy_shoulderguards/shared/",
+        "tetra:armor/chest/arms/shared/",
+        "tetra:armor/chest/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "tweakKey": "tetra:armor/chest/heavy_shoulderguards_vent",
+    "variants": [
+        {
+            "materials": [ "tetra:misc/vent_plate" ],
+            "key": "heavy_shoulderguards/",
+            "attributes": {
+                "generic.armor": 4,
+                "generic.armor_toughness": 2.5,
+                "generic.attack_speed": -0.75
+            },
+            "effects": {
+                "harvestSpeed": -25
+            },
+            "durability": 50,
+            "integrity": -1,
+            "aspects": {
+                "armor": 1,
+                "armor_heavy": 1,
+                "armor_chest": 1,
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/heavy_shoulderguards/vent"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:heavy_shoulderguards/left_vent",
+                    "texture": "tetrawear:model/module/chest/arms/heavy_shoulderguards/spaulders_vent"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:heavy_shoulderguards/right_vent",
+                    "texture": "tetrawear:model/module/chest/arms/heavy_shoulderguards/spaulders_vent"
+                }
+            ],
+            "extract": {
+                "durability": 0.2,
+                "magicCapacity": 1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 96,
+                    "textureY": 16
+                }
+            }
+        }
+    ]
+}

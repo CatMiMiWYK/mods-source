@@ -1,0 +1,28 @@
+{
+    "replace": true,
+    "slots": [ "boots/sole" ],
+    "materialSlotCount": 1,
+    "displayType": "minor",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 48,
+        "textureY": 112
+    },
+    "translation": {
+        "primaryAttributes": {
+            "tetrawear:stealth": -1
+        },
+        "tertiaryAttributes": {
+            "tetrawear:stealth": 2
+        },
+        "durability": 1,
+        "integrity": -3
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:skin/", "tetra:scale/" ],
+            "moduleKey": "armor/boots/featherstep_sole",
+            "moduleVariant": "featherstep_sole/"
+        }
+    ]
+}

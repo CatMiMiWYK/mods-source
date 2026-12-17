@@ -1,0 +1,33 @@
+[
+    {
+        "materials": [ "tetra:metal/", "tetra:gem/", "tetra:scale/" ],
+        "key": "heavy_legplates/trim/",
+        "group": "trim",
+        "level": 0,
+        "extract": {
+            "durability": 0.1,
+            "availableTextures": [ "default" ],
+            "models": [
+                {
+                    "location": "tetrawear:item/module/leggings/cover/heavy_legplates/vent_trim_"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "outer",
+                    "parts": [ "leftLeg", "rightLeg" ],
+                    "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/vent_base_trim_"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:heavy_legplates/vent_left",
+                    "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/vent_sides_trim_"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:heavy_legplates/vent_right",
+                    "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/vent_sides_trim_"
+                }
+            ]
+        }
+    }
+]

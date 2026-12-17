@@ -52,7 +52,7 @@ public abstract class GeoStaffItem extends StaffItem implements GeoItem {
             Attributes.ATTACK_SPEED,
             new AttributeModifier(
                ResourceLocation.fromNamespaceAndPath("traveloptics", "staff_attack_speed"),
-               (double)(tier.getSpeed() - 4.0F),
+               (double)tier.getSpeed(),
                Operation.ADD_VALUE
             ),
             EquipmentSlotGroup.MAINHAND

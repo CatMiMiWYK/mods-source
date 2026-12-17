@@ -3,6 +3,9 @@
   "replace": false,
   "values": [
     "minecraft:ancient_debris",
-    "irons_spellbooks:arcane_debris"
+    {
+      "id": "irons_spellbooks:arcane_debris",
+      "required": false
+    }
   ]
 }

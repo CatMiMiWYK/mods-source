@@ -1,0 +1,11 @@
+{
+    "material": {
+        "items": [ "minecraft:iron_ingot" ],
+        "count": 2
+    },
+    "requiredTools": {
+        "hammer_dig": 4
+    },
+    "moduleKey": "helmet/mail_coif",
+    "moduleVariant": "mail_coif/iron"
+}

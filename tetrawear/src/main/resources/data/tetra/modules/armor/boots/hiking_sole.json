@@ -1,0 +1,39 @@
+{
+    "replace": true,
+    "slots": [ "boots/sole" ],
+    "type": "tetra:basic_module",
+    "variants": [
+        {
+            "materials": [ "tetra:skin/", "tetra:scale/" ],
+            "key": "hiking_sole/",
+            "integrity": -1,
+            "attributes": {
+                "forge:step_height_addition": 0.1
+            },
+            "extract": {
+                "primaryAttributes": {
+                    "forge:step_height_addition": 0.06
+                },
+                "tertiaryAttributes": {
+                    "forge:step_height_addition": 0.03
+                },
+                "durability": 0.1,
+                "integrity": -1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 64,
+                    "textureY": 112
+                },
+                "availableTextures": [ "default" ],
+                "models": [
+                    {
+                        "type": "tetrawear:humanoid",
+                        "layer": "inner",
+                        "parts": [ "leftLeg", "rightLeg" ],
+                        "texture": "tetrawear:model/module/boots/sole/sole/"
+                    }
+                ]
+            }
+        }
+    ]
+}

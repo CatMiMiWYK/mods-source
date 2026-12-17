@@ -1,0 +1,28 @@
+{
+    "replace": true,
+    "slots": [ "boots/sole" ],
+    "materialSlotCount": 1,
+    "displayType": "minor",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 64,
+        "textureY": 112
+    },
+    "translation": {
+        "primaryAttributes": {
+            "forge:step_height_addition": 2
+        },
+        "tertiaryAttributes": {
+            "forge:step_height_addition": 1
+        },
+        "durability": 1,
+        "integrity": -3
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:skin/", "tetra:scale/" ],
+            "moduleKey": "armor/boots/hiking_sole",
+            "moduleVariant": "hiking_sole/"
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+{
+    "parent": "body",
+    "parts": [
+        {
+            "offset": [ 0.5, 11, -2.53 ],
+            "origin": [ -4, 0.8, -0.05 ],
+            "dimensions": [ 7, 7, 0 ],
+            "rotation": [ -15, 0, 0 ],
+            "inflate": [ 0.35, 0, 0 ],
+            "uv": [ 0, 25 ],
+            "mirror": false
+        },
+        {
+            "offset": [ 0.5, 11, 2.531 ],
+            "origin": [ -4, 0.8, 0.05 ],
+            "dimensions": [ 7, 7, 0 ],
+            "rotation": [ 15, 0, 0 ],
+            "inflate": [ 0.35, 0, 0 ],
+            "uv": [ 0, 25 ],
+            "mirror": false
+        }
+    ]
+}

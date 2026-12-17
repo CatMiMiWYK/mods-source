@@ -1,0 +1,37 @@
+{
+    "replace": true,
+    "slots": [ "chest/arms" ],
+    "materialSlotCount": 1,
+    "displayType": "improvement",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 240,
+        "textureY": 16
+    },
+    "requirement": {
+        "type": "tetra:module",
+        "module": "armor/chest/armwraps"
+    },
+    "translation": {
+        "primaryAttributes": {
+            "tetrawear:energy_armor": 5,
+            "tetrawear:energy_toughness": 3
+        },
+        "secondaryAttributes": {
+            "tetrawear:energy_armor": 3,
+            "tetrawear:energy_toughness": 2
+        },
+        "durability": 1,
+        "integrity": -3,
+        "magicCapacity": 3
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:metal/", "tetra:gem/", "tetra:scale/" ],
+            "countFactor": 2,
+            "improvements": {
+                "armwraps/vambraces/": 0
+            }
+        }
+    ]
+}

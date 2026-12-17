@@ -1,5 +1,6 @@
 package com.gametechbc.traveloptics.api.item;
 
+import io.redspace.ironsspellbooks.api.item.weapons.ExtendedSwordItem;
 import io.redspace.ironsspellbooks.api.item.weapons.MagicSwordItem;
 import io.redspace.ironsspellbooks.api.registry.SpellDataRegistryHolder;
 import io.redspace.ironsspellbooks.api.spells.SpellData;
@@ -10,6 +11,7 @@ import net.minecraft.client.renderer.BlockEntityWithoutLevelRenderer;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.Item.Properties;
+import net.minecraft.world.item.component.ItemAttributeModifiers;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.api.distmarker.OnlyIn;
 import net.neoforged.neoforge.client.extensions.common.IClientItemExtensions;
@@ -25,9 +27,16 @@ import software.bernie.geckolib.util.GeckoLibUtil;
 
 public abstract class GeoMagicSwordItem extends MagicSwordItem implements GeoItem {
    private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
+   private final IronsWeaponTier weaponTier;
 
    public <T extends Tier & IronsWeaponTier> GeoMagicSwordItem(T tier, Properties properties, SpellDataRegistryHolder[] spellDataRegistryHolders) {
       super(tier, properties, spellDataRegistryHolders);
+      this.weaponTier = tier;
+   }
+
+   @Override
+   public ItemAttributeModifiers getDefaultAttributeModifiers() {
+      return ExtendedSwordItem.createAttributes(this.weaponTier);
    }
 
    @OnlyIn(Dist.CLIENT)

@@ -12,7 +12,9 @@ import net.neoforged.neoforge.client.event.ViewportEvent.RenderFog;
 public class AstralSenseFogHandler {
    @SubscribeEvent
    public static void onRenderFog(RenderFog event) {
-      if (event.getCamera().getEntity() instanceof LivingEntity livingEntity && livingEntity.hasEffect(TravelopticsEffects.ASTRAL_SENSE)) {
+      if (event.getCamera().getEntity() instanceof LivingEntity livingEntity
+            && (livingEntity.hasEffect(TravelopticsEffects.ASTRAL_SENSE)
+               || livingEntity.hasEffect(TravelopticsEffects.ASTRAL_SENSE_TREASURE))) {
          float f = 160.0F;
          if (event.getMode() == FogMode.FOG_SKY) {
             event.setNearPlaneDistance(0.0F);

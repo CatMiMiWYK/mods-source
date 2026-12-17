@@ -1,0 +1,53 @@
+{
+    "type": "tetra:default",
+    "key": "tetra.stats.attack_speed_armor",
+    "contexts": [ "tetra:workbench" ],
+    "min": -3,
+    "max": 3,
+    "split": true,
+    "generateSorter": true,
+    "stat": {
+        "type": "tetra:and",
+        "stats": [
+            {
+                "type": "tetra:attribute",
+                "attribute": "generic.attack_speed",
+                "ignoreBase": true,
+                "ignoreBonuses": true
+            },
+            {
+                "type": "tetra:is_item",
+                "items": [
+                    "tetrawear:modular_helmet",
+                    "tetrawear:modular_chest",
+                    "tetrawear:modular_leggings",
+                    "tetrawear:modular_boots"
+                ]
+            }
+        ]
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "double_decimal_signed",
+        "diff_format": "double_decimal"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.attack_speed_armor.tooltip",
+        "stats": [
+            {
+                "type": "tetra:attribute",
+                "attribute": "generic.attack_speed",
+                "ignoreBase": true,
+                "ignoreBonuses": true
+            }
+        ],
+        "formatters": [
+            {
+                "type": "tetra:basic",
+                "format": "double_decimal_signed"
+            }
+        ]
+    },
+    "indicators": [ "tetra:attack_speed/shared/", "tetra:attack_speed/normalized/" ]
+}

@@ -1,0 +1,17 @@
+{
+    "replace": true,
+    "requirement": {
+        "type": "tetra:schematic",
+        "schematic": "armor/shared/undye"
+    },
+    "outcomes": [
+        {
+            "type": "tetra:remove_improvements",
+            "group": "dye"
+        },
+        {
+            "type": "tetrawear:loot_table",
+            "lootTable": "tetrawear:crafting/return_bucket"
+        }
+    ]
+}

@@ -1,0 +1,75 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.141'
+}
+
+version = "${minecraft_version}-${mod_version}"
+group = mod_group_id
+
+base {
+    archivesName = "${mod_id}-1.21"
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    mavenLocal()
+    maven { url = "https://maven.parchmentmc.org/" }
+}
+
+configurations.matching { it.name == 'neoFormRuntimeExternalTools' }.configureEach {
+    transitive = false
+}
+
+configurations.configureEach {
+    resolutionStrategy {
+        force 'net.neoforged:accesstransformers:10.0.1'
+    }
+}
+
+neoForge {
+    version = project.neo_version
+
+    parchment {
+        mappingsVersion = project.parchment_mappings_version
+        minecraftVersion = project.parchment_minecraft_version
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+// 编译依赖直接引用本机已有 jar（tetra/mutil 移植产物、实例内 ali/aci、Gradle 缓存中的 JEI），不复制、不打包
+dependencies {
+    compileOnly files(
+            "D:/mod移植/2026-11-21/traveloptics-port/outputs/tetra-1.21.1-7.0.0.jar",
+            "D:/mod移植/2026-11-13/addons/geotetraarmor/libs/mutil-1.21.1-7.0.0.jar",
+            "D:/PCL 正式版 2.13.0.1/.minecraft/versions/Create-Delight-Project-Rebirth-Community/mods/[高级战利品信息显示] AdvancedLootInfo-neoforge-1.21.1-2.5.0.jar",
+            "D:/PCL 正式版 2.13.0.1/.minecraft/versions/Create-Delight-Project-Rebirth-Community/mods/AdvancedCoreInfo-neoforge-1.21.1-1.5.0.jar",
+            "D:/PCL 正式版 2.13.0.1/.minecraft/versions/Create-Delight-Project-Rebirth-Community/mods/[JEI物品管理器] jei-1.21.1-neoforge-19.70.0.469.jar"
+    )
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-Xmaxerrs', '2000', '-Xmaxwarns', '200']
+}
+
+processResources {
+    inputs.property 'version', project.version
+    inputs.property 'loader_version_range', project.loader_version_range
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand version: project.version,
+                loader_version_range: project.loader_version_range,
+                tetra_version_range: project.tetra_version_range,
+                jei_version_range: project.jei_version_range,
+                ali_version_range: project.ali_version_range
+    }
+}
+
+tasks.named('jar', Jar) {
+    destinationDirectory = file('D:\\mod\u79fb\u690d\\2026-11-21\\traveloptics-port\\outputs')
+}

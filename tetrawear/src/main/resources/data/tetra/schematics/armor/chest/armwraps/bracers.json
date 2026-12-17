@@ -1,0 +1,49 @@
+{
+    "replace": true,
+    "slots": [ "chest/arms" ],
+    "materialSlotCount": 1,
+    "displayType": "improvement",
+    "requirement": {
+        "type": "tetra:module",
+        "module": "armor/chest/armwraps"
+    },
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 32,
+        "textureY": 32
+    },
+    "translation": {
+        "primaryAttributes": {
+            "**tetra:draw_speed": 3,
+            "**tetra:draw_strength": -1
+        },
+        "secondaryAttributes": {
+            "**tetra:draw_speed": 2,
+            "**tetra:draw_strength": 2
+        },
+        "tertiaryAttributes": {
+            "**tetra:draw_strength": 3,
+            "**tetra:draw_speed": -1
+        },
+        "durability": 1,
+        "integrity": -3,
+        "magicCapacity": 3
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:skin/" ],
+            "countFactor": 3,
+            "improvements": {
+                "armwraps/bracers/": 0
+            }
+        },
+        {
+            "materials": [ "tetra:fabric/" ],
+            "countFactor": 4,
+            "improvements": {
+                "armwraps/bracers/": 0
+            }
+        }
+    ]
+}
+

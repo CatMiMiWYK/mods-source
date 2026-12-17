@@ -1,0 +1,14 @@
+{
+    "replace": true,
+    "requirement": {
+        "type": "tetra:schematic",
+        "schematic": "armor/boots/lacing/fit_evade"
+    },
+    "outcomes": [
+        {
+            "type": "tetrawear:material_improvement",
+            "prefix": "lacing/fit_evade/",
+            "level": 0
+        }
+    ]
+}

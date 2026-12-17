@@ -1,0 +1,47 @@
+{
+    "replace": true,
+    "slots": [ "helmet/attachment" ],
+    "materialSlotCount": 0,
+    "hone": true,
+    "rarity": "hone",
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 48,
+        "textureY": 16
+    },
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:not",
+                "requirement": {
+                    "type": "tetra:improvement",
+                    "improvement": "guise_hone/undead_stealth"
+                }
+            },
+            {
+                "type": "tetra:or",
+                "requirements": [
+                    {
+                        "type": "tetra:module",
+                        "variant": "guise/skeleton"
+                    },
+                    {
+                        "type": "tetra:module",
+                        "variant": "guise/wither_skeleton"
+                    }
+                ]
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "experienceCost": 3,
+            "improvements": {
+                "guise_hone/undead_stealth": 1
+            }
+        }
+    ]
+}
+

@@ -148,15 +148,15 @@ public class GauntletOfExtinctionItem extends UnbreakableGeoMagicSword implement
          return net.minecraft.tags.BlockTags.INCORRECT_FOR_NETHERITE_TOOL;
       }
       public int getUses() {
-         return 2250;
+         return (Integer)WeaponConfig.gauntletOfExtinctionDurability.get();
       }
 
       public float getSpeed() {
-         return -2.6F;
+         return (float)(-2.6 * (Double)WeaponConfig.gauntletOfExtinctionAttackSpeedMultiplier.get());
       }
 
       public float getAttackDamageBonus() {
-         return 15.0F;
+         return (float)(15.0 * (Double)WeaponConfig.gauntletOfExtinctionDamageMultiplier.get());
       }
 
       public int getLevel() {

@@ -1,0 +1,4 @@
+To preserve the style of Iron's spellbooks, we have used the ISS spell frames for these frames too. If these are prohibited to be used by addons, then we'll remove it! - In any case please contact us
+And WARNING! These school based recolored frames are not meant to be used outside of this mod!! - To use the base frame from ISS itself tho, please contact Iron himself
+
+If using ISS as dependency, then reference this path directly - IronsSpellbooks.MODID, "textures/gui/eldritch_research_screen/spell_frame.png

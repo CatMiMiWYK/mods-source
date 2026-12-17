@@ -1,0 +1,89 @@
+[
+    {
+        "key": "armwraps_hone/damage",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "attributes": {
+            "**tetrawear:energy_attack_damage": 0.03
+        }
+    },
+    {
+        "key": "armwraps_hone/damage",
+        "level": 2,
+        "aspects": {
+            "honed": 2
+        },
+        "attributes": {
+            "**tetrawear:energy_attack_damage": 0.06
+        }
+    },
+    {
+        "key": "armwraps_hone/damage",
+        "level": 3,
+        "integrity": -1,
+        "aspects": {
+            "honed": 3
+        },
+        "attributes": {
+            "**tetrawear:energy_attack_damage": 0.09
+        }
+    },
+    {
+        "key": "armwraps_hone/damage",
+        "level": 4,
+        "integrity": -1,
+        "aspects": {
+            "honed": 4
+        },
+        "attributes": {
+            "**tetrawear:energy_attack_damage": 0.12
+        }
+    },
+    {
+        "key": "armwraps_hone/damage",
+        "level": 5,
+        "integrity": -1,
+        "aspects": {
+            "honed": 5
+        },
+        "attributes": {
+            "**tetrawear:energy_attack_damage": 0.15
+        }
+    },
+    {
+        "key": "armwraps_hone/damage",
+        "level": 6,
+        "integrity": -2,
+        "aspects": {
+            "honed": 6
+        },
+        "attributes": {
+            "**tetrawear:energy_attack_damage": 0.18
+        }
+    },
+    {
+        "key": "armwraps_hone/damage",
+        "level": 7,
+        "integrity": -2,
+        "aspects": {
+            "honed": 7
+        },
+        "attributes": {
+            "**tetrawear:energy_attack_damage": 0.21
+        }
+    },
+    {
+        "key": "armwraps_hone/damage",
+        "level": 8,
+        "integrity": -2,
+        "aspects": {
+            "honed": 8
+        },
+        "attributes": {
+            "**tetrawear:energy_attack_damage": 0.24
+        }
+    }
+]
+

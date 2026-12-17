@@ -1,0 +1,67 @@
+[
+    {
+        "predicate": {
+            "items": [ "minecraft:leather_leggings" ]
+        },
+        "item": "tetrawear:modular_leggings",
+        "modules": {
+            "leggings/lining": [ "armor/leggings/pants", "pants/leather" ]
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:chainmail_leggings" ]
+        },
+        "item": "tetrawear:modular_leggings",
+        "modules": {
+            "leggings/lining": ["armor/leggings/underpants", "underpants/makeshift"],
+            "leggings/cover": ["armor/leggings/mail", "mail/iron"]
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:golden_leggings" ]
+        },
+        "item": "tetrawear:modular_leggings",
+        "modules": {
+            "leggings/lining": ["armor/leggings/underpants", "underpants/makeshift"],
+            "leggings/cover": ["armor/leggings/legplates", "legplates/gold"]
+        },
+        "improvements": {
+            "leggings/cover:dazzling": 0
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:iron_leggings" ]
+        },
+        "item": "tetrawear:modular_leggings",
+        "modules": {
+            "leggings/lining": ["armor/leggings/underpants", "underpants/makeshift"],
+            "leggings/cover": ["armor/leggings/legplates", "legplates/iron"]
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:diamond_leggings" ]
+        },
+        "item": "tetrawear:modular_leggings",
+        "modules": {
+            "leggings/lining": ["armor/leggings/underpants", "underpants/makeshift"],
+            "leggings/cover": ["armor/leggings/legplates", "legplates/diamond"]
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:netherite_leggings" ]
+        },
+        "item": "tetrawear:modular_leggings",
+        "modules": {
+            "leggings/lining": ["armor/leggings/underpants", "underpants/makeshift"],
+            "leggings/cover": ["armor/leggings/legplates", "legplates/netherite"]
+        },
+        "improvements": {
+            "leggings/cover:unyielding": 0
+        }
+    }
+]

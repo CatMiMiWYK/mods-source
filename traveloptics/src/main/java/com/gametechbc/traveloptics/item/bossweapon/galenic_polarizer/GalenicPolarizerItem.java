@@ -280,15 +280,15 @@ public class GalenicPolarizerItem extends UnbreakableGeoMagicSword {
          return net.minecraft.tags.BlockTags.INCORRECT_FOR_NETHERITE_TOOL;
       }
       public int getUses() {
-         return 2250;
+         return (Integer)WeaponConfig.galenicPolarizerDurability.get();
       }
 
       public float getSpeed() {
-         return -3.0F;
+         return (float)(-3.0 * (Double)WeaponConfig.galenicPolarizerAttackSpeedMultiplier.get());
       }
 
       public float getAttackDamageBonus() {
-         return 19.0F;
+         return (float)(19.0 * (Double)WeaponConfig.galenicPolarizerDamageMultiplier.get());
       }
 
       public int getLevel() {

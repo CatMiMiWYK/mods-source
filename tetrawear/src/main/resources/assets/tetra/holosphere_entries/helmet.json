@@ -1,0 +1,9 @@
+{
+    "item": "tetrawear:modular_helmet",
+    "icon": {
+        "textureLocation": "tetrawear:textures/gui/holo.png",
+        "textureX": 76,
+        "textureY": 0
+    },
+    "position": 10
+}

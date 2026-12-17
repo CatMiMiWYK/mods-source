@@ -43,9 +43,9 @@ ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.tetracompat]]
-modId = "alexscaves"
+modId = "alexscavesup"
 type = "optional"
-versionRange = "[2.0.0,)"
+versionRange = "[0.1.0,)"
 ordering = "NONE"
 side = "BOTH"
 

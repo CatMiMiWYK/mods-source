@@ -1,0 +1,26 @@
+{
+    "key": "tetra.stats.undead_stealth",
+    "texture": "tetrawear:textures/gui/glyphs.png",
+    "textureX": 0,
+    "textureY": 144,
+    "stat": {
+        "type": "tetra:effect_level",
+        "effect": "undeadStealth"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.undead_stealth.tooltip",
+        "stats": [
+            {
+                "type": "tetra:effect_level",
+                "effect": "undeadStealth"
+            }
+        ],
+        "formatters": [
+            {
+                "type": "tetra:basic",
+                "format": "percentage"
+            }
+        ]
+    }
+}

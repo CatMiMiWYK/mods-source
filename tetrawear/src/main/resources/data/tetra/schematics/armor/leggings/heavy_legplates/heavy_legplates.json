@@ -1,0 +1,51 @@
+{
+    "replace": true,
+    "slots": [ "leggings/cover" ],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 208,
+        "textureY": 16
+    },
+    "translation": {
+        "primaryAttributes": {
+            "generic.armor": 2,
+            "generic.armor_toughness": 2
+        },
+        "secondaryAttributes": {
+            "generic.armor": 2,
+            "generic.armor_toughness": 2,
+            "tetrawear:agility": -1
+        },
+        "tertiaryAttributes": {
+            "generic.armor": 2,
+            "generic.armor_toughness": 2,
+            "tetrawear:agility": 1
+        },
+        "durability": 3,
+        "integrity": -3,
+        "magicCapacity": 3
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:skin/", "tetra:scale/" ],
+            "countFactor": 8,
+            "moduleKey": "armor/leggings/heavy_legplates_skirt",
+            "moduleVariant": "heavy_legplates/"
+        },
+        {
+            "materials": [ "tetra:metal/" ],
+            "countFactor": 8,
+            "moduleKey": "armor/leggings/heavy_legplates_plate",
+            "moduleVariant": "heavy_legplates/"
+        },
+        {
+            "materials": [ "tetra:misc/vent_plate" ],
+            "countFactor": 4,
+            "moduleKey": "armor/leggings/heavy_legplates_vent",
+            "moduleVariant": "heavy_legplates/"
+        }
+    ]
+}
+

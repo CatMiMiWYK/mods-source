@@ -1,0 +1,38 @@
+{
+    "replace": true,
+    "slots": [
+        "chest/inner"
+    ],
+    "materialSlotCount": 0,
+    "hone": true,
+    "rarity": "hone",
+    "displayType": "major",
+    "glyph": {
+        "textureX": 32,
+        "textureY": 240
+    },
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:improvement",
+                "improvement": "chest_inner_hone/max_health",
+                "level": 1
+            },
+            {
+                "type": "tetra:aspect",
+                "aspect": "honed",
+                "level": { "min": 8 }
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "experienceCost": 2,
+            "improvements": {
+                "chest_inner_hone/max_health": 2
+            }
+        }
+    ]
+}
+

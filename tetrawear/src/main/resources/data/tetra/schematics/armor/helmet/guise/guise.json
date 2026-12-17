@@ -1,0 +1,38 @@
+{
+    "replace": true,
+    "slots": [ "helmet/attachment" ],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 48,
+        "textureY": 16
+    },
+    "outcomes": [
+        {
+            "material": {
+                "items": [ "minecraft:skeleton_skull" ]
+            },
+            "experienceCost": 1,
+            "moduleKey": "armor/helmet/guise",
+            "moduleVariant": "guise/skeleton"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:wither_skeleton_skull" ]
+            },
+            "experienceCost": 2,
+            "moduleKey": "armor/helmet/guise",
+            "moduleVariant": "guise/wither_skeleton"
+        },
+        {
+            "material": {
+                "items": [ "minecraft:spider_eye" ],
+                "count": 2
+            },
+            "experienceCost": 4,
+            "moduleKey": "armor/helmet/guise",
+            "moduleVariant": "guise/spider"
+        }
+    ]
+}

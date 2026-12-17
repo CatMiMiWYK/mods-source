@@ -1,8 +1,8 @@
 {
-  "comparator_output": 12,
+  "comparator_output": 15,
   "description": {
     "translate": "item.traveloptics.music_disc_eldritch_abyssamorph.desc"
   },
-  "length_in_seconds": 210.0,
+  "length_in_seconds": 101.0,
   "sound_event": "traveloptics:eldritch_abyssamorph"
 }

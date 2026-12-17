@@ -1,0 +1,49 @@
+{
+    "conditions": [
+        {
+            "type": "tetrawear:feature",
+            "feature": "facingStealth"
+        }
+    ],
+    "type": "tetra:default",
+    "key": "tetra.stats.stealth_facing",
+    "contexts": [ "tetra:workbench", "tetra:holosphere" ],
+    "min": 0,
+    "max": 100,
+    "stat": {
+        "type": "tetra:multiply",
+        "stats": [
+            {
+                "type": "tetra:attribute",
+                "attribute": "tetrawear:stealth"
+            }
+        ],
+        "factor": 100
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "percentage",
+        "diff_format": "percentage"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.stealth_facing.tooltip",
+        "stats": [
+            {
+                "type": "tetra:multiply",
+                "stats": [
+                    {
+                        "type": "tetra:attribute",
+                        "attribute": "tetrawear:stealth"
+                    }
+                ],
+                "factor": 100
+            }
+        ],
+        "formatters": [
+            { "type": "tetra:basic", "format": "percentage" }
+        ]
+    },
+    "indicators": [ "tetra:stealth/shared/", "tetra:stealth/facing/" ],
+    "generateSorter": true
+}

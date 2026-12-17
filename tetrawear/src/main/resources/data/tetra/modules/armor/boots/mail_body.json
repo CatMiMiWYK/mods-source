@@ -1,0 +1,54 @@
+{
+    "replace": true,
+    "slots": [ "boots/body" ],
+    "type": "tetra:basic_major_module",
+    "improvements": [
+        "tetra:armor/boots/trim",
+        "tetra:armor/boots/body/mail_body/",
+        "tetra:armor/boots/body/shared/",
+        "tetra:armor/boots/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "materials": [ "tetra:metal/" ],
+            "key": "mail_body/",
+            "attributes": {
+                "tetrawear:agility": -1
+            },
+            "aspects": {
+                "armor": 2,
+                "armor_feet": 2,
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "durability": 15,
+            "extract": {
+                "primaryAttributes": {
+                    "generic.armor": 0.2
+                },
+                "durability": 0.5,
+                "integrity": -1,
+                "magicCapacity": 1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 192
+                },
+                "availableTextures": [ "default" ],
+                "models": [
+                    {
+                        "location": "tetrawear:item/module/boots/body/mail/"
+                    },
+                    {
+                        "type": "tetrawear:humanoid",
+                        "layer": "outer",
+                        "parts": [ "leftLeg", "rightLeg" ],
+                        "texture": "tetrawear:model/module/boots/body/mail/"
+                    }
+                ]
+            }
+        }
+    ]
+}

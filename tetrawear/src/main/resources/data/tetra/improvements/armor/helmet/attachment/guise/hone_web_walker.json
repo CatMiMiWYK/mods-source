@@ -1,0 +1,89 @@
+[
+    {
+        "key": "guise_hone/web_walker",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "effects": {
+            "webWalker": 10
+        }
+    },
+    {
+        "key": "guise_hone/web_walker",
+        "level": 2,
+        "aspects": {
+            "honed": 2
+        },
+        "effects": {
+            "webWalker": 20
+        }
+    },
+    {
+        "key": "guise_hone/web_walker",
+        "level": 3,
+        "integrity": -1,
+        "aspects": {
+            "honed": 3
+        },
+        "effects": {
+            "webWalker": 30
+        }
+    },
+    {
+        "key": "guise_hone/web_walker",
+        "level": 4,
+        "integrity": -1,
+        "aspects": {
+            "honed": 4
+        },
+        "effects": {
+            "webWalker": 40
+        }
+    },
+    {
+        "key": "guise_hone/web_walker",
+        "level": 5,
+        "integrity": -2,
+        "aspects": {
+            "honed": 5
+        },
+        "effects": {
+            "webWalker": 50
+        }
+    },
+    {
+        "key": "guise_hone/web_walker",
+        "level": 6,
+        "integrity": -2,
+        "aspects": {
+            "honed": 6
+        },
+        "effects": {
+            "webWalker": 60
+        }
+    },
+    {
+        "key": "guise_hone/web_walker",
+        "level": 7,
+        "integrity": -3,
+        "aspects": {
+            "honed": 7
+        },
+        "effects": {
+            "webWalker": 70
+        }
+    },
+    {
+        "key": "guise_hone/web_walker",
+        "level": 8,
+        "integrity": -3,
+        "aspects": {
+            "honed": 8
+        },
+        "effects": {
+            "webWalker": 80
+        }
+    }
+]
+

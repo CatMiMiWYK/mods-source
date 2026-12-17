@@ -202,15 +202,15 @@ public class TheObliteratorItem extends UnbreakableGeoMagicSword {
          return net.minecraft.tags.BlockTags.INCORRECT_FOR_NETHERITE_TOOL;
       }
       public int getUses() {
-         return 2250;
+         return (Integer)WeaponConfig.theObliteratorDurability.get();
       }
 
       public float getSpeed() {
-         return -2.4F;
+         return (float)(-2.4 * (Double)WeaponConfig.theObliteratorAttackSpeedMultiplier.get());
       }
 
       public float getAttackDamageBonus() {
-         return 14.0F;
+         return (float)(14.0 * (Double)WeaponConfig.theObliteratorDamageMultiplier.get());
       }
 
       public int getLevel() {

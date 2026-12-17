@@ -1,0 +1,14 @@
+[
+    {
+        "key": "quality",
+        "level": 1,
+        "durability": 32,
+        "durabilityMultiplier": 1.1
+    },
+    {
+        "key": "quality",
+        "level": 2,
+        "durability": 64,
+        "durabilityMultiplier": 1.2
+    }
+]

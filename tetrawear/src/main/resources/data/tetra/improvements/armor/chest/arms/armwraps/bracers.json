@@ -1,0 +1,44 @@
+[
+    {
+        "materials": [ "tetra:skin/", "tetra:fabric/" ],
+        "key": "armwraps/bracers/",
+        "group": "bracers",
+        "level": 0,
+        "attributes": {
+            "**tetra:draw_speed": 0.05,
+            "**tetra:draw_strength": 0.05
+        },
+        "aspects": {
+            "armwraps_bracers": 1
+        },
+        "extract": {
+            "durability": 0.1,
+            "integrity": -1,
+            "primaryAttributes": {
+                "**tetra:draw_speed": -0.08,
+                "**tetra:draw_strength": -0.03
+            },
+            "secondaryAttributes": {
+                "**tetra:draw_speed": -0.04,
+                "**tetra:draw_strength": 0.04
+            },
+            "tertiaryAttributes": {
+                "**tetra:draw_strength": 0.05,
+                "**tetra:draw_speed": 0.03
+            },
+            "availableTextures": [ "default" ],
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/armwraps/bracers/"
+                },
+                {
+                    "type": "tetrawear:skin",
+                    "parts": [ "leftSleeve", "rightSleeve" ],
+                    "texture": "tetrawear:model/module/chest/arms/armwraps/bracers/",
+                    "slimTexture": "tetrawear:model/module/chest/arms/armwraps/bracers/slim_"
+                }
+            ]
+        }
+    }
+]
+

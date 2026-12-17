@@ -1,0 +1,23 @@
+[
+    {
+        "key": "heavy_shoulderguards_hone/attack_speed",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "attributes": {
+            "generic.attack_speed": 0.125
+        }
+    },
+    {
+        "key": "heavy_shoulderguards_hone/attack_speed",
+        "level": 2,
+        "integrity": -1,
+        "aspects": {
+            "honed": 2
+        },
+        "attributes": {
+            "generic.attack_speed": 0.25
+        }
+    }
+]

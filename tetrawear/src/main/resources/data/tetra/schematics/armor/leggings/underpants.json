@@ -1,0 +1,34 @@
+{
+    "replace": true,
+    "slots": ["leggings/lining"],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 96
+    },
+    "translation": {
+        "durability": 1,
+        "integrity": 3,
+        "magicCapacity": 3
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:fabric/", "tetra:misc/forged_mesh" ],
+            "countFactor": 2,
+            "moduleKey": "armor/leggings/underpants",
+            "moduleVariant": "underpants/"
+        },
+        {
+            "moduleKey": "armor/leggings/underpants",
+            "moduleVariant": "underpants/silk",
+            "material": {
+                "items": [ "minecraft:cobweb" ],
+                "count": 8
+            },
+            "requiredTools": {
+                "cut": "minecraft:iron"
+            }
+        }
+    ]
+}

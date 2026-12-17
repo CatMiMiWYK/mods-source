@@ -1,0 +1,89 @@
+[
+    {
+        "key": "wear_hone/stealth",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "attributes": {
+            "tetrawear:stealth": 0.04
+        }
+    },
+    {
+        "key": "wear_hone/stealth",
+        "level": 2,
+        "aspects": {
+            "honed": 2
+        },
+        "attributes": {
+            "tetrawear:stealth": 0.08
+        }
+    },
+    {
+        "key": "wear_hone/stealth",
+        "level": 3,
+        "integrity": -1,
+        "aspects": {
+            "honed": 3
+        },
+        "attributes": {
+            "tetrawear:stealth": 0.12
+        }
+    },
+    {
+        "key": "wear_hone/stealth",
+        "level": 4,
+        "integrity": -1,
+        "aspects": {
+            "honed": 4
+        },
+        "attributes": {
+            "tetrawear:stealth": 0.16
+        }
+    },
+    {
+        "key": "wear_hone/stealth",
+        "level": 5,
+        "integrity": -2,
+        "aspects": {
+            "honed": 5
+        },
+        "attributes": {
+            "tetrawear:stealth": 0.20
+        }
+    },
+    {
+        "key": "wear_hone/stealth",
+        "level": 6,
+        "integrity": -2,
+        "aspects": {
+            "honed": 6
+        },
+        "attributes": {
+            "tetrawear:stealth": 0.24
+        }
+    },
+    {
+        "key": "wear_hone/stealth",
+        "level": 7,
+        "integrity": -3,
+        "aspects": {
+            "honed": 7
+        },
+        "attributes": {
+            "tetrawear:stealth": 0.28
+        }
+    },
+    {
+        "key": "wear_hone/stealth",
+        "level": 8,
+        "integrity": -3,
+        "aspects": {
+            "honed": 8
+        },
+        "attributes": {
+            "tetrawear:stealth": 0.32
+        }
+    }
+]
+

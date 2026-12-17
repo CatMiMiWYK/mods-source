@@ -1,0 +1,33 @@
+{
+    "type": "tetra:default",
+    "key": "tetra.stats.harvest_speed",
+    "contexts": [ "tetra:workbench", "tetra:holosphere" ],
+    "split": true,
+    "min": -50,
+    "max": 50,
+    "stat": {
+        "type": "tetra:effect_level",
+        "effect": "harvestSpeed",
+        "showNegative": true
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "percentage_signed",
+        "diff_format": "percentage"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.harvest_speed.tooltip",
+        "stats": [
+            {
+                "type": "tetra:effect_level",
+                "effect": "harvestSpeed",
+                "showNegative": true
+            }
+        ],
+        "formatters": [
+            { "type": "tetra:basic", "format": "percentage_signed" }
+        ]
+    },
+    "generateSorter": true
+}

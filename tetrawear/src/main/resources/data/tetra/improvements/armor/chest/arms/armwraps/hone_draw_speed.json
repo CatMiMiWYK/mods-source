@@ -1,0 +1,89 @@
+[
+    {
+        "key": "armwraps_hone/draw_speed",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "attributes": {
+            "**tetra:draw_speed": 0.04
+        }
+    },
+    {
+        "key": "armwraps_hone/draw_speed",
+        "level": 2,
+        "aspects": {
+            "honed": 2
+        },
+        "attributes": {
+            "**tetra:draw_speed": 0.08
+        }
+    },
+    {
+        "key": "armwraps_hone/draw_speed",
+        "level": 3,
+        "integrity": -1,
+        "aspects": {
+            "honed": 3
+        },
+        "attributes": {
+            "**tetra:draw_speed": 0.12
+        }
+    },
+    {
+        "key": "armwraps_hone/draw_speed",
+        "level": 4,
+        "integrity": -1,
+        "aspects": {
+            "honed": 4
+        },
+        "attributes": {
+            "**tetra:draw_speed": 0.16
+        }
+    },
+    {
+        "key": "armwraps_hone/draw_speed",
+        "level": 5,
+        "integrity": -1,
+        "aspects": {
+            "honed": 5
+        },
+        "attributes": {
+            "**tetra:draw_speed": 0.2
+        }
+    },
+    {
+        "key": "armwraps_hone/draw_speed",
+        "level": 6,
+        "integrity": -2,
+        "aspects": {
+            "honed": 6
+        },
+        "attributes": {
+            "**tetra:draw_speed": 0.24
+        }
+    },
+    {
+        "key": "armwraps_hone/draw_speed",
+        "level": 7,
+        "integrity": -2,
+        "aspects": {
+            "honed": 7
+        },
+        "attributes": {
+            "**tetra:draw_speed": 0.28
+        }
+    },
+    {
+        "key": "armwraps_hone/draw_speed",
+        "level": 8,
+        "integrity": -2,
+        "aspects": {
+            "honed": 8
+        },
+        "attributes": {
+            "**tetra:draw_speed": 0.32
+        }
+    }
+]
+

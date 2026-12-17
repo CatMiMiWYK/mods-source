@@ -1,0 +1,51 @@
+{
+    "replace": true,
+    "slots": [ "chest/arms" ],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 96,
+        "textureY": 16
+    },
+    "translation": {
+        "primaryAttributes": {
+            "generic.armor": 2,
+            "generic.armor_toughness": 2,
+            "tetrawear:agility": -1
+        },
+        "secondaryAttributes": {
+            "generic.armor": 2,
+            "generic.armor_toughness": 2,
+            "tetrawear:agility": -1
+        },
+        "tertiaryAttributes": {
+            "generic.armor": 2,
+            "generic.armor_toughness": 2
+        },
+        "durability": 1,
+        "integrity": -3,
+        "magicCapacity": 3
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:skin/", "tetra:scale/" ],
+            "countFactor": 6,
+            "moduleKey": "armor/chest/heavy_shoulderguards_curved",
+            "moduleVariant": "heavy_shoulderguards/"
+        },
+        {
+            "materials": [ "tetra:metal/" ],
+            "countFactor": 6,
+            "moduleKey": "armor/chest/heavy_shoulderguards_flat",
+            "moduleVariant": "heavy_shoulderguards/"
+        },
+        {
+            "materials": [ "tetra:misc/vent_plate" ],
+            "countFactor": 4,
+            "moduleKey": "armor/chest/heavy_shoulderguards_vent",
+            "moduleVariant": "heavy_shoulderguards/"
+        }
+    ]
+}
+

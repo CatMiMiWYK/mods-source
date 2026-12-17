@@ -1,0 +1,272 @@
+[
+    {
+        "key": "shroud/shadowstep",
+        "level": 1,
+        "effects": {
+            "shadowstep": [ 20, 2 ]
+        },
+        "models": [
+            {
+                "location": "tetrawear:item/module/chest/arms/shroud/shadowstep",
+                "tint": "33744aff",
+                "renderLayer": "HIGH",
+                "emission": 12
+            },
+            {
+                "type": "tetrawear:humanoid",
+                "layer": "outer",
+                "parts": [ "body", "leftArm", "rightArm" ],
+                "texture": "tetrawear:model/module/chest/arms/shroud/shadowstep/outer",
+                "tint": "33744aff",
+                "emission": 12
+            },
+            {
+                "type": "tetrawear:humanoid",
+                "layer": "inner",
+                "parts": [ "body", "leftArm", "rightArm" ],
+                "texture": "tetrawear:model/module/chest/arms/shroud/shadowstep/inner",
+                "tint": "33744aff",
+                "emission": 12
+            }
+        ]
+    },
+    {
+        "key": "shroud/shadowstep",
+        "level": 2,
+        "effects": {
+            "shadowstep": [ 26, 2 ]
+        },
+        "aspects": {
+            "honed": 1
+        },
+        "models": [
+            {
+                "location": "tetrawear:item/module/chest/arms/shroud/shadowstep",
+                "tint": "4f8757ff",
+                "renderLayer": "HIGH",
+                "emission": 12
+            },
+            {
+                "type": "tetrawear:humanoid",
+                "layer": "outer",
+                "parts": [ "body", "leftArm", "rightArm" ],
+                "texture": "tetrawear:model/module/chest/arms/shroud/shadowstep/outer",
+                "tint": "4f8757ff",
+                "emission": 12
+            },
+            {
+                "type": "tetrawear:humanoid",
+                "layer": "inner",
+                "parts": [ "body", "leftArm", "rightArm" ],
+                "texture": "tetrawear:model/module/chest/arms/shroud/shadowstep/inner",
+                "tint": "4f8757ff",
+                "emission": 12
+            }
+        ]
+    },
+    {
+        "key": "shroud/shadowstep",
+        "level": 3,
+        "effects": {
+            "shadowstep": [ 31, 2 ]
+        },
+        "aspects": {
+            "honed": 2
+        },
+        "models": [
+            {
+                "location": "tetrawear:item/module/chest/arms/shroud/shadowstep",
+                "tint": "6a996fff",
+                "renderLayer": "HIGH",
+                "emission": 13
+            },
+            {
+                "type": "tetrawear:humanoid",
+                "layer": "outer",
+                "parts": [ "body", "leftArm", "rightArm" ],
+                "texture": "tetrawear:model/module/chest/arms/shroud/shadowstep/outer",
+                "tint": "6a996fff",
+                "emission": 13
+            },
+            {
+                "type": "tetrawear:humanoid",
+                "layer": "inner",
+                "parts": [ "body", "leftArm", "rightArm" ],
+                "texture": "tetrawear:model/module/chest/arms/shroud/shadowstep/inner",
+                "tint": "6a996fff",
+                "emission": 13
+            }
+        ]
+    },
+    {
+        "key": "shroud/shadowstep",
+        "level": 4,
+        "effects": {
+            "shadowstep": [ 37, 2 ]
+        },
+        "aspects": {
+            "honed": 3
+        },
+        "models": [
+            {
+                "location": "tetrawear:item/module/chest/arms/shroud/shadowstep",
+                "tint": "86ac86ff",
+                "renderLayer": "HIGH",
+                "emission": 13
+            },
+            {
+                "type": "tetrawear:humanoid",
+                "layer": "outer",
+                "parts": [ "body", "leftArm", "rightArm" ],
+                "texture": "tetrawear:model/module/chest/arms/shroud/shadowstep/outer",
+                "tint": "86ac86ff",
+                "emission": 13
+            },
+            {
+                "type": "tetrawear:humanoid",
+                "layer": "inner",
+                "parts": [ "body", "leftArm", "rightArm" ],
+                "texture": "tetrawear:model/module/chest/arms/shroud/shadowstep/inner",
+                "tint": "86ac86ff",
+                "emission": 13
+            }
+        ]
+    },
+    {
+        "key": "shroud/shadowstep",
+        "level": 5,
+        "effects": {
+            "shadowstep": [ 43, 2 ]
+        },
+        "aspects": {
+            "honed": 4
+        },
+        "models": [
+            {
+                "location": "tetrawear:item/module/chest/arms/shroud/shadowstep",
+                "tint": "a2bf9eff",
+                "renderLayer": "HIGH",
+                "emission": 14
+            },
+            {
+                "type": "tetrawear:humanoid",
+                "layer": "outer",
+                "parts": [ "body", "leftArm", "rightArm" ],
+                "texture": "tetrawear:model/module/chest/arms/shroud/shadowstep/outer",
+                "tint": "a2bf9eff",
+                "emission": 14
+            },
+            {
+                "type": "tetrawear:humanoid",
+                "layer": "inner",
+                "parts": [ "body", "leftArm", "rightArm" ],
+                "texture": "tetrawear:model/module/chest/arms/shroud/shadowstep/inner",
+                "tint": "a2bf9eff",
+                "emission": 14
+            }
+        ]
+    },
+    {
+        "key": "shroud/shadowstep",
+        "level": 6,
+        "effects": {
+            "shadowstep": [ 49, 2 ]
+        },
+        "aspects": {
+            "honed": 5
+        },
+        "models": [
+            {
+                "location": "tetrawear:item/module/chest/arms/shroud/shadowstep",
+                "tint": "bdd1b6ff",
+                "renderLayer": "HIGH",
+                "emission": 15
+            },
+            {
+                "type": "tetrawear:humanoid",
+                "layer": "outer",
+                "parts": [ "body", "leftArm", "rightArm" ],
+                "texture": "tetrawear:model/module/chest/arms/shroud/shadowstep/outer",
+                "tint": "bdd1b6ff",
+                "emission": 15
+            },
+            {
+                "type": "tetrawear:humanoid",
+                "layer": "inner",
+                "parts": [ "body", "leftArm", "rightArm" ],
+                "texture": "tetrawear:model/module/chest/arms/shroud/shadowstep/inner",
+                "tint": "bdd1b6ff",
+                "emission": 15
+            }
+        ]
+    },
+    {
+        "key": "shroud/shadowstep",
+        "level": 7,
+        "effects": {
+            "shadowstep": [ 54, 2 ]
+        },
+        "aspects": {
+            "honed": 6
+        },
+        "models": [
+            {
+                "location": "tetrawear:item/module/chest/arms/shroud/shadowstep",
+                "tint": "d9e4cdff",
+                "renderLayer": "HIGH",
+                "emission": 15
+            },
+            {
+                "type": "tetrawear:humanoid",
+                "layer": "outer",
+                "parts": [ "body", "leftArm", "rightArm" ],
+                "texture": "tetrawear:model/module/chest/arms/shroud/shadowstep/outer",
+                "tint": "d9e4cdff",
+                "emission": 15
+            },
+            {
+                "type": "tetrawear:humanoid",
+                "layer": "inner",
+                "parts": [ "body", "leftArm", "rightArm" ],
+                "texture": "tetrawear:model/module/chest/arms/shroud/shadowstep/inner",
+                "tint": "d9e4cdff",
+                "emission": 15
+            }
+        ]
+    },
+    {
+        "key": "shroud/shadowstep",
+        "level": 8,
+        "effects": {
+            "shadowstep": [ 60, 2 ]
+        },
+        "aspects": {
+            "honed": 7
+        },
+        "models": [
+            {
+                "location": "tetrawear:item/module/chest/arms/shroud/shadowstep",
+                "tint": "fff7e5ff",
+                "renderLayer": "HIGH",
+                "emission": 16
+            },
+            {
+                "type": "tetrawear:humanoid",
+                "layer": "outer",
+                "parts": [ "body", "leftArm", "rightArm" ],
+                "texture": "tetrawear:model/module/chest/arms/shroud/shadowstep/outer",
+                "tint": "fff7e5ff",
+                "emission": 16
+            },
+            {
+                "type": "tetrawear:humanoid",
+                "layer": "inner",
+                "parts": [ "body", "leftArm", "rightArm" ],
+                "texture": "tetrawear:model/module/chest/arms/shroud/shadowstep/inner",
+                "tint": "fff7e5ff",
+                "emission": 16
+            }
+        ]
+    }
+]
+

@@ -55,7 +55,7 @@ public class ReanimatingEffect {
                     .orElse(null);
             killer = sourceEntity;
         }
-        if (itemStack != null) {
+        if (itemStack != null && killer != null) {
             Level level = event.getEntity().level();
             int effectLevel = EffectHelper.getEffectLevel(itemStack, reanimatingEffect);
             if (!level.isClientSide && !event.getEntity().isInvertedHealAndHarm() && effectLevel > 0) {
@@ -69,6 +69,9 @@ public class ReanimatingEffect {
 
     static void spawnZombie(Level level, Entity owner, Vec3 spawnPosition, int duration) {
         LoyalZombie zombie = TFEntities.LOYAL_ZOMBIE.get().create(level);
+        if (zombie == null) {
+            return;
+        }
         zombie.moveTo(spawnPosition);
         if (level.noCollision(zombie, zombie.getBoundingBox())) {
             zombie.setPersistenceRequired();

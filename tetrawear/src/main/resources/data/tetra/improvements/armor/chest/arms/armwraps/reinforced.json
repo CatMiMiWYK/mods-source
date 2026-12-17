@@ -1,0 +1,40 @@
+[
+    {
+        "materials": [ "tetra:metal/", "tetra:gem/", "tetra:scale/" ],
+        "key": "armwraps/reinforced/",
+        "group": "reinforced",
+        "level": 0,
+        "attributes": {
+            "**tetrawear:energy_attack_damage": 0.02
+        },
+        "aspects": {
+            "armwraps_reinforced": 1
+        },
+        "extract": {
+            "durability": 0.1,
+            "integrity": -1,
+            "primaryAttributes": {
+                "**tetrawear:energy_attack_damage": 0.04
+            },
+            "secondaryAttributes": {
+                "**tetrawear:energy_attack_damage": 0.03
+            },
+            "tertiaryAttributes": {
+                "**tetrawear:energy_attack_damage": -0.02
+            },
+            "availableTextures": [ "default" ],
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/arms/armwraps/reinforced/"
+                },
+                {
+                    "type": "tetrawear:skin",
+                    "parts": [ "leftSleeve", "rightSleeve" ],
+                    "texture": "tetrawear:model/module/chest/arms/armwraps/reinforced/",
+                    "slimTexture": "tetrawear:model/module/chest/arms/armwraps/reinforced/slim_"
+                }
+            ]
+        }
+    }
+]
+

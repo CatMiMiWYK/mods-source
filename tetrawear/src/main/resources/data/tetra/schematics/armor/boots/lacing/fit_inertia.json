@@ -1,0 +1,55 @@
+{
+    "replace": true,
+    "slots": [
+        "boots/attachment"
+    ],
+    "materialSlotCount": 0,
+    "displayType": "improvement",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 48,
+        "textureY": 32
+    },
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:module",
+                "module": "armor/boots/lacing"
+            },
+            {
+                "type": "tetra:not",
+                "requirement": {
+                    "type": "tetra:aspect",
+                    "aspect": "fit_inertia"
+                }
+            },
+            {
+                "type": "tetra:or",
+                "requirements": [
+                    {
+                        "type": "tetra:not",
+                        "requirement": {
+                            "type": "tetra:aspect",
+                            "aspect": "fit"
+                        }
+                    },
+                    {
+                        "type": "tetra:aspect",
+                        "aspect": "fit",
+                        "level": {
+                            "max": 1
+                        }
+                    }
+                ]
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "improvements": {
+                "dummy_improvement_value": 0
+            }
+        }
+    ]
+}

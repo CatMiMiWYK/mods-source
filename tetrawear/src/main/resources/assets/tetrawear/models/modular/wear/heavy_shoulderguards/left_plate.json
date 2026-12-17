@@ -1,0 +1,32 @@
+{
+    "parent": "left_arm",
+    "parts": [
+        {
+            "offset": [ 3.3499999999999996, -2.5, -2.5 ],
+            "origin": [ 0, 0, 0 ],
+            "dimensions": [ 3, 3, 5 ],
+            "rotation": [ 0, 0, 60 ],
+            "inflate": [ 0, 0, 0 ],
+            "uv": [ 16, 24 ],
+            "mirror": true
+        },
+        {
+            "offset": [ 3.3499999999999996, -0.5, -2.5 ],
+            "origin": [ 0.27500000000000036, 0, 0 ],
+            "dimensions": [ 3, 3, 5 ],
+            "rotation": [ 0, 0, 60 ],
+            "inflate": [ 0, 0, 0 ],
+            "uv": [ 16, 24 ],
+            "mirror": true
+        },
+        {
+            "offset": [ 3.3499999999999996, 1.5, -2.5 ],
+            "origin": [ 0.5500000000000007, 0, 0 ],
+            "dimensions": [ 3, 3, 5 ],
+            "rotation": [ 0, 0, 60 ],
+            "inflate": [ 0, 0, 0 ],
+            "uv": [ 16, 24 ],
+            "mirror": true
+        }
+    ]
+}

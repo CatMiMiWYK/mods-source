@@ -1,0 +1,89 @@
+[
+    {
+        "key": "guise_hone/withering",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "effects": {
+            "witheringArmor": [ 1, 0.05 ]
+        }
+    },
+    {
+        "key": "guise_hone/withering",
+        "level": 2,
+        "aspects": {
+            "honed": 2
+        },
+        "effects": {
+            "witheringArmor": [ 1, 0.10 ]
+        }
+    },
+    {
+        "key": "guise_hone/withering",
+        "level": 3,
+        "integrity": -1,
+        "aspects": {
+            "honed": 3
+        },
+        "effects": {
+            "witheringArmor": [ 1, 0.15 ]
+        }
+    },
+    {
+        "key": "guise_hone/withering",
+        "level": 4,
+        "integrity": -1,
+        "aspects": {
+            "honed": 4
+        },
+        "effects": {
+            "witheringArmor": [ 1, 0.20 ]
+        }
+    },
+    {
+        "key": "guise_hone/withering",
+        "level": 5,
+        "integrity": -2,
+        "aspects": {
+            "honed": 5
+        },
+        "effects": {
+            "witheringArmor": [ 1, 0.25 ]
+        }
+    },
+    {
+        "key": "guise_hone/withering",
+        "level": 6,
+        "integrity": -2,
+        "aspects": {
+            "honed": 6
+        },
+        "effects": {
+            "witheringArmor": [ 1, 0.30 ]
+        }
+    },
+    {
+        "key": "guise_hone/withering",
+        "level": 7,
+        "integrity": -3,
+        "aspects": {
+            "honed": 7
+        },
+        "effects": {
+            "witheringArmor": [ 1, 0.35 ]
+        }
+    },
+    {
+        "key": "guise_hone/withering",
+        "level": 8,
+        "integrity": -3,
+        "aspects": {
+            "honed": 8
+        },
+        "effects": {
+            "witheringArmor": [ 1, 0.40 ]
+        }
+    }
+]
+

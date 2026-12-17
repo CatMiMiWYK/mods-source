@@ -96,13 +96,13 @@ public class TravelopticsMod {
          LOGGER.error("Failed to create config directory: " + configPath, var4);
       }
 
-      modContainer.registerConfig(ModConfig.Type.COMMON, WeaponConfig.WEAPON, "traveloptics/traveloptics-weapons.toml");
-      modContainer.registerConfig(ModConfig.Type.COMMON, SpellsConfig.SPELLS_SPEC, "traveloptics/traveloptics-spells.toml");
+      modContainer.registerConfig(ModConfig.Type.STARTUP, WeaponConfig.WEAPON, "traveloptics/traveloptics-weapons.toml");
+      modContainer.registerConfig(ModConfig.Type.STARTUP, SpellsConfig.SPELLS_SPEC, "traveloptics/traveloptics-spells.toml");
       modContainer.registerConfig(ModConfig.Type.COMMON, CommonConfig.COMMON_SPEC, "traveloptics/traveloptics-common.toml");
       modContainer.registerConfig(
          ModConfig.Type.COMMON, DependantItemsAttributeConfig.DEPENDANT_CONFIG_SPEC, "traveloptics/traveloptics-dependency_items_attribute.toml"
       );
-      modContainer.registerConfig(ModConfig.Type.COMMON, ArmorConfig.ARMOR_SPEC, "traveloptics/traveloptics-armors.toml");
+      modContainer.registerConfig(ModConfig.Type.STARTUP, ArmorConfig.ARMOR_SPEC, "traveloptics/traveloptics-armors.toml");
       modContainer.registerConfig(ModConfig.Type.COMMON, EntityConfig.ENTITY_SPEC, "traveloptics/traveloptics-entity.toml");
       if (FMLLoader.getDist() == Dist.CLIENT) {
          modContainer.registerConfig(ModConfig.Type.CLIENT, ClientConfig.CLIENT_SPEC, "traveloptics/traveloptics-client.toml");

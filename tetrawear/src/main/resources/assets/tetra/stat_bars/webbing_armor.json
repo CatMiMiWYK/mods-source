@@ -1,0 +1,48 @@
+{
+    "type": "tetra:default",
+    "key": "tetra.stats.webbing_armor",
+    "contexts": [ "tetra:workbench", "tetra:holosphere" ],
+    "min": 0,
+    "max": 100,
+    "stat": {
+        "type": "tetra:multiply",
+        "stats": [
+            {
+                "type": "tetra:effect_efficiency",
+                "effect": "webbingArmor"
+            }
+        ],
+        "factor": 100
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "percentage",
+        "diff_format": "percentage"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.webbing_armor.tooltip",
+        "stats": [
+            {
+                "type": "tetra:multiply",
+                "stats": [
+                    {
+                        "type": "tetra:effect_efficiency",
+                        "effect": "webbingArmor"
+                    }
+                ],
+                "factor": 100
+            },
+            {
+                "type": "tetra:effect_level",
+                "effect": "webbingArmor"
+            }
+        ],
+        "formatters": [
+            { "type": "tetra:basic", "format": "percentage" },
+            { "type": "tetra:basic", "format": "integer" }
+        ]
+    },
+    "generateSorter": true
+}
+

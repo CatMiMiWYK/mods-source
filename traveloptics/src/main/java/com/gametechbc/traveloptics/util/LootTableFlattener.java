@@ -118,14 +118,21 @@ public final class LootTableFlattener {
          if (children == null) {
             String type = GsonHelper.getAsString(entry, "type", "");
             String name = GsonHelper.getAsString(entry, "name", "");
-            ResourceLocation id = ResourceLocation.tryParse(name);
-            if (id != null) {
-               if (type.endsWith("item")) {
-                  addItem(out, id);
-               } else if (type.endsWith("tag")) {
-                  addTag(out, id);
-               } else if (type.endsWith("loot_table")) {
-                  collectTable(server, id, out, visited, depth + 1);
+            if (type.endsWith("loot_table")) {
+               // 1.21 serializes nested loot-table entries with "value" instead of "name".
+               String value = GsonHelper.getAsString(entry, "value", name);
+               ResourceLocation tableId = ResourceLocation.tryParse(value);
+               if (tableId != null) {
+                  collectTable(server, tableId, out, visited, depth + 1);
+               }
+            } else {
+               ResourceLocation id = ResourceLocation.tryParse(name);
+               if (id != null) {
+                  if (type.endsWith("item")) {
+                     addItem(out, id);
+                  } else if (type.endsWith("tag")) {
+                     addTag(out, id);
+                  }
                }
             }
          } else {
@@ -190,7 +197,7 @@ public final class LootTableFlattener {
 
    private static void addItem(Set<Item> out, ResourceLocation id) {
       Item item = (Item)BuiltInRegistries.ITEM.get(id);
-      if (item != Items.AIR) {
+      if (item != null && item != Items.AIR) {
          out.add(item);
       }
    }

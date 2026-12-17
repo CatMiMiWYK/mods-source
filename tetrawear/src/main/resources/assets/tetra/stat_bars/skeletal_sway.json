@@ -1,0 +1,32 @@
+{
+    "type": "tetra:default",
+    "key": "tetra.stats.skeletal_sway",
+    "contexts": [ "tetra:workbench", "tetra:holosphere" ],
+    "min": 0,
+    "max": 100,
+    "stat": {
+        "type": "tetra:effect_level",
+        "effect": "skeletalSway"
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "percentage",
+        "diff_format": "percentage"
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.skeletal_sway.tooltip",
+        "stats": [
+            {
+                "type": "tetra:effect_level",
+                "effect": "skeletalSway"
+            }
+        ],
+        "formatters": [
+            { "type": "tetra:basic", "format": "percentage" }
+        ]
+    },
+    "indicators": [ "tetra:skeletal_sway/" ],
+    "generateSorter": true
+}
+

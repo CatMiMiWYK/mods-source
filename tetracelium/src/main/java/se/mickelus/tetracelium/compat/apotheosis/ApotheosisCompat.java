@@ -7,8 +7,8 @@ import se.mickelus.tetra.module.ItemUpgradeRegistry;
 
 @ParametersAreNonnullByDefault
 public class ApotheosisCompat {
-    public static final String modId = "apotheosis";
-    public static final Boolean isLoaded = ModList.get().isLoaded("apotheosis");
+    public static final String modId = "apothic_attributes";
+    public static final Boolean isLoaded = ModList.get().isLoaded("apothic_attributes");
 
     public static void setup() {
         ItemUpgradeRegistry.instance.registerReplacementHook(new AffixReplacementHook());

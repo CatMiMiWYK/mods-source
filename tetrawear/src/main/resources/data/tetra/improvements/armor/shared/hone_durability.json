@@ -1,0 +1,72 @@
+[
+    {
+        "key": "wear_hone/durability",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "durability": 16
+    },
+    {
+        "key": "wear_hone/durability",
+        "level": 2,
+        "aspects": {
+            "honed": 2
+        },
+        "durability": 40
+    },
+    {
+        "key": "wear_hone/durability",
+        "level": 3,
+        "integrity": -1,
+        "aspects": {
+            "honed": 3
+        },
+        "durability": 72
+    },
+    {
+        "key": "wear_hone/durability",
+        "level": 4,
+        "integrity": -1,
+        "aspects": {
+            "honed": 4
+        },
+        "durability": 112
+    },
+    {
+        "key": "wear_hone/durability",
+        "level": 5,
+        "integrity": -2,
+        "aspects": {
+            "honed": 5
+        },
+        "durability": 160
+    },
+    {
+        "key": "wear_hone/durability",
+        "level": 6,
+        "integrity": -2,
+        "aspects": {
+            "honed": 6
+        },
+        "durability": 216
+    },
+    {
+        "key": "wear_hone/durability",
+        "level": 7,
+        "integrity": -3,
+        "aspects": {
+            "honed": 7
+        },
+        "durability": 280
+    },
+    {
+        "key": "wear_hone/durability",
+        "level": 8,
+        "integrity": -3,
+        "aspects": {
+            "honed": 8
+        },
+        "durability": 352
+    }
+]

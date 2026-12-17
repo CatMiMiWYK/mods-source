@@ -1,0 +1,38 @@
+{
+    "replace": true,
+    "slots": [ "boots/sole" ],
+    "type": "tetra:basic_module",
+    "variants": [
+        {
+            "materials": [ "tetra:skin/", "tetra:scale/" ],
+            "key": "featherstep_sole/",
+            "attributes": {
+                "tetrawear:stealth": 0.1
+            },
+            "extract": {
+                "primaryAttributes": {
+                    "tetrawear:stealth": -0.015
+                },
+                "tertiaryAttributes": {
+                    "tetrawear:stealth": 0.02
+                },
+                "durability": 0.1,
+                "integrity": -1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 48,
+                    "textureY": 112
+                },
+                "availableTextures": [ "default" ],
+                "models": [
+                    {
+                        "type": "tetrawear:humanoid",
+                        "layer": "inner",
+                        "parts": [ "leftLeg", "rightLeg" ],
+                        "texture": "tetrawear:model/module/boots/sole/sole/"
+                    }
+                ]
+            }
+        }
+    ]
+}

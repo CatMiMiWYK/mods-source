@@ -104,6 +104,9 @@ public class SappingEffect {
     @Nullable
     private static InteractionHand getHand(ItemStack itemStack, LivingEntity entity) {
         String usedIdentifier = getIdentifier(itemStack);
+        if (usedIdentifier == null) {
+            return null;
+        }
         if (usedIdentifier.equals(getIdentifier(entity.getItemInHand(InteractionHand.MAIN_HAND)))) {
             return InteractionHand.MAIN_HAND;
         }

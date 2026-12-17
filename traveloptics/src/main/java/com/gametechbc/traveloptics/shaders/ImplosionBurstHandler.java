@@ -99,6 +99,7 @@ public class ImplosionBurstHandler {
                      SHADER_RENDERER.copySceneColor();
                      renderBurst(burst, now, poseStack, camPos);
                   }
+                  SHADER_RENDERER.end();
                }
             }
          }

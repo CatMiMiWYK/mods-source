@@ -11,17 +11,10 @@
               "function": "minecraft:set_components",
               "components": {
                 "minecraft:written_book_content": {
-                  "title": {
-                    "raw": "Lost One",
-                    "filtered": "Lost One"
-                  },
+                  "title": "Lost One",
                   "author": "???",
                   "pages": [
-                    {
-                      "raw": {
-                        "text": "She was taken. Lost to the End by something I couldn't name. No sign, no warning, no clue - just silence. Whatever it was, it left nothing behind but questions.\n\n"
-                      }
-                    }
+                    "{\"text\":\"She was taken. Lost to the End by something I couldn't name. No sign, no warning, no clue - just silence. Whatever it was, it left nothing behind but questions.\\n\\n\"}"
                   ],
                   "resolved": true,
                   "generation": 0

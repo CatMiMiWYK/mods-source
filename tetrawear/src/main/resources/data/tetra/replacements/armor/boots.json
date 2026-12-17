@@ -1,0 +1,74 @@
+[
+    {
+        "predicate": {
+            "items": [ "minecraft:leather_boots" ]
+        },
+        "item": "tetrawear:modular_boots",
+        "modules": {
+            "boots/lining": ["armor/boots/standard_lining", "standard_lining/makeshift"],
+            "boots/body": ["armor/boots/standard_body", "standard_body/leather"],
+            "boots/sole": ["armor/boots/snowwalker_sole", "snowwalker_sole/leather"]
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:chainmail_boots" ]
+        },
+        "item": "tetrawear:modular_boots",
+        "modules": {
+            "boots/lining": ["armor/boots/standard_lining", "standard_lining/makeshift"],
+            "boots/body": ["armor/boots/mail_body", "mail_body/iron"],
+            "boots/sole": ["armor/boots/makeshift_sole", "makeshift_sole/iron"]
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:golden_boots" ]
+        },
+        "item": "tetrawear:modular_boots",
+        "modules": {
+            "boots/lining": ["armor/boots/standard_lining", "standard_lining/makeshift"],
+            "boots/body": ["armor/boots/plate_body", "plate_body/gold"],
+            "boots/sole": ["armor/boots/makeshift_sole", "makeshift_sole/gold"]
+        },
+        "improvements": {
+            "boots/body:dazzling": 0
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:iron_boots" ]
+        },
+        "item": "tetrawear:modular_boots",
+        "modules": {
+            "boots/lining": ["armor/boots/standard_lining", "standard_lining/makeshift"],
+            "boots/body": ["armor/boots/plate_body", "plate_body/iron"],
+            "boots/sole": ["armor/boots/makeshift_sole", "makeshift_sole/iron"]
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:diamond_boots" ]
+        },
+        "item": "tetrawear:modular_boots",
+        "modules": {
+            "boots/lining": ["armor/boots/standard_lining", "standard_lining/makeshift"],
+            "boots/body": ["armor/boots/plate_body", "plate_body/diamond"],
+            "boots/sole": ["armor/boots/makeshift_sole", "makeshift_sole/diamond"]
+        }
+    },
+    {
+        "predicate": {
+            "items": [ "minecraft:netherite_boots" ]
+        },
+        "item": "tetrawear:modular_boots",
+        "modules": {
+            "boots/lining": ["armor/boots/standard_lining", "standard_lining/makeshift"],
+            "boots/body": ["armor/boots/plate_body", "plate_body/netherite"],
+            "boots/sole": ["armor/boots/makeshift_sole", "makeshift_sole/netherite"]
+        },
+        "improvements": {
+            "boots/body:unyielding": 0
+        }
+    }
+]

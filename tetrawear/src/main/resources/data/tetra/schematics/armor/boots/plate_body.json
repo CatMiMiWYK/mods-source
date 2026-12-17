@@ -1,0 +1,33 @@
+{
+    "replace": true,
+    "slots": ["boots/body"],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 176
+    },
+    "translation": {
+        "primaryAttributes": {
+            "generic.armor": 2,
+            "generic.armor_toughness": 2
+        },
+        "secondaryAttributes": {
+            "generic.armor": -1
+        },
+        "tertiaryAttributes": {
+            "generic.armor": -1
+        },
+        "durability": 1,
+        "integrity": -3,
+        "magicCapacity": 3
+    },
+    "outcomes": [
+        {
+            "materials": ["tetra:metal/", "tetra:gem/", "tetra:scale/"],
+            "countFactor": 3,
+            "moduleKey": "armor/boots/plate_body",
+            "moduleVariant": "plate_body/"
+        }
+    ]
+}

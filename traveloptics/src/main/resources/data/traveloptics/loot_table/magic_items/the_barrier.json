@@ -11,27 +11,12 @@
               "function": "minecraft:set_components",
               "components": {
                 "minecraft:written_book_content": {
-                  "title": {
-                    "raw": "The Barrier",
-                    "filtered": "The Barrier"
-                  },
+                  "title": "The Barrier",
                   "author": "????",
                   "pages": [
-                    {
-                      "raw": {
-                        "text": "The problem was... the End was sealed. I could feel her presence somewhere far beyond the main island. But to reach her, I had to cross something most people didn't even know existed.\n\nA Barrier..."
-                      }
-                    },
-                    {
-                      "raw": {
-                        "text": "IT wasn't made by the Ender Dragon, but it's presence kept it in place.\n\nOther's might have for the obvious answer - kill the dragon. Force the way open.\n\n\nBut not me..."
-                      }
-                    },
-                    {
-                      "raw": {
-                        "text": "I don't hurt things that don't hurt me. The dragon had never attacked me.\nIt was just there. Guarding its home...\n\nAnd maybe I understood that a little too well."
-                      }
-                    }
+                    "{\"text\":\"The problem was... the End was sealed. I could feel her presence somewhere far beyond the main island. But to reach her, I had to cross something most people didn't even know existed.\\n\\nA Barrier...\"}",
+                    "{\"text\":\"IT wasn't made by the Ender Dragon, but it's presence kept it in place.\\n\\nOther's might have for the obvious answer - kill the dragon. Force the way open.\\n\\n\\nBut not me...\"}",
+                    "{\"text\":\"I don't hurt things that don't hurt me. The dragon had never attacked me.\\nIt was just there. Guarding its home...\\n\\nAnd maybe I understood that a little too well.\"}"
                   ],
                   "resolved": true,
                   "generation": 0

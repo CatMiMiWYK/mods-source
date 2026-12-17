@@ -1,6 +1,5 @@
 {
 	"warning": "Made by GameTechBC for T.O Tweaks mod, others are NOT allowed to use this model for their own project. You project might be taken down.",
-	"parent": "harbingers_wrath",
 	"texture_size": [32, 32],
 	"textures": {
 		"0": "traveloptics:block/harbingers_wrath",

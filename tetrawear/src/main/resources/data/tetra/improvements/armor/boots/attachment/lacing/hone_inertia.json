@@ -1,0 +1,90 @@
+[
+    {
+        "key": "boots_lacing_hone/inertia",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "effects": {
+            "inertia": 1
+        }
+    },
+    {
+        "key": "boots_lacing_hone/inertia",
+        "level": 2,
+        "integrity": -1,
+        "aspects": {
+            "honed": 2
+        },
+        "effects": {
+            "inertia": 2
+        }
+    },
+    {
+        "key": "boots_lacing_hone/inertia",
+        "level": 3,
+        "integrity": -1,
+        "aspects": {
+            "honed": 3
+        },
+        "effects": {
+            "inertia": 3
+        }
+    },
+    {
+        "key": "boots_lacing_hone/inertia",
+        "level": 4,
+        "integrity": -2,
+        "aspects": {
+            "honed": 4
+        },
+        "effects": {
+            "inertia": 4
+        }
+    },
+    {
+        "key": "boots_lacing_hone/inertia",
+        "level": 5,
+        "integrity": -2,
+        "aspects": {
+            "honed": 5
+        },
+        "effects": {
+            "inertia": 5
+        }
+    },
+    {
+        "key": "boots_lacing_hone/inertia",
+        "level": 6,
+        "integrity": -3,
+        "aspects": {
+            "honed": 6
+        },
+        "effects": {
+            "inertia": 6
+        }
+    },
+    {
+        "key": "boots_lacing_hone/inertia",
+        "level": 7,
+        "integrity": -3,
+        "aspects": {
+            "honed": 7
+        },
+        "effects": {
+            "inertia": 7
+        }
+    },
+    {
+        "key": "boots_lacing_hone/inertia",
+        "level": 8,
+        "integrity": -4,
+        "aspects": {
+            "honed": 8
+        },
+        "effects": {
+            "inertia": 8
+        }
+    }
+]
+

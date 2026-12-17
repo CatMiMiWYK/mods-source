@@ -357,15 +357,15 @@ public class MechanizedWraithbladeItem extends UnbreakableGeoMagicSword implemen
          return net.minecraft.tags.BlockTags.INCORRECT_FOR_NETHERITE_TOOL;
       }
       public int getUses() {
-         return 2250;
+         return (Integer)WeaponConfig.mechanizedWraithbladeDurability.get();
       }
 
       public float getSpeed() {
-         return -2.7F;
+         return (float)(-2.7 * (Double)WeaponConfig.mechanizedWraithbladeAttackSpeedMultiplier.get());
       }
 
       public float getAttackDamageBonus() {
-         return 17.0F;
+         return (float)(17.0 * (Double)WeaponConfig.mechanizedWraithbladeDamageMultiplier.get());
       }
 
       public int getLevel() {

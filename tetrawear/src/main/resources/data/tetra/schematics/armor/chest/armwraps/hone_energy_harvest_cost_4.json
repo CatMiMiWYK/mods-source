@@ -1,0 +1,29 @@
+{
+    "replace": true,
+    "slots": [
+        "chest/arms"
+    ],
+    "materialSlotCount": 0,
+    "hone": true,
+    "rarity": "hone",
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 128,
+        "textureY": 16
+    },
+    "requirement": {
+        "type": "tetra:improvement",
+        "improvement": "armwraps_hone/energy_harvest_cost",
+        "level": 3
+    },
+    "outcomes": [
+        {
+            "experienceCost": 2,
+            "improvements": {
+                "armwraps_hone/energy_harvest_cost": 4
+            }
+        }
+    ]
+}
+

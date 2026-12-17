@@ -1,0 +1,23 @@
+[
+    {
+        "key": "wear_hone/toughness",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "attributes": {
+            "generic.armor_toughness": 0.5
+        }
+    },
+    {
+        "key": "wear_hone/toughness",
+        "level": 2,
+        "integrity": -1,
+        "aspects": {
+            "honed": 2
+        },
+        "attributes": {
+            "generic.armor_toughness": 1
+        }
+    }
+]

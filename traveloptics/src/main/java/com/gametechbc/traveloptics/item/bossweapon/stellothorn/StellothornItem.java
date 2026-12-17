@@ -155,15 +155,15 @@ public class StellothornItem extends UnbreakableGeoMagicSword implements UniqueI
          return net.minecraft.tags.BlockTags.INCORRECT_FOR_NETHERITE_TOOL;
       }
       public int getUses() {
-         return 3000;
+         return (Integer)WeaponConfig.stellothornDurability.get();
       }
 
       public float getSpeed() {
-         return -3.0F;
+         return (float)(-3.0 * (Double)WeaponConfig.stellothornAttackSpeedMultiplier.get());
       }
 
       public float getAttackDamageBonus() {
-         return 21.0F;
+         return (float)(21.0 * (Double)WeaponConfig.stellothornDamageMultiplier.get());
       }
 
       public int getLevel() {

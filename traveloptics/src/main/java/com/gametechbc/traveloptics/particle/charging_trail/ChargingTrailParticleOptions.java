@@ -38,7 +38,7 @@ public class ChargingTrailParticleOptions implements ParticleOptions {
    );
    public static final StreamCodec<RegistryFriendlyByteBuf, ChargingTrailParticleOptions> STREAM_CODEC = StreamCodec.of(
       (buf, value) -> value.writeToNetwork(buf),
-      buf -> new ChargingTrailParticleOptions(buf.readFloat(), buf.readFloat(), buf.readFloat(), buf.readVarInt(), buf.readBoolean(), buf.readBoolean(), buf.readFloat())
+      buf -> new ChargingTrailParticleOptions(buf.readFloat(), buf.readFloat(), buf.readFloat(), buf.readInt(), buf.readBoolean(), buf.readBoolean(), buf.readFloat())
    );
 
    public ChargingTrailParticleOptions(float r, float g, float b, int lifetime, boolean curved, boolean preservePath) {

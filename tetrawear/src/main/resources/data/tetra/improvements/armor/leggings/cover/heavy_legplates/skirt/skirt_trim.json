@@ -1,0 +1,32 @@
+[
+    {
+        "materials": [ "tetra:metal/", "tetra:gem/", "tetra:scale/" ],
+        "key": "heavy_legplates/trim/",
+        "group": "trim",
+        "level": 0,
+        "extract": {
+            "durability": 0.1,
+            "availableTextures": [ "default" ],
+            "models": [
+                {
+                    "location": "tetrawear:item/module/leggings/cover/heavy_legplates/skirt_trim_"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:heavy_legplates/skirt_left",
+                    "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/skirt_trim_"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:heavy_legplates/skirt_right",
+                    "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/skirt_trim_"
+                },
+                {
+                    "type": "tetrawear:custom",
+                    "model": "tetrawear:heavy_legplates/skirt_body",
+                    "texture": "tetrawear:model/module/leggings/cover/heavy_legplates/skirt_trim_"
+                }
+            ]
+        }
+    }
+]

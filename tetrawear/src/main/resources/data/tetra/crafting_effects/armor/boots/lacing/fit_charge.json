@@ -1,0 +1,14 @@
+{
+    "replace": true,
+    "requirement": {
+        "type": "tetra:schematic",
+        "schematic": "armor/boots/lacing/fit_charge"
+    },
+    "outcomes": [
+        {
+            "type": "tetrawear:material_improvement",
+            "prefix": "lacing/fit_charge/",
+            "level": 0
+        }
+    ]
+}

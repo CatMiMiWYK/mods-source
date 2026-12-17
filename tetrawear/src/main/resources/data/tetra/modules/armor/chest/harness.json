@@ -1,0 +1,75 @@
+{
+    "replace": true,
+    "slots": [ "chest/inner" ],
+    "type": "tetra:basic_major_module",
+    "namePriority": "LOWER",
+    "improvements": [
+        "tetra:armor/chest/inner/harness/",
+        "tetra:armor/chest/inner/shared/",
+        "tetra:armor/chest/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "materials": [ "tetra:skin/", "tetra:fabric/", "tetra:fibre/" ],
+            "key": "harness/",
+            "durability": -20,
+            "integrity": 1,
+            "aspects": {
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "extract": {
+                "durability": 0.2,
+                "integrity": 1,
+                "magicCapacity": 1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 16
+                },
+                "availableTextures": [ "default" ],
+                "models": [
+                    {
+                        "location": "tetrawear:item/module/chest/inner/harness/"
+                    },
+                    {
+                        "type": "tetrawear:humanoid",
+                        "layer": "inner",
+                        "parts": [ "body" ],
+                        "texture": "tetrawear:model/module/chest/inner/harness/"
+                    }
+                ]
+            }
+        },
+        {
+            "key": "harness/makeshift",
+            "durability": 20,
+            "integrity": 3,
+            "magicCapacity": 50,
+            "glyph": {
+                "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                "textureX": 16
+            },
+            "aspects": {
+                "wearable": 2,
+                "vanishable": 2,
+                "breakable": 2
+            },
+            "models": [
+                {
+                    "location": "tetrawear:item/module/chest/inner/harness/default",
+                    "tint": "leather"
+                },
+                {
+                    "type": "tetrawear:humanoid",
+                    "layer": "inner",
+                    "parts": [ "body" ],
+                    "texture": "tetrawear:model/module/chest/inner/harness/default",
+                    "tint": "leather"
+                }
+            ]
+        }
+    ]
+}

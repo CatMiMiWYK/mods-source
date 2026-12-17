@@ -1,0 +1,66 @@
+{
+    "replace": true,
+    "slots": [ "chest/arms" ],
+    "type": "tetra:basic_major_module",
+    "namePriority": "LOW",
+    "improvements": [
+        "tetra:armor/chest/arms/armwraps/",
+        "tetra:armor/chest/arms/shared/",
+        "tetra:armor/chest/shared/",
+        "tetra:armor/shared/",
+        "tetra:shared/"
+    ],
+    "variants": [
+        {
+            "materials": [ "tetra:fabric/", "tetra:skin/", "tetra:fibre/" ],
+            "key": "armwraps/",
+            "attributes": {
+                "**tetrawear:energy_harvest_cost": -0.1,
+                "**tetrawear:energy_attack_cost": -0.1,
+                "tetrawear:energy_armor": 0.5,
+                "tetrawear:energy_toughness": 0.5,
+                "**tetrawear:energy_item_use_cost": -0.05
+            },
+            "aspects": {
+                "wearable": 1,
+                "vanishable": 1,
+                "breakable": 1
+            },
+            "extract": {
+                "primaryAttributes": {
+                    "tetrawear:energy_armor": 0.1,
+                    "tetrawear:energy_toughness": 0.1
+                },
+                "secondaryAttributes": {
+                    "**tetrawear:energy_harvest_cost": -0.01,
+                    "**tetrawear:energy_attack_cost": -0.01,
+                    "tetrawear:energy_toughness": 0.1
+                },
+                "tertiaryAttributes": {
+                    "**tetrawear:energy_harvest_cost": -0.01,
+                    "**tetrawear:energy_attack_cost": -0.01,
+                    "**tetrawear:energy_item_use_cost": -0.02
+                },
+                "durability": 0.1,
+                "integrity": -1,
+                "glyph": {
+                    "textureLocation": "tetrawear:textures/gui/glyphs.png",
+                    "textureX": 128,
+                    "textureY": 16
+                },
+                "availableTextures": [ "default" ],
+                "models": [
+                    {
+                        "location": "tetrawear:item/module/chest/arms/armwraps/"
+                    },
+                    {
+                        "type": "tetrawear:skin",
+                        "parts": [ "leftArm", "rightArm" ],
+                        "texture": "tetrawear:model/module/chest/arms/armwraps/",
+                        "slimTexture": "tetrawear:model/module/chest/arms/armwraps/slim_"
+                    }
+                ]
+            }
+        }
+    ]
+}

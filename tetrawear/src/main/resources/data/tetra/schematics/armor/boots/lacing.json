@@ -1,0 +1,29 @@
+{
+    "replace": true,
+    "slots": [ "boots/attachment" ],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 48,
+        "textureY": 32
+    },
+    "translation": {
+        "secondaryAttributes": {
+            "**generic.movement_speed": 1
+        },
+        "tertiaryAttributes": {
+            "**generic.movement_speed": 1
+        },
+        "durability": 1,
+        "integrity": -3
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:fibre/" ],
+            "moduleKey": "armor/boots/lacing",
+            "moduleVariant": "lacing/"
+        }
+    ]
+}
+

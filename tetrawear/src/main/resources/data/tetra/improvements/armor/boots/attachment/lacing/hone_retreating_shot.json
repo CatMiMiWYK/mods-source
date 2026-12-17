@@ -1,0 +1,90 @@
+[
+    {
+        "key": "boots_lacing_hone/retreating_shot",
+        "level": 1,
+        "aspects": {
+            "honed": 1
+        },
+        "effects": {
+            "retreatingShot": 1
+        }
+    },
+    {
+        "key": "boots_lacing_hone/retreating_shot",
+        "level": 2,
+        "integrity": -1,
+        "aspects": {
+            "honed": 2
+        },
+        "effects": {
+            "retreatingShot": 2
+        }
+    },
+    {
+        "key": "boots_lacing_hone/retreating_shot",
+        "level": 3,
+        "integrity": -1,
+        "aspects": {
+            "honed": 3
+        },
+        "effects": {
+            "retreatingShot": 3
+        }
+    },
+    {
+        "key": "boots_lacing_hone/retreating_shot",
+        "level": 4,
+        "integrity": -2,
+        "aspects": {
+            "honed": 4
+        },
+        "effects": {
+            "retreatingShot": 4
+        }
+    },
+    {
+        "key": "boots_lacing_hone/retreating_shot",
+        "level": 5,
+        "integrity": -2,
+        "aspects": {
+            "honed": 5
+        },
+        "effects": {
+            "retreatingShot": 5
+        }
+    },
+    {
+        "key": "boots_lacing_hone/retreating_shot",
+        "level": 6,
+        "integrity": -3,
+        "aspects": {
+            "honed": 6
+        },
+        "effects": {
+            "retreatingShot": 6
+        }
+    },
+    {
+        "key": "boots_lacing_hone/retreating_shot",
+        "level": 7,
+        "integrity": -3,
+        "aspects": {
+            "honed": 7
+        },
+        "effects": {
+            "retreatingShot": 7
+        }
+    },
+    {
+        "key": "boots_lacing_hone/retreating_shot",
+        "level": 8,
+        "integrity": -4,
+        "aspects": {
+            "honed": 8
+        },
+        "effects": {
+            "retreatingShot": 8
+        }
+    }
+]
+

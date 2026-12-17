@@ -1,0 +1,23 @@
+package io.github.createdelight.tetrainsight.integration.tetra.model;
+
+import java.util.List;
+
+public record EffectApplicabilityPathSnapshot(
+   List<EffectScope> scopes, List<EffectTrigger> triggers, EffectApplicabilityState previewState, String stackingTranslationKey, String evidenceTranslationKey
+) {
+   public EffectApplicabilityPathSnapshot(
+      List<EffectScope> scopes,
+      List<EffectTrigger> triggers,
+      EffectApplicabilityState previewState,
+      String stackingTranslationKey,
+      String evidenceTranslationKey
+   ) {
+      scopes = List.copyOf(scopes);
+      triggers = List.copyOf(triggers);
+      this.scopes = scopes;
+      this.triggers = triggers;
+      this.previewState = previewState;
+      this.stackingTranslationKey = stackingTranslationKey;
+      this.evidenceTranslationKey = evidenceTranslationKey;
+   }
+}

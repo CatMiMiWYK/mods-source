@@ -1,0 +1,57 @@
+{
+    "type": "tetra:default",
+    "key": "tetra.stats.dodge_energy_cost",
+    "contexts": [ "tetra:workbench", "tetra:holosphere" ],
+    "min": -100,
+    "max": 100,
+    "split": true,
+    "inverted": true,
+    "stat": {
+        "type": "tetra:multiply",
+        "stats": [
+            {
+                "type": "tetra:sum",
+                "stats": [
+                    {
+                        "type": "tetra:attribute",
+                        "attribute": "tetrawear:dodge_energy_cost"
+                    }
+                ],
+                "offset": -1
+            }
+        ],
+        "factor": 100
+    },
+    "label": {
+        "type": "tetra:basic",
+        "format": "percentage_signed",
+        "diff_format": "percentage",
+        "inverted": true
+    },
+    "tooltip": {
+        "type": "tetra:default",
+        "key": "tetra.stats.dodge_energy_cost.tooltip",
+        "stats": [
+            {
+                "type": "tetra:multiply",
+                "stats": [
+                    {
+                        "type": "tetra:sum",
+                        "stats": [
+                            {
+                                "type": "tetra:attribute",
+                                "attribute": "tetrawear:dodge_energy_cost"
+                            }
+                        ],
+                        "offset": -1
+                    }
+                ],
+                "factor": 100
+            }
+        ],
+        "formatters": [
+            { "type": "tetra:basic", "format": "percentage_signed" }
+        ]
+    },
+    "generateSorter": true
+}

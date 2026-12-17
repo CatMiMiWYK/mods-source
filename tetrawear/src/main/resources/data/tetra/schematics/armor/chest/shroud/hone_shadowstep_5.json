@@ -1,0 +1,27 @@
+{
+    "replace": true,
+    "slots": [ "chest/arms" ],
+    "materialSlotCount": 0,
+    "hone": true,
+    "rarity": "hone",
+    "displayType": "improvement",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 160,
+        "textureY": 16
+    },
+    "requirement": {
+        "type": "tetra:improvement",
+        "improvement": "shroud/shadowstep",
+        "level": 5
+    },
+    "outcomes": [
+        {
+            "experienceCost": 1,
+            "improvements": {
+                "shroud/shadowstep": 6
+            }
+        }
+    ]
+}
+

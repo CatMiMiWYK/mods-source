@@ -134,7 +134,9 @@ import com.inolia_zaicek.more_mod_tetra.Effect.MMT.Curios.DamageUp.CuriosAllDama
 import com.inolia_zaicek.more_mod_tetra.Effect.MMT.Curios.DamageUp.CuriosMagicDamageUp;
 import com.inolia_zaicek.more_mod_tetra.Effect.MMT.Curios.DamageUp.CuriosMeleeDamageUp;
 import com.inolia_zaicek.more_mod_tetra.Effect.MMT.Curios.DamageUp.CuriosProjectileDamageUp;
+import com.inolia_zaicek.more_mod_tetra.Effect.Azure.WardenKiller;
 import com.inolia_zaicek.more_mod_tetra.Effect.MMT.Curios.DamageUp.Iron.TOCuriosMagicDamageUp;
+import com.inolia_zaicek.more_mod_tetra.Effect.MMT.Curios.DamageUp.Iron.IronCuriosMagicDamageUp;
 import com.inolia_zaicek.more_mod_tetra.Effect.MMT.Edge.DragonBreathCombo;
 import com.inolia_zaicek.more_mod_tetra.Effect.MMT.Edge.DragonBreathEdge;
 import com.inolia_zaicek.more_mod_tetra.Effect.MMT.Edge.DragonBreathProficiency;
@@ -180,6 +182,52 @@ import com.inolia_zaicek.more_mod_tetra.Effect.MMT.Titan.TheCenturyGate;
 import com.inolia_zaicek.more_mod_tetra.Effect.MMT.Titan.ThoughWorldsApart;
 import com.inolia_zaicek.more_mod_tetra.Effect.MMT.Titan.ToEvernightsStars;
 import com.inolia_zaicek.more_mod_tetra.Effect.MMT.Titan.TorchTheLawsOfOld;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.IronSpellCastingEvent;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.IronSpellTetraActualImpl;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.MMTFreezeTetraEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.MMTManaSiphonTetraEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Finish.BloodStaffSocket;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Finish.EldritchStaffSocket;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Finish.EnderStaffSocket;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Finish.EvocationStaffSocket;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Finish.FireStaffSocket;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Finish.HolyStaffSocket;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Finish.IceStaffSocket;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Finish.LightningStaffSocket;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Finish.NatureStaffSocket;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Metal.ArcaneArcaneEdgeEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Metal.BloodArcaneEdgeEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Metal.CooldownArcaneEdgeEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Metal.EldritchArcaneEdgeEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Metal.EnderArcaneEdgeEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Metal.EvocationArcaneEdgeEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Metal.FireArcaneEdgeEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Metal.HolyArcaneEdgeEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Metal.IceArcaneEdgeEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Metal.LightningArcaneEdgeEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Metal.NatureArcaneEdgeEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Metal.ProtectionArcaneEdgeEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Fabric.BloodArcaneGuardEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Fabric.EldritchArcaneGuardEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Fabric.EnderArcaneGuardEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Fabric.EvocationArcaneGuardEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Fabric.FireArcaneGuardEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Fabric.HolyArcaneGuardEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Fabric.IceArcaneGuardEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Fabric.LightningArcaneGuardEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.Fabric.NatureArcaneGuardEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.FE.FantasyArcaneEdgeEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.FE.FantasyArcaneGuardEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.FE.FantasyShadow;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.FE.FantasyTrace;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.AF.AFIronSpellTetraActualImpl;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.AF.SoundArcaneEdgeEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.AF.SoundArcaneGuardEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.AF.SoundStaffSocket;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.TO.AquaArcaneEdgeEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.TO.AquaArcaneGuardEffect;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.TO.AquaStaffSocket;
+import com.inolia_zaicek.more_mod_tetra.Effect.IronSpell.TO.TOIronSpellTetraActualImpl;
 import com.inolia_zaicek.more_mod_tetra.ArmorEffect.Cataclysm.CursiumSuit;
 import com.inolia_zaicek.more_mod_tetra.ArmorEffect.Cataclysm.IgnitiumSuit;
 import com.inolia_zaicek.more_mod_tetra.Effect.Cataclysm.AbyssalCurse;
@@ -224,7 +272,6 @@ import com.inolia_zaicek.more_mod_tetra.Network.MMTNetworkHandler;
 import com.inolia_zaicek.more_mod_tetra.Register.MMTEffectsRegister;
 import com.inolia_zaicek.more_mod_tetra.Register.MoreModTetraItemRegister;
 import com.inolia_zaicek.more_mod_tetra.Register.MoreModTetraTab;
-import com.inolia_zaicek.more_mod_tetra.Util.MMTScrollHelper;
 import com.inolia_zaicek.more_mod_tetra.config.MMTConfig;
 import com.mojang.logging.LogUtils;
 import java.util.Arrays;
@@ -303,13 +350,53 @@ public class MoreModTetra {
       }
 
       if (ModList.get().isLoaded("irons_spellbooks")) {
+         NeoForge.EVENT_BUS.register(IronSpellCastingEvent.class);
+         NeoForge.EVENT_BUS.register(IronCuriosMagicDamageUp.class);
+         NeoForge.EVENT_BUS.register(MMTFreezeTetraEffect.class);
+         NeoForge.EVENT_BUS.register(MMTManaSiphonTetraEffect.class);
+         NeoForge.EVENT_BUS.register(FireArcaneEdgeEffect.class);
+         NeoForge.EVENT_BUS.register(IceArcaneEdgeEffect.class);
+         NeoForge.EVENT_BUS.register(LightningArcaneEdgeEffect.class);
+         NeoForge.EVENT_BUS.register(EvocationArcaneEdgeEffect.class);
+         NeoForge.EVENT_BUS.register(HolyArcaneEdgeEffect.class);
+         NeoForge.EVENT_BUS.register(BloodArcaneEdgeEffect.class);
+         NeoForge.EVENT_BUS.register(EnderArcaneEdgeEffect.class);
+         NeoForge.EVENT_BUS.register(NatureArcaneEdgeEffect.class);
+         NeoForge.EVENT_BUS.register(EldritchArcaneEdgeEffect.class);
+         NeoForge.EVENT_BUS.register(ProtectionArcaneEdgeEffect.class);
+         NeoForge.EVENT_BUS.register(CooldownArcaneEdgeEffect.class);
+         NeoForge.EVENT_BUS.register(ArcaneArcaneEdgeEffect.class);
+         NeoForge.EVENT_BUS.register(FireArcaneGuardEffect.class);
+         NeoForge.EVENT_BUS.register(IceArcaneGuardEffect.class);
+         NeoForge.EVENT_BUS.register(LightningArcaneGuardEffect.class);
+         NeoForge.EVENT_BUS.register(EvocationArcaneGuardEffect.class);
+         NeoForge.EVENT_BUS.register(HolyArcaneGuardEffect.class);
+         NeoForge.EVENT_BUS.register(BloodArcaneGuardEffect.class);
+         NeoForge.EVENT_BUS.register(EnderArcaneGuardEffect.class);
+         NeoForge.EVENT_BUS.register(NatureArcaneGuardEffect.class);
+         NeoForge.EVENT_BUS.register(EldritchArcaneGuardEffect.class);
+         NeoForge.EVENT_BUS.register(FireStaffSocket.class);
+         NeoForge.EVENT_BUS.register(IceStaffSocket.class);
+         NeoForge.EVENT_BUS.register(LightningStaffSocket.class);
+         NeoForge.EVENT_BUS.register(EvocationStaffSocket.class);
+         NeoForge.EVENT_BUS.register(HolyStaffSocket.class);
+         NeoForge.EVENT_BUS.register(BloodStaffSocket.class);
+         NeoForge.EVENT_BUS.register(EnderStaffSocket.class);
+         NeoForge.EVENT_BUS.register(NatureStaffSocket.class);
+         NeoForge.EVENT_BUS.register(EldritchStaffSocket.class);
       }
 
       if (ModList.get().isLoaded("traveloptics")) {
+         NeoForge.EVENT_BUS.register(AquaArcaneEdgeEffect.class);
+         NeoForge.EVENT_BUS.register(AquaArcaneGuardEffect.class);
+         NeoForge.EVENT_BUS.register(AquaStaffSocket.class);
          NeoForge.EVENT_BUS.register(TOCuriosMagicDamageUp.class);
       }
 
       if (ModList.get().isLoaded("familiarslib")) {
+         NeoForge.EVENT_BUS.register(SoundArcaneEdgeEffect.class);
+         NeoForge.EVENT_BUS.register(SoundArcaneGuardEffect.class);
+         NeoForge.EVENT_BUS.register(SoundStaffSocket.class);
       }
 
       if (ModList.get().isLoaded("malum")) {
@@ -366,6 +453,10 @@ public class MoreModTetra {
       }
 
       if (ModList.get().isLoaded("fantasy_ending")) {
+         NeoForge.EVENT_BUS.register(FantasyArcaneEdgeEffect.class);
+         NeoForge.EVENT_BUS.register(FantasyArcaneGuardEffect.class);
+         NeoForge.EVENT_BUS.register(FantasyShadow.class);
+         NeoForge.EVENT_BUS.register(FantasyTrace.class);
       }
 
       if (ModList.get().isLoaded("more_tetra_tools")) {
@@ -466,6 +557,7 @@ public class MoreModTetra {
       NeoForge.EVENT_BUS.register(CuriosProtect.class);
       NeoForge.EVENT_BUS.register(CuriosAllDamageUp.class);
       NeoForge.EVENT_BUS.register(CuriosMagicDamageUp.class);
+      NeoForge.EVENT_BUS.register(WardenKiller.class);
       NeoForge.EVENT_BUS.register(CuriosMeleeDamageUp.class);
       NeoForge.EVENT_BUS.register(CuriosProjectileDamageUp.class);
       NeoForge.EVENT_BUS.register(CuriosMagmaWalker.class);
@@ -532,6 +624,10 @@ public class MoreModTetra {
          }
 
          if (ModList.get().isLoaded("fantasy_ending")) {
+            FantasyArcaneEdgeEffect.init();
+            FantasyArcaneGuardEffect.init();
+            FantasyTrace.init();
+            FantasyShadow.init();
          }
 
          CuriosTotemEvent.init();
@@ -735,6 +831,55 @@ public class MoreModTetra {
                GhostSword.init();
                UnlimitedPhantasmalBladeWorks.init();
             }
+         }
+
+         if (ModList.get().isLoaded("irons_spellbooks")) {
+            IronSpellCastingEvent.init();
+            IronSpellTetraActualImpl.initClient();
+            ProtectionArcaneEdgeEffect.init();
+            CooldownArcaneEdgeEffect.init();
+            ArcaneArcaneEdgeEffect.init();
+            FireArcaneEdgeEffect.init();
+            IceArcaneEdgeEffect.init();
+            LightningArcaneEdgeEffect.init();
+            EvocationArcaneEdgeEffect.init();
+            HolyArcaneEdgeEffect.init();
+            BloodArcaneEdgeEffect.init();
+            EnderArcaneEdgeEffect.init();
+            NatureArcaneEdgeEffect.init();
+            EldritchArcaneEdgeEffect.init();
+            FireArcaneGuardEffect.init();
+            IceArcaneGuardEffect.init();
+            LightningArcaneGuardEffect.init();
+            EvocationArcaneGuardEffect.init();
+            HolyArcaneGuardEffect.init();
+            BloodArcaneGuardEffect.init();
+            EnderArcaneGuardEffect.init();
+            NatureArcaneGuardEffect.init();
+            EldritchArcaneGuardEffect.init();
+            FireStaffSocket.init();
+            IceStaffSocket.init();
+            LightningStaffSocket.init();
+            EvocationStaffSocket.init();
+            HolyStaffSocket.init();
+            BloodStaffSocket.init();
+            EnderStaffSocket.init();
+            NatureStaffSocket.init();
+            EldritchStaffSocket.init();
+         }
+
+         if (ModList.get().isLoaded("traveloptics")) {
+            AquaArcaneEdgeEffect.init();
+            AquaArcaneGuardEffect.init();
+            AquaStaffSocket.init();
+            TOIronSpellTetraActualImpl.initClient();
+         }
+
+         if (ModList.get().isLoaded("familiarslib")) {
+            SoundArcaneEdgeEffect.init();
+            SoundArcaneGuardEffect.init();
+            SoundStaffSocket.init();
+            AFIronSpellTetraActualImpl.initClient();
          }
 
          UndeadHydra.init();
@@ -1205,7 +1350,7 @@ public class MoreModTetra {
    }
 
    private ItemStack setupSchematic(String key, String details, String[] schematics, boolean isIntricate, int material, int tint, Integer... glyphs) {
-      MMTScrollHelper data = new MMTScrollHelper(
+      ScrollData data = new ScrollData(
          key,
          Optional.ofNullable(details),
          isIntricate,

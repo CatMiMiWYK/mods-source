@@ -7,6 +7,7 @@ import net.minecraft.core.Holder;
 import com.gametechbc.traveloptics.config.WeaponConfig;
 import com.gametechbc.traveloptics.init.TravelopticsItems;
 import com.github.L_Ender.cataclysm.init.ModEffect;
+import io.redspace.ironsspellbooks.api.item.weapons.ExtendedSwordItem;
 import io.redspace.ironsspellbooks.api.item.weapons.MagicSwordItem;
 import io.redspace.ironsspellbooks.api.registry.AttributeRegistry;
 import io.redspace.ironsspellbooks.api.registry.SpellDataRegistryHolder;
@@ -23,14 +24,22 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier.Operation;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Tier;
+import net.minecraft.world.item.component.ItemAttributeModifiers;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.Level;
 
 public class HarbingersWrathItem extends MagicSwordItem {
+   private static final HarbingersWrathItem.HarbingersWrathTier TIER = new HarbingersWrathItem.HarbingersWrathTier();
+
    public HarbingersWrathItem(SpellDataRegistryHolder[] imbuedSpells) {
-      super(new HarbingersWrathItem.HarbingersWrathTier(), ItemPropertiesHelper.hidden(1).rarity(TravelopticsItems.RARITY_MECHANIZED), imbuedSpells);
+      super(TIER, ItemPropertiesHelper.hidden(1).rarity(TravelopticsItems.RARITY_MECHANIZED), imbuedSpells);
+   }
+
+   @Override
+   public ItemAttributeModifiers getDefaultAttributeModifiers() {
+      return ExtendedSwordItem.createAttributes(TIER);
    }
 
    public boolean canBeDepleted() {
@@ -93,15 +102,15 @@ public class HarbingersWrathItem extends MagicSwordItem {
          return net.minecraft.tags.BlockTags.INCORRECT_FOR_NETHERITE_TOOL;
       }
       public int getUses() {
-         return 2250;
+         return (Integer)WeaponConfig.harbingersWrathDurability.get();
       }
 
       public float getSpeed() {
-         return -2.8F;
+         return (float)(-2.8 * (Double)WeaponConfig.harbingersWrathAttackSpeedMultiplier.get());
       }
 
       public float getAttackDamageBonus() {
-         return 19.0F;
+         return (float)(19.0 * (Double)WeaponConfig.harbingersWrathDamageMultiplier.get());
       }
 
       public int getLevel() {

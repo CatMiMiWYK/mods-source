@@ -1,0 +1,28 @@
+{
+    "replace": true,
+    "slots": ["boots/lining"],
+    "materialSlotCount": 1,
+    "displayType": "major",
+    "glyph": {
+        "textureLocation": "tetrawear:textures/gui/glyphs.png",
+        "textureX": 144
+    },
+    "translation": {
+        "durability": 1,
+        "integrity": 3
+    },
+    "outcomes": [
+        {
+            "materials": [ "tetra:fabric/", "tetra:misc/forged_mesh" ],
+            "countFactor": 2,
+            "moduleKey": "armor/boots/standard_lining",
+            "moduleVariant": "standard_lining/"
+        },
+        {
+            "materials": [ "tetra:fibre/" ],
+            "countFactor": 4,
+            "moduleKey": "armor/boots/standard_lining",
+            "moduleVariant": "standard_lining/"
+        }
+    ]
+}

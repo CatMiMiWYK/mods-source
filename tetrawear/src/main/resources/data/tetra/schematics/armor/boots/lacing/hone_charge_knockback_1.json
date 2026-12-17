@@ -1,0 +1,45 @@
+{
+    "replace": true,
+    "slots": [
+        "boots/attachment"
+    ],
+    "materialSlotCount": 0,
+    "hone": true,
+    "rarity": "hone",
+    "displayType": "major",
+    "glyph": {
+        "textureX": 32,
+        "textureY": 240
+    },
+    "requirement": {
+        "type": "tetra:and",
+        "requirements": [
+            {
+                "type": "tetra:module",
+                "module": "armor/boots/lacing"
+            },
+            {
+                "type": "tetra:aspect",
+                "aspect": "fit_charge",
+                "level": {
+                    "min": 1
+                }
+            },
+            {
+                "type": "tetra:not",
+                "requirement": {
+                    "type": "tetra:improvement",
+                    "improvement": "boots_lacing_hone/charge_knockback"
+                }
+            }
+        ]
+    },
+    "outcomes": [
+        {
+            "experienceCost": 1,
+            "improvements": {
+                "boots_lacing_hone/charge_knockback": 1
+            }
+        }
+    ]
+}
