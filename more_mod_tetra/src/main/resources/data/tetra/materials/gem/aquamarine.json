@@ -19,7 +19,7 @@
         "crude"
     ],
     "material": {
-        "tag": "forge:gems/aquamarine"
+        "tag": "c:gems/aquamarine"
     },
     "requiredTools": {
         "hammer_dig": "minecraft:stone"

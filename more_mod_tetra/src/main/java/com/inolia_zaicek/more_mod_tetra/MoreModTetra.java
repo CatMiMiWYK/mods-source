@@ -272,6 +272,7 @@ import com.inolia_zaicek.more_mod_tetra.Network.MMTNetworkHandler;
 import com.inolia_zaicek.more_mod_tetra.Register.MMTEffectsRegister;
 import com.inolia_zaicek.more_mod_tetra.Register.MoreModTetraItemRegister;
 import com.inolia_zaicek.more_mod_tetra.Register.MoreModTetraTab;
+import com.inolia_zaicek.more_mod_tetra.Util.MMTCompat;
 import com.inolia_zaicek.more_mod_tetra.config.MMTConfig;
 import com.mojang.logging.LogUtils;
 import java.util.Arrays;
@@ -437,7 +438,7 @@ public class MoreModTetra {
       if (ModList.get().isLoaded("botania")) {
       }
 
-      if (ModList.get().isLoaded("alexscaves")) {
+      if (MMTCompat.isAlexscaves()) {
       }
 
       if (ModList.get().isLoaded("l2complements")) {
@@ -769,7 +770,7 @@ public class MoreModTetra {
          if (ModList.get().isLoaded("l2complements")) {
          }
 
-         if (ModList.get().isLoaded("alexscaves")) {
+         if (MMTCompat.isAlexscaves()) {
             Extinction.init();
             DeepDarkFantasy.init();
          }

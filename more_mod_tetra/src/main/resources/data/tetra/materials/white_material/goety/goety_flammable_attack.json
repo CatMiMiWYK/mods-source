@@ -24,7 +24,7 @@
   ],
   "material": {
     "items": [
-      "minecraft:grass"
+      "minecraft:short_grass"
     ]
   },
   "effects" : {

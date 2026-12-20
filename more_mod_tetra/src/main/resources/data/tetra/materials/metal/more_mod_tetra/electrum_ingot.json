@@ -19,7 +19,7 @@
         "default"
     ],
     "material": {
-        "tag": "forge:ingots/electrum"
+        "tag": "c:ingots/electrum"
     },
     "effects" : {
         "more_mod_tetra:defeat_demons": 10

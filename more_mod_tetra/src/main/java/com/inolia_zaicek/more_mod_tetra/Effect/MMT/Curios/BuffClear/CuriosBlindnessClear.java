@@ -4,9 +4,11 @@ import net.minecraft.core.registries.BuiltInRegistries;
 
 import com.inolia_zaicek.more_mod_tetra.Effect.EffectGuiStats;
 import com.inolia_zaicek.more_mod_tetra.Util.MMTCuriosHelper;
+import com.inolia_zaicek.more_mod_tetra.Util.MMTCompat;
 import com.inolia_zaicek.more_mod_tetra.config.MMTConfig;
 import java.util.Objects;
 import java.util.Set;
+import net.minecraft.core.Holder;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffects;
@@ -176,26 +178,26 @@ public class CuriosBlindnessClear {
             livingEntity.removeEffect(BuiltInRegistries.MOB_EFFECT.getHolder(ResourceLocation.fromNamespaceAndPath("goety", "doom")).orElseThrow());
          }
 
-         if (ModList.get().isLoaded("alexscaves")
-            && livingEntity.hasEffect(
-               BuiltInRegistries.MOB_EFFECT.getHolder(ResourceLocation.fromNamespaceAndPath("alexscaves", "magnetizing")).orElseThrow()
-            )
+         Holder<MobEffect> alexscavesMagnetizing = MMTCompat.alexscavesEffect("magnetizing");
+         if (MMTCompat.isAlexscaves()
+            && alexscavesMagnetizing != null
+            && livingEntity.hasEffect(alexscavesMagnetizing)
             && (
                effects.contains(EffectGuiStats.alexscaves_magnetizing_clear_Effect)
                   || effects.contains(EffectGuiStats.curios_alexscaves_magnetizing_clear_Effect)
             )) {
-            livingEntity.removeEffect(
-               BuiltInRegistries.MOB_EFFECT.getHolder(ResourceLocation.fromNamespaceAndPath("alexscaves", "magnetizing")).orElseThrow()
-            );
+            livingEntity.removeEffect(alexscavesMagnetizing);
          }
 
-         if (ModList.get().isLoaded("alexscaves")
-            && livingEntity.hasEffect(BuiltInRegistries.MOB_EFFECT.getHolder(ResourceLocation.fromNamespaceAndPath("alexscaves", "irradiated")).orElseThrow())
+         Holder<MobEffect> alexscavesIrradiated = MMTCompat.alexscavesEffect("irradiated");
+         if (MMTCompat.isAlexscaves()
+            && alexscavesIrradiated != null
+            && livingEntity.hasEffect(alexscavesIrradiated)
             && (
                effects.contains(EffectGuiStats.alexscaves_irradiated_clear_Effect)
                   || effects.contains(EffectGuiStats.curios_alexscaves_irradiated_clear_Effect)
             )) {
-            livingEntity.removeEffect(BuiltInRegistries.MOB_EFFECT.getHolder(ResourceLocation.fromNamespaceAndPath("alexscaves", "irradiated")).orElseThrow());
+            livingEntity.removeEffect(alexscavesIrradiated);
          }
 
          if (ModList.get().isLoaded("aether")

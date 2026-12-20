@@ -9,6 +9,7 @@ import com.inolia_zaicek.more_mod_tetra.Effect.EffectGuiStats;
 import com.inolia_zaicek.more_mod_tetra.Register.MoreModTetraItemRegister;
 import com.inolia_zaicek.more_mod_tetra.Util.MMTCuriosHelper;
 import com.inolia_zaicek.more_mod_tetra.Util.MMTCuriousHelper;
+import com.inolia_zaicek.more_mod_tetra.Util.MMTCompat;
 import com.inolia_zaicek.more_mod_tetra.Util.MMTUtil;
 import com.inolia_zaicek.more_mod_tetra.config.MMTConfig;
 import java.util.Arrays;
@@ -229,30 +230,26 @@ public class ModularAmulet extends ModularItem implements ICurioItem {
                livingEntity.removeEffect(BuiltInRegistries.MOB_EFFECT.getHolder(ResourceLocation.fromNamespaceAndPath("goety", "doom")).orElseThrow());
             }
 
-            if (ModList.get().isLoaded("alexscaves")
-               && livingEntity.hasEffect(
-                  BuiltInRegistries.MOB_EFFECT.getHolder(ResourceLocation.fromNamespaceAndPath("alexscaves", "magnetizing")).orElseThrow()
-               )
+            Holder<MobEffect> alexscavesMagnetizing = MMTCompat.alexscavesEffect("magnetizing");
+            if (MMTCompat.isAlexscaves()
+               && alexscavesMagnetizing != null
+               && livingEntity.hasEffect(alexscavesMagnetizing)
                && (
                   effects.contains(EffectGuiStats.alexscaves_magnetizing_clear_Effect)
                      || effects.contains(EffectGuiStats.curios_alexscaves_magnetizing_clear_Effect)
                )) {
-               livingEntity.removeEffect(
-                  BuiltInRegistries.MOB_EFFECT.getHolder(ResourceLocation.fromNamespaceAndPath("alexscaves", "magnetizing")).orElseThrow()
-               );
+               livingEntity.removeEffect(alexscavesMagnetizing);
             }
 
-            if (ModList.get().isLoaded("alexscaves")
-               && livingEntity.hasEffect(
-                  BuiltInRegistries.MOB_EFFECT.getHolder(ResourceLocation.fromNamespaceAndPath("alexscaves", "irradiated")).orElseThrow()
-               )
+            Holder<MobEffect> alexscavesIrradiated = MMTCompat.alexscavesEffect("irradiated");
+            if (MMTCompat.isAlexscaves()
+               && alexscavesIrradiated != null
+               && livingEntity.hasEffect(alexscavesIrradiated)
                && (
                   effects.contains(EffectGuiStats.alexscaves_irradiated_clear_Effect)
                      || effects.contains(EffectGuiStats.curios_alexscaves_irradiated_clear_Effect)
                )) {
-               livingEntity.removeEffect(
-                  BuiltInRegistries.MOB_EFFECT.getHolder(ResourceLocation.fromNamespaceAndPath("alexscaves", "irradiated")).orElseThrow()
-               );
+               livingEntity.removeEffect(alexscavesIrradiated);
             }
 
             if (ModList.get().isLoaded("aether")

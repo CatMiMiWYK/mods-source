@@ -19,7 +19,7 @@
         "default"
     ],
     "material": {
-        "tag": "forge:ingots/hop_graphite"
+        "tag": "c:ingots/hop_graphite"
     },
     "requiredTools": {
         "hammer_dig": "minecraft:stone"

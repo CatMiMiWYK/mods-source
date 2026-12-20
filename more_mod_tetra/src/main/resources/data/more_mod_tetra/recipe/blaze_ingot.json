@@ -1,20 +1,20 @@
 {
-    "type": "minecraft:crafting_shaped",
-    "pattern": [
-        " A ",
-        "ABA",
-        " A "
+    ttypet: tminecraft:crafting_shapedt,
+    tpatternt: [
+        t A t,
+        tABAt,
+        t A t
     ],
-    "key": {
-        "A": {
-            "item": "minecraft:blaze_powder"
+    tkeyt: {
+        tAt: {
+            titemt: tminecraft:blaze_powdert
         },
-        "B": {
-            "tag": "forge:ingots"
+        tBt: {
+            ttagt: tforge:ingotst
         }
     },
-    "result": {
-        "id": "more_mod_tetra:blaze_ingot",
-        "count": 1
+    tresultt: {
+        tidt: tmore_mod_tetra:blaze_ingott,
+        tcountt: 1
     }
 }

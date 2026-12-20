@@ -1,20 +1,20 @@
 {
-    "type": "minecraft:crafting_shaped",
-    "pattern": [
-        " A ",
-        "ABA",
-        " A "
+    ttypet: tminecraft:crafting_shapedt,
+    tpatternt: [
+        t A t,
+        tABAt,
+        t A t
     ],
-    "key": {
-        "A": {
-            "item": "minecraft:ice"
+    tkeyt: {
+        tAt: {
+            titemt: tminecraft:icet
         },
-        "B": {
-            "tag": "forge:ingots"
+        tBt: {
+            ttagt: tforge:ingotst
         }
     },
-    "result": {
-        "id": "more_mod_tetra:blue_ice_ingot",
-        "count": 1
+    tresultt: {
+        tidt: tmore_mod_tetra:blue_ice_ingott,
+        tcountt: 1
     }
 }

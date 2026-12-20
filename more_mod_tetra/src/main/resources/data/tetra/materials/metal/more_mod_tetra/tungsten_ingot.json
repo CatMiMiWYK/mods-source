@@ -19,7 +19,7 @@
         "default"
     ],
     "material": {
-        "tag": "forge:ingots/tungsten"
+        "tag": "c:ingots/tungsten"
     },
     "requiredTools": {
         "hammer_dig": "minecraft:stone"

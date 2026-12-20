@@ -19,7 +19,7 @@
         "default"
     ],
     "material": {
-        "tag": "forge:ingots/silver"
+        "tag": "c:ingots/silver"
     },
     "effects" : {
         "more_mod_tetra:defeat_demons": 15

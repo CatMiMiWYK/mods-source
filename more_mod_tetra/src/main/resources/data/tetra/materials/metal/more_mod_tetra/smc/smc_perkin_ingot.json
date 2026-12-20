@@ -30,8 +30,8 @@
     },
     "conditions": [
         {
-            "type": "neoforge:mod_loaded",
-            "modid": "smc"
+            "type": "neoforge:item_exists",
+            "item": "smc:perkin_ingot"
         }
     ]
 }

@@ -19,7 +19,7 @@
         "crude"
     ],
     "material": {
-        "tag": "forge:gems/jade"
+        "tag": "c:gems/jade"
     },
     "requiredTools": {
         "hammer_dig": "minecraft:stone"

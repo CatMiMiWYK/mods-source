@@ -19,7 +19,7 @@
         "default"
     ],
     "material": {
-        "tag": "forge:ingots/iridium"
+        "tag": "c:ingots/iridium"
     },
     "requiredTools": {
         "hammer_dig": "minecraft:stone"

@@ -9,6 +9,7 @@ import com.inolia_zaicek.more_mod_tetra.Effect.EffectGuiStats;
 import com.inolia_zaicek.more_mod_tetra.Register.MoreModTetraItemRegister;
 import com.inolia_zaicek.more_mod_tetra.Util.MMTCuriosHelper;
 import com.inolia_zaicek.more_mod_tetra.Util.MMTCuriousHelper;
+import com.inolia_zaicek.more_mod_tetra.Util.MMTCompat;
 import com.inolia_zaicek.more_mod_tetra.Util.MMTUtil;
 import com.inolia_zaicek.more_mod_tetra.config.MMTConfig;
 import java.util.Arrays;
@@ -362,10 +363,11 @@ public class ModularWhiteContainer extends ModularItem implements ICurioItem {
                   );
                }
 
-               if (ModList.get().isLoaded("alexscaves") && effects.contains(EffectGuiStats.curios_alexscaves_deepsight_Effect)) {
+               Holder<MobEffect> alexscavesDeepsight = MMTCompat.alexscavesEffect("deepsight");
+               if (MMTCompat.isAlexscaves() && alexscavesDeepsight != null && effects.contains(EffectGuiStats.curios_alexscaves_deepsight_Effect)) {
                   livingEntity.addEffect(
                      new MobEffectInstance(
-                        BuiltInRegistries.MOB_EFFECT.getHolder(ResourceLocation.fromNamespaceAndPath("alexscaves", "deepsight")).orElseThrow(), 400, 0
+                        alexscavesDeepsight, 400, 0
                      )
                   );
                }

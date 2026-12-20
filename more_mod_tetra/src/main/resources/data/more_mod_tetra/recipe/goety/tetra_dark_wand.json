@@ -1,39 +1,39 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "neoforge:conditions": [
+  ttypet: tminecraft:crafting_shapedt,
+  tneoforge:conditionst: [
     {
-      "type": "neoforge:mod_loaded",
-      "modid": "goety"
+      ttypet: tneoforge:mod_loadedt,
+      tmodidt: tgoetyt
     }
   ],
-  "pattern":
+  tpatternt:
   [
-    " et",
-    " me",
-    "c  "
+    t ett,
+    t met,
+    tc  t
   ],
-  "key":
+  tkeyt:
   {
-    "t":
+    ttt:
     {
-      "item": "goety:empty_focus"
+      titemt: tgoety:empty_focust
     },
-    "e":
+    tet:
     {
-      "tag": "forge:gems/lapis"
+      ttagt: tforge:gems/lapist
     },
-    "m":
+    tmt:
     {
-      "item": "goety:magic_fabric"
+      titemt: tgoety:magic_fabrict
     },
-    "c":
+    tct:
     {
-      "item": "goety:haunted_planks"
+      titemt: tgoety:haunted_plankst
     }
   },
-  "result":
+  tresultt:
   {
-    "id": "more_mod_tetra:tetra_dark_wand",
-    "count": 1
+    tidt: tmore_mod_tetra:tetra_dark_wandt,
+    tcountt: 1
   }
 }

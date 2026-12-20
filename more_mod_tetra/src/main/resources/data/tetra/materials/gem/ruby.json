@@ -19,7 +19,7 @@
         "crude"
     ],
     "material": {
-        "tag": "forge:gems/ruby"
+        "tag": "c:gems/ruby"
     },
     "requiredTools": {
         "hammer_dig": "minecraft:stone"

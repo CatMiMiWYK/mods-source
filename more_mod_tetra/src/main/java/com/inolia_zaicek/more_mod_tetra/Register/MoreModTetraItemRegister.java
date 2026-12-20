@@ -331,6 +331,7 @@ public class MoreModTetraItemRegister {
       IceAndFireITEM, "lightning_dragonbone", () -> new Item(new Properties().stacksTo(64))
    );
    public static final DeferredHolder<Item, ? extends Item> GhostCore = registerCommonMaterials(IceAndFireITEM, "ghost_core", () -> new Item(new Properties().stacksTo(64)));
+   public static final DeferredHolder<Item, ? extends Item> MonstrousCore = registerCommonMaterials(CataclysmITEM, "monstrous_core", () -> new Item(new Properties().stacksTo(64)));
    public static final DeferredHolder<Item, ? extends Item> EvilCore = registerCommonMaterials(EnigmaticlegacyITEM, "evil_core", () -> new Item(new Properties().stacksTo(64)));
    public static final DeferredHolder<Item, ? extends Item> EtheriumCore = registerCommonMaterials(
       EnigmaticlegacyITEM, "etherium_core", () -> new Item(new Properties().stacksTo(64))
@@ -424,7 +425,7 @@ public class MoreModTetraItemRegister {
          EnigmaticlegacyITEM.register(bus);
       }
 
-      if (ModList.get().isLoaded("alexscaves")) {
+      if (ModList.get().isLoaded("alexscaves") || ModList.get().isLoaded("alexscavesup")) {
          AlexsCavesITEM.register(bus);
       }
 

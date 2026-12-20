@@ -19,7 +19,7 @@
         "default"
     ],
     "material": {
-        "tag": "forge:ingots/steel"
+        "tag": "c:ingots/steel"
     },
     "requiredTools": {
         "hammer_dig": "minecraft:stone"

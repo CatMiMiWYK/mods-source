@@ -5,9 +5,11 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import com.inolia_zaicek.more_mod_tetra.Effect.EffectGuiStats;
 import com.inolia_zaicek.more_mod_tetra.Util.MMTCuriosHelper;
 import com.inolia_zaicek.more_mod_tetra.Util.MMTEffectHelper;
+import com.inolia_zaicek.more_mod_tetra.Util.MMTCompat;
 import com.inolia_zaicek.more_mod_tetra.config.MMTConfig;
 import java.util.Objects;
 import java.util.Set;
+import net.minecraft.core.Holder;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;
@@ -437,11 +439,13 @@ public class CuriosStrength {
             );
          }
 
-         if (ModList.get().isLoaded("alexscaves")
+         Holder<MobEffect> alexscavesDeepsight = MMTCompat.alexscavesEffect("deepsight");
+         if (MMTCompat.isAlexscaves()
+            && alexscavesDeepsight != null
             && MMTEffectHelper.getInstance().getMainOffHandMaxEffectLevel(livingEntity, EffectGuiStats.alexscaves_deepsight_Effect) > 0) {
             livingEntity.addEffect(
                new MobEffectInstance(
-                  BuiltInRegistries.MOB_EFFECT.getHolder(ResourceLocation.fromNamespaceAndPath("alexscaves", "deepsight")).orElseThrow(),
+                  alexscavesDeepsight,
                   400,
                   MMTEffectHelper.getInstance().getMainOffHandMaxEffectLevel(livingEntity, EffectGuiStats.alexscaves_deepsight_Effect) - 1
                )
@@ -771,10 +775,11 @@ public class CuriosStrength {
                );
             }
 
-            if (ModList.get().isLoaded("alexscaves") && effects.contains(EffectGuiStats.curios_alexscaves_deepsight_Effect)) {
+            Holder<MobEffect> alexscavesDeepsightCurio = MMTCompat.alexscavesEffect("deepsight");
+            if (MMTCompat.isAlexscaves() && alexscavesDeepsightCurio != null && effects.contains(EffectGuiStats.curios_alexscaves_deepsight_Effect)) {
                livingEntity.addEffect(
                   new MobEffectInstance(
-                     BuiltInRegistries.MOB_EFFECT.getHolder(ResourceLocation.fromNamespaceAndPath("alexscaves", "deepsight")).orElseThrow(), 400, 0
+                     alexscavesDeepsightCurio, 400, 0
                   )
                );
             }

@@ -18,7 +18,7 @@
     "summon"
   ],
   "material": {
-    "tag": "forge:heads"
+    "tag": "c:heads"
   },
   "attributes": {
     "**irons_spellbooks:spell_power": 0.05,

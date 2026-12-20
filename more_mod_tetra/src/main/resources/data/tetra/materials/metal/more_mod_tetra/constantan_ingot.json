@@ -19,7 +19,7 @@
         "default"
     ],
     "material": {
-        "tag": "forge:ingots/constantan"
+        "tag": "c:ingots/constantan"
     },
     "requiredTools": {
         "hammer_dig": "minecraft:stone"

@@ -19,7 +19,7 @@
         "default"
     ],
     "material": {
-        "tag": "forge:ingots/platinum"
+        "tag": "c:ingots/platinum"
     },
     "requiredTools": {
         "hammer_dig": "minecraft:stone"

@@ -1,9 +1,9 @@
 {
-    "type": "minecraft:stonecutting",
-    "count": 2,
-    "group": "more_mod_tetra_glass_shard",
-    "ingredient": {
-        "tag": "forge:glass"
+    ttypet: tminecraft:stonecuttingt,
+    tcountt: 2,
+    tgroupt: tmore_mod_tetra_glass_shardt,
+    tingredientt: {
+        ttagt: tforge:glasst
     },
-    "result": "more_mod_tetra:glass_shard"
+    tresultt: tmore_mod_tetra:glass_shardt
 }

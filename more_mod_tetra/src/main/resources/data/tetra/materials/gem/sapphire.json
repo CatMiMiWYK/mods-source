@@ -19,7 +19,7 @@
         "crude"
     ],
     "material": {
-        "tag": "forge:gems/sapphire"
+        "tag": "c:gems/sapphire"
     },
     "requiredTools": {
         "hammer_dig": "minecraft:stone"

@@ -19,7 +19,7 @@
         "default"
     ],
     "material": {
-        "tag": "forge:ingots/uranium"
+        "tag": "c:ingots/uranium"
     },
     "requiredTools": {
         "hammer_dig": "minecraft:stone"

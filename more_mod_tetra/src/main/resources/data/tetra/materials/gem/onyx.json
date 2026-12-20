@@ -19,7 +19,7 @@
         "crude"
     ],
     "material": {
-        "tag": "forge:gems/onyx"
+        "tag": "c:gems/onyx"
     },
     "requiredTools": {
         "hammer_dig": "minecraft:stone"
