@@ -34,5 +34,11 @@
             "type": "neoforge:item_exists",
             "item": "smc:frostium_ingot"
         }
+    ],
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:item_exists",
+            "item": "smc:frostium_ingot"
+        }
     ]
 }

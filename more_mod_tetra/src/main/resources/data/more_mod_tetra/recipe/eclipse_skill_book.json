@@ -1,9 +1,11 @@
 {
-    "type": "minecraft:stonecutting",
+  "type": "minecraft:stonecutting",
+  "group": "more_mod_tetra_eclipse_skill_book",
+  "ingredient": {
+    "item": "minecraft:nether_star"
+  },
+  "result": {
     "count": 2,
-    "group": "more_mod_tetra_eclipse_skill_book",
-    "ingredient": {
-        "item": "minecraft:nether_star"
-    },
-    "result": "more_mod_tetra:eclipse_skill_book"
+    "id": "more_mod_tetra:eclipse_skill_book"
+  }
 }

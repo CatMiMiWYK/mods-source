@@ -1,20 +1,20 @@
 {
-    ttypet: tminecraft:crafting_shapedt,
-    tpatternt: [
-        t A t,
-        tABAt,
-        t A t
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        " A ",
+        "ABA",
+        " A "
     ],
-    tkeyt: {
-        tBt: {
-            titemt: tminecraft:wither_roset
+    "key": {
+        "B": {
+            "item": "minecraft:wither_rose"
         },
-        tAt: {
-            ttagt: tforge:ingotst
+        "A": {
+            "tag": "c:ingots"
         }
     },
-    tresultt: {
-        tidt: tmore_mod_tetra:wither_ingott,
-        tcountt: 4
+    "result": {
+        "id": "more_mod_tetra:wither_ingot",
+        "count": 4
     }
 }

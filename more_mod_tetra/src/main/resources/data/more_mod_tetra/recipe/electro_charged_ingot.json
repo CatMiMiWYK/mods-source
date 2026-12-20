@@ -1,20 +1,20 @@
 {
-    ttypet: tminecraft:crafting_shapedt,
-    tpatternt: [
-        t A t,
-        tABAt,
-        t A t
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        " A ",
+        "ABA",
+        " A "
     ],
-    tkeyt: {
-        tAt: {
-            titemt: tminecraft:lightning_rodt
+    "key": {
+        "A": {
+            "item": "minecraft:lightning_rod"
         },
-        tBt: {
-            ttagt: tforge:ingotst
+        "B": {
+            "tag": "c:ingots"
         }
     },
-    tresultt: {
-        tidt: tmore_mod_tetra:electro_charged_ingott,
-        tcountt: 1
+    "result": {
+        "id": "more_mod_tetra:electro_charged_ingot",
+        "count": 1
     }
 }

@@ -1,16 +1,16 @@
 {
-    ttypet: tminecraft:crafting_shapelesst,
-    tcategoryt: tmisct,
-    tingredientst: [
+    "type": "minecraft:crafting_shapeless",
+    "category": "misc",
+    "ingredients": [
         {
-            titemt: tminecraft:dragon_breatht
+            "item": "minecraft:dragon_breath"
         },
         {
-            ttagt: tforge:ingotst
+            "tag": "c:ingots"
         }
     ],
-    tresultt: {
-        tidt: tmore_mod_tetra:dragon_breath_ingott,
-        tcountt: 1
+    "result": {
+        "id": "more_mod_tetra:dragon_breath_ingot",
+        "count": 1
     }
 }

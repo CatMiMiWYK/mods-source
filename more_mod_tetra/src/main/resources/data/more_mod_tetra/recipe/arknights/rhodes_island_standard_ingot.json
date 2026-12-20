@@ -1,26 +1,26 @@
 {
-    ttypet: tminecraft:crafting_shapedt,
-    tpatternt: [
-        tAAAt,
-        tA#At,
-        tAAAt
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "AAA",
+        "A#A",
+        "AAA"
     ],
-    tkeyt: {
-        t#t: {
-            titemt: tmore_mod_tetra:attainment_pointt
+    "key": {
+        "#": {
+            "item": "more_mod_tetra:attainment_point"
         },
-        tAt: {
-            ttagt: tforge:ingotst
+        "A": {
+            "tag": "c:ingots"
         }
     },
-    tresultt: {
-        tidt: tmore_mod_tetra:rhodes_island_standard_ingott,
-        tcountt: 8
+    "result": {
+        "id": "more_mod_tetra:rhodes_island_standard_ingot",
+        "count": 8
     },
-    tneoforge:conditionst: [
+    "neoforge:conditions": [
         {
-            ttypet: tneoforge:mod_loadedt,
-            tmodidt: ttorchesbecomesunlightt
+            "type": "neoforge:mod_loaded",
+            "modid": "torchesbecomesunlight"
         }
     ]
 }

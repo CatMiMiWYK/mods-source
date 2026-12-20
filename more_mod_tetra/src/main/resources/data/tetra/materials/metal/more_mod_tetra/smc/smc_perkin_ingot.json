@@ -33,5 +33,11 @@
             "type": "neoforge:item_exists",
             "item": "smc:perkin_ingot"
         }
+    ],
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:item_exists",
+            "item": "smc:perkin_ingot"
+        }
     ]
 }

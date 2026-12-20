@@ -32,5 +32,11 @@
             "type": "neoforge:item_exists",
             "item": "smc:perfrostite_ingot"
         }
+    ],
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:item_exists",
+            "item": "smc:perfrostite_ingot"
+        }
     ]
 }
