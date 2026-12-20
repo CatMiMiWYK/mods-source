@@ -8954,6 +8954,7 @@
 
 
   "item.more_mod_tetra.tetra_mmt_bow":"Modular Universal Bow",
+  "item.more_mod_tetra.modular_mmt_bow": "MMT Modular Bow",
   "tooltip.more_mod_tetra.tetra_mmt_bow.text": "Requires modification to be used. As it inherits the bow item type, it can be recognized by mods like Deification and used by entities like maids.",
 
   "tetra.slot.modular_mmt_bow/stave": "Stave",

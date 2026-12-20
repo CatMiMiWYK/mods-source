@@ -5,11 +5,11 @@
         },
         "item": "more_mod_tetra:modular_mmt_bow",
         "modules": {
-            "bow/stave": [ "modular_mmt_bow/straight_stave", "straight_stave/stick" ],
-            "bow/string": [ "modular_mmt_bow/basic_string", "basic_string/string" ]
+            "modular_mmt_bow/stave": [ "modular_mmt_bow/straight_stave", "straight_stave/stick" ],
+            "modular_mmt_bow/string": [ "modular_mmt_bow/basic_string", "basic_string/string" ]
         },
         "improvements": {
-            "bow/stave:stave/wrap/string": 0
+            "modular_mmt_bow/stave:stave/wrap/string": 0
         }
     }
 ]

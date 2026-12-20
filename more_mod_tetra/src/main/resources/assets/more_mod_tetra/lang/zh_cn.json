@@ -9090,6 +9090,7 @@
 
 
 "item.more_mod_tetra.tetra_mmt_bow":"可改装通用弓",
+"item.more_mod_tetra.modular_mmt_bow": "MMT 模块化弓",
 "tooltip.more_mod_tetra.tetra_mmt_bow.text": "需要改造后才能使用，由于继承了弓类型物品，故而可以被神化等模组正常识别，且可以被女仆等实体使用",
 
   "tetra.slot.modular_mmt_bow/stave": "弓材",
