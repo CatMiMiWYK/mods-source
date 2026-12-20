@@ -7,7 +7,7 @@
     "inverted": true,
     "stat": {
         "type": "tetra:attribute",
-        "attribute": "forge:nametag_distance",
+        "attribute": "neoforge:name_tag_distance",
         "ignoreBase": true
     },
     "label": {
@@ -25,7 +25,7 @@
                 "stats": [
                     {
                         "type": "tetra:attribute",
-                        "attribute": "forge:nametag_distance",
+                        "attribute": "neoforge:name_tag_distance",
                         "ignoreBase": true
                     }
                 ],

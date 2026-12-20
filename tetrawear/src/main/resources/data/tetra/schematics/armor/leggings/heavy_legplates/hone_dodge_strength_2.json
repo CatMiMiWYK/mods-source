@@ -14,7 +14,7 @@
         "requirements": [
             {
                 "type": "tetra:improvement",
-                "improvement": "heavy_legplates_hone/attack_speed",
+                "improvement": "heavy_legplates_hone/dodge_strength",
                 "level": 1
             },
             {
@@ -30,7 +30,7 @@
                 "hammer_dig": "minecraft:gold"
             },
             "improvements": {
-                "heavy_legplates_hone/attack_speed": 2
+                "heavy_legplates_hone/dodge_strength": 2
             }
         }
     ]

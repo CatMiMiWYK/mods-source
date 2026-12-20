@@ -13,7 +13,7 @@
                 "stats": [
                     {
                         "type": "tetra:attribute",
-                        "attribute": "forge:swim_speed"
+                        "attribute": "neoforge:swim_speed"
                     }
                 ],
                 "offset": -1
@@ -38,7 +38,7 @@
                         "stats": [
                             {
                                 "type": "tetra:attribute",
-                                "attribute": "forge:swim_speed"
+                                "attribute": "neoforge:swim_speed"
                             }
                         ],
                         "offset": -1

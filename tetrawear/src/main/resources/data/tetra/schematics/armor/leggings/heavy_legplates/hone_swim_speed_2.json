@@ -14,7 +14,7 @@
         "requirements": [
             {
                 "type": "tetra:improvement",
-                "improvement": "heavy_legplates_hone/harvest_speed",
+                "improvement": "heavy_legplates_hone/swim_speed",
                 "level": 1
             },
             {
@@ -30,7 +30,7 @@
                 "hammer_dig": "minecraft:gold"
             },
             "improvements": {
-                "heavy_legplates_hone/harvest_speed": 2
+                "heavy_legplates_hone/swim_speed": 2
             }
         }
     ]

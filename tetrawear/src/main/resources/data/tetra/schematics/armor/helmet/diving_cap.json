@@ -11,7 +11,7 @@
     "outcomes": [
         {
             "material": {
-                "items": [ "minecraft:scute" ],
+                "items": [ "minecraft:turtle_scute" ],
                 "count": 5
             },
             "moduleKey": "armor/helmet/diving_cap",
