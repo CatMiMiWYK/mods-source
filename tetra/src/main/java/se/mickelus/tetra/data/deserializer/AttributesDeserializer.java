@@ -23,11 +23,16 @@ public class AttributesDeserializer implements JsonDeserializer<Multimap<Attribu
     // legacyAttributeIds: Forge-namespaced 1.20 attribute IDs that we translate into 1.21 vanilla IDs
     // at JSON parse time. Keep the map in sync with upstream 1.20 — JSON authored against 1.20 still
     // uses these forge: keys, and rewriting to vanilla namespaces would diverge from upstream.
-    private static final Map<String, ResourceLocation> legacyAttributeIds = Map.of(
-            "forge:reach_distance", ResourceLocation.withDefaultNamespace("player.block_interaction_range"),
-            "forge:block_reach", ResourceLocation.withDefaultNamespace("player.block_interaction_range"),
-            "forge:attack_range", ResourceLocation.withDefaultNamespace("player.entity_interaction_range"),
-            "forge:entity_reach", ResourceLocation.withDefaultNamespace("player.entity_interaction_range"));
+    private static final Map<String, ResourceLocation> legacyAttributeIds = Map.ofEntries(
+            Map.entry("forge:reach_distance", ResourceLocation.withDefaultNamespace("player.block_interaction_range")),
+            Map.entry("forge:block_reach", ResourceLocation.withDefaultNamespace("player.block_interaction_range")),
+            Map.entry("forge:attack_range", ResourceLocation.withDefaultNamespace("player.entity_interaction_range")),
+            Map.entry("forge:entity_reach", ResourceLocation.withDefaultNamespace("player.entity_interaction_range")),
+            // 1.21 NeoForge renamed Forge attributes: forge:swim_speed / forge:nametag_distance moved to the
+            // neoforge namespace, forge:step_height_addition became the vanilla generic.step_height attribute.
+            Map.entry("forge:swim_speed", ResourceLocation.fromNamespaceAndPath("neoforge", "swim_speed")),
+            Map.entry("forge:nametag_distance", ResourceLocation.fromNamespaceAndPath("neoforge", "name_tag_distance")),
+            Map.entry("forge:step_height_addition", ResourceLocation.withDefaultNamespace("generic.step_height")));
 
     private static AttributeModifier.Operation getOperation(String key) {
         if (key.startsWith("**")) {
