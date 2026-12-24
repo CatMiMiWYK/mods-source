@@ -23,5 +23,11 @@
     },
     "requiredTools": {
         "hammer_dig": "minecraft:iron"
-    }
+    },
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "torchesbecomesunlight"
+        }
+    ]
 }

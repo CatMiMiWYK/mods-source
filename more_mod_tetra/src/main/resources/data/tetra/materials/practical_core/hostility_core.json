@@ -21,5 +21,11 @@
     "items": [
       "more_mod_tetra:hostility_core"
     ]
-  }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "more_mod_tetra:hostility_core"
+    }
+  ]
 }

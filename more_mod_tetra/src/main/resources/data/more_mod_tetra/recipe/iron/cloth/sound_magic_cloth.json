@@ -1,9 +1,10 @@
 {
-  "condition":
-  {
-    "type": "neoforge:mod_loaded",
-    "modid": "familiarslib"
-  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "familiarslib"
+    }
+  ],
   "type": "minecraft:smithing_transform",
   "addition":{
     "item":"minecraft:note_block"

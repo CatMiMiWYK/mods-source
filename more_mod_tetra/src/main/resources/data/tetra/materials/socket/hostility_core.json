@@ -28,5 +28,11 @@
     "**generic.attack_damage": 0.1,
     "**tetra:draw_damage": 0.1,
     "**tetra:ability_damage": 0.1
-  }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "more_mod_tetra:hostility_core"
+    }
+  ]
 }
