@@ -175,8 +175,16 @@ public class DataStore<V> extends SimplePreparableReloadListener<Map<ResourceLoc
         }
 
         JsonObject jsonObject = json.getAsJsonObject();
-        return !jsonObject.has("conditions")
-                || ICondition.conditionsMatched(JsonOps.INSTANCE, jsonObject);
+        JsonElement conditions = jsonObject.has("neoforge:conditions")
+                ? jsonObject.get("neoforge:conditions")
+                : jsonObject.get("conditions");
+        if (conditions == null) {
+            return true;
+        }
+
+        JsonObject conditional = new JsonObject();
+        conditional.add("neoforge:conditions", conditions);
+        return ICondition.conditionsMatched(JsonOps.INSTANCE, conditional);
     }
 
     protected void processData() {
