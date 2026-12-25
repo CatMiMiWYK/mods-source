@@ -13,6 +13,17 @@ base {
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 
 repositories {
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = "Modrinth"
+                url = "https://api.modrinth.com/maven"
+            }
+        }
+        filter {
+            includeGroup "maven.modrinth"
+        }
+    }
     mavenLocal()
     maven { url = "https://maven.parchmentmc.org/" }
 }
@@ -43,15 +54,12 @@ neoForge {
 }
 
 dependencies {
-    compileOnly files(
-            "libs/tetra-1.21.1-7.0.0.jar",
-            "libs/mutil-1.21.1-7.0.0.jar",
-            "libs/ftb-ultimine-neoforge-2101.1.16.jar",
-            "libs/architectury-13.0.11-neoforge.jar",
-            "libs/alexscaves-2.0.10.jar",
-            "libs/FarmersDelight-1.21.1-1.3.4.jar",
-            "libs/exdeorum-3.12.jar"
-    )
+    // Resolve every mod jar present in libs/ regardless of its version-specific filename.
+    compileOnly fileTree(dir: 'libs', include: '*.jar')
+    // Ex Deorum is optional at runtime; fall back to Modrinth Maven when no local jar is present.
+    if (!fileTree(dir: 'libs', include: ['exdeorum-*.jar', 'ex-deorum-*.jar']).files) {
+        compileOnly "maven.modrinth:ex-deorum:${exdeorum_version}"
+    }
 }
 
 tasks.withType(JavaCompile).configureEach {
