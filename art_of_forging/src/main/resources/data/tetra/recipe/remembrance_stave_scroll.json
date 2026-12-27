@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " f ",
+    "sbs",
+    " f "
+  ],
+  "key": {
+    "f": {
+      "item": "minecraft:feather"
+    },
+    "s": {
+      "item": "minecraft:string"
+    },
+    "b": {
+      "item": "minecraft:writable_book"
+    }
+  },
+  "result": {
+    "id": "tetra:scroll_rolled",
+    "count": 1,
+    "components": {
+      "tetra:scroll_data": {
+        "key": "bow/stave/remembrance_stave",
+        "schematics": [
+          "tetra:bow/stave/remembrance_stave"
+        ],
+        "intricate": false,
+        "details": "art_of_forging",
+        "material": 2,
+        "ribbon": "a31f68",
+        "glyphs": [
+          3,
+          11,
+          6,
+          14
+        ]
+      }
+    }
+  }
+}

@@ -16,6 +16,10 @@
         "textureX": 176,
         "textureY": 16
     },
+    "requirement": {
+        "type": "tetra:locked",
+        "key": "tetra:double/annihilator_axe/annihilator_axe"
+    },
     "outcomes": [
         {
             "material": {

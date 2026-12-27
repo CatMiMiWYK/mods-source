@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:writable_book"
+    },
+    {
+      "item": "minecraft:purple_wool"
+    },
+    {
+      "item": "minecraft:purple_wool"
+    },
+    {
+      "item": "minecraft:shears"
+    }
+  ],
+  "result": {
+    "id": "tetra:scroll_rolled",
+    "count": 1,
+    "components": {
+      "tetra:scroll_data": {
+        "key": "sword/rending_scissor_purple",
+        "schematics": [
+          "tetra:sword/rending_scissor_purple"
+        ],
+        "intricate": false,
+        "details": "art_of_forging",
+        "material": 2,
+        "ribbon": "f10ac0",
+        "glyphs": [
+          6,
+          11,
+          2,
+          14
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " s ",
+    "sbs",
+    " s "
+  ],
+  "key": {
+    "s": {
+      "item": "minecraft:slime_ball"
+    },
+    "b": {
+      "item": "minecraft:writable_book"
+    }
+  },
+  "result": {
+    "id": "tetra:scroll_rolled",
+    "count": 1,
+    "components": {
+      "tetra:scroll_data": {
+        "key": "double/slime_hammer/slime_hammer",
+        "schematics": [
+          "tetra:double/slime_hammer/slime_hammer"
+        ],
+        "intricate": false,
+        "details": "art_of_forging",
+        "material": 2,
+        "ribbon": "7cd16b",
+        "glyphs": [
+          6,
+          2,
+          11,
+          9
+        ]
+      }
+    }
+  }
+}

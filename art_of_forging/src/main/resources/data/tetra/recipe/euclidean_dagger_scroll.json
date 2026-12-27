@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:writable_book"
+    },
+    {
+      "item": "art_of_forging:fragment_of_eden"
+    },
+    {
+      "item": "art_of_forging:fragment_of_eden"
+    }
+  ],
+  "result": {
+    "id": "tetra:scroll_rolled",
+    "count": 1,
+    "components": {
+      "tetra:scroll_data": {
+        "key": "sword/euclidean_dagger",
+        "schematics": [
+          "tetra:sword/euclidean_dagger"
+        ],
+        "intricate": false,
+        "details": "art_of_forging",
+        "material": 2,
+        "ribbon": "dccb9e",
+        "glyphs": [
+          1,
+          7,
+          14,
+          9
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " p ",
+    "pbo",
+    " p "
+  ],
+  "key": {
+    "p": {
+      "item": "minecraft:ender_pearl"
+    },
+    "b": {
+      "item": "minecraft:writable_book"
+    },
+    "o": {
+      "item": "minecraft:obsidian"
+    }
+  },
+  "result": {
+    "id": "tetra:scroll_rolled",
+    "count": 1,
+    "components": {
+      "tetra:scroll_data": {
+        "key": "sword/void_worm_cleaver",
+        "schematics": [
+          "tetra:sword/void_worm_cleaver"
+        ],
+        "intricate": false,
+        "details": "art_of_forging",
+        "material": 2,
+        "ribbon": "4a2f6e",
+        "glyphs": [
+          10,
+          4,
+          15,
+          3
+        ]
+      }
+    }
+  }
+}

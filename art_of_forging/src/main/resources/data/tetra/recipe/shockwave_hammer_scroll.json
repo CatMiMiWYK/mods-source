@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "v v",
+    " b ",
+    " s "
+  ],
+  "key": {
+    "v": {
+      "item": "art_of_forging:vobrite_crystal"
+    },
+    "b": {
+      "item": "minecraft:writable_book"
+    },
+    "s": {
+      "item": "minecraft:lightning_rod"
+    }
+  },
+  "result": {
+    "id": "tetra:scroll_rolled",
+    "count": 1,
+    "components": {
+      "tetra:scroll_data": {
+        "key": "double/shockwave_hammer/shockwave_hammer",
+        "schematics": [
+          "tetra:double/shockwave_hammer/shockwave_hammer"
+        ],
+        "intricate": false,
+        "details": "art_of_forging",
+        "material": 2,
+        "ribbon": "66ccff",
+        "glyphs": [
+          9,
+          3,
+          14,
+          7
+        ]
+      }
+    }
+  }
+}

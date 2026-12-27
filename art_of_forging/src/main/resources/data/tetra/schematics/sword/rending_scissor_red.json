@@ -10,6 +10,10 @@
         "textureLocation": "tetra:textures/gui/aof_glyph.png",
         "textureX": 208
     },
+    "requirement": {
+        "type": "tetra:locked",
+        "key": "tetra:sword/rending_scissor_red"
+    },
     "outcomes": [
         {
             "material": {

@@ -11,6 +11,10 @@
         "textureX": 208,
         "textureY": 16
     },
+    "requirement": {
+        "type": "tetra:locked",
+        "key": "tetra:single/head/mourning_star/mourning_star"
+    },
     "outcomes": [
         {
             "material": {

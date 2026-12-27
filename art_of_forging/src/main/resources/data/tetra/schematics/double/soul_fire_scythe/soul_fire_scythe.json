@@ -18,6 +18,10 @@
         "textureX": 240,
         "textureY": 16
     },
+    "requirement": {
+        "type": "tetra:locked",
+        "key": "tetra:double/soul_fire_scythe/soul_fire_scythe"
+    },
     "outcomes": [
         {
             "material": {

@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:writable_book"
+    },
+    {
+      "item": "minecraft:echo_shard"
+    },
+    {
+      "item": "minecraft:echo_shard"
+    }
+  ],
+  "result": {
+    "id": "tetra:scroll_rolled",
+    "count": 1,
+    "components": {
+      "tetra:scroll_data": {
+        "key": "sword/echo_fuller",
+        "schematics": [
+          "tetra:sword/echo_fuller"
+        ],
+        "intricate": false,
+        "details": "art_of_forging",
+        "material": 1,
+        "ribbon": "034150",
+        "glyphs": [
+          3,
+          8,
+          12,
+          5
+        ]
+      }
+    }
+  }
+}

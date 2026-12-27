@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " s ",
+    "sbs",
+    " f "
+  ],
+  "key": {
+    "s": {
+      "item": "art_of_forging:shards_of_malice"
+    },
+    "b": {
+      "item": "minecraft:writable_book"
+    },
+    "f": {
+      "item": "art_of_forging:ancient_flail"
+    }
+  },
+  "result": {
+    "id": "tetra:scroll_rolled",
+    "count": 1,
+    "components": {
+      "tetra:scroll_data": {
+        "key": "single/head/mourning_star/mourning_star",
+        "schematics": [
+          "tetra:single/head/mourning_star/mourning_star"
+        ],
+        "intricate": false,
+        "details": "art_of_forging",
+        "material": 2,
+        "ribbon": "971020",
+        "glyphs": [
+          8,
+          14,
+          3,
+          12
+        ]
+      }
+    }
+  }
+}

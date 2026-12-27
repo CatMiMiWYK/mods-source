@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:writable_book"
+    },
+    {
+      "item": "art_of_forging:soul_ember"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    {
+      "item": "minecraft:soul_sand"
+    }
+  ],
+  "result": {
+    "id": "tetra:scroll_rolled",
+    "count": 1,
+    "components": {
+      "tetra:scroll_data": {
+        "key": "double/soul_fire_scythe/soul_fire_scythe",
+        "schematics": [
+          "tetra:double/soul_fire_scythe/soul_fire_scythe"
+        ],
+        "intricate": false,
+        "details": "art_of_forging",
+        "material": 2,
+        "ribbon": "22c0f3",
+        "glyphs": [
+          5,
+          13,
+          8,
+          2
+        ]
+      }
+    }
+  }
+}

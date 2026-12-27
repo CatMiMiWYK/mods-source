@@ -11,6 +11,10 @@
         "textureX": 192,
         "textureY": 16
     },
+    "requirement": {
+        "type": "tetra:locked",
+        "key": "tetra:sword/cataclysm_blade/cataclysm_blade"
+    },
     "outcomes": [
         {
             "material": {

@@ -9,6 +9,10 @@
 		"textureLocation": "tetra:textures/gui/aof_glyph.png",
 		"textureX": 144
 	},
+	"requirement": {
+		"type": "tetra:locked",
+		"key": "tetra:sword/void_worm_cleaver"
+	},
 	"outcomes": [
 		{
 			"material": {
