@@ -1,21 +1,26 @@
 package net.acetheeldritchking.art_of_forging.networking.packet;
 
 import net.acetheeldritchking.art_of_forging.ArtOfForging;
-import net.minecraft.network.FriendlyByteBuf;
+import net.minecraft.network.RegistryFriendlyByteBuf;
+import net.minecraft.network.codec.ByteBufCodecs;
+import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.entity.player.Player;
-import se.mickelus.mutil.network.AbstractPacket;
+import net.neoforged.fml.loading.FMLEnvironment;
+import net.neoforged.neoforge.network.handling.IPayloadContext;
 
 public class SoulChargedParticlesS2CPacket
-        extends AbstractPacket {
+        implements CustomPacketPayload {
     public static final CustomPacketPayload.Type<SoulChargedParticlesS2CPacket> TYPE = new CustomPacketPayload.Type<>(ResourceLocation.fromNamespaceAndPath(ArtOfForging.MOD_ID, "soul_charged_particles"));
-    private double xPos;
-    private double yPos;
-    private double zPos;
-
-    public SoulChargedParticlesS2CPacket() {
-    }
+    public static final StreamCodec<RegistryFriendlyByteBuf, SoulChargedParticlesS2CPacket> STREAM_CODEC = StreamCodec.composite(
+            ByteBufCodecs.DOUBLE, SoulChargedParticlesS2CPacket::xPos,
+            ByteBufCodecs.DOUBLE, SoulChargedParticlesS2CPacket::yPos,
+            ByteBufCodecs.DOUBLE, SoulChargedParticlesS2CPacket::zPos,
+            SoulChargedParticlesS2CPacket::new
+    );
+    private final double xPos;
+    private final double yPos;
+    private final double zPos;
 
     public SoulChargedParticlesS2CPacket(double xPos, double yPos, double zPos) {
         this.xPos = xPos;
@@ -23,21 +28,21 @@ public class SoulChargedParticlesS2CPacket
         this.zPos = zPos;
     }
 
-    public void toBytes(FriendlyByteBuf buf) {
-        buf.writeDouble(this.xPos);
-        buf.writeDouble(this.yPos);
-        buf.writeDouble(this.zPos);
+    private double xPos() {
+        return this.xPos;
     }
 
-    public void fromBytes(FriendlyByteBuf buf) {
-        this.xPos = buf.readDouble();
-        this.yPos = buf.readDouble();
-        this.zPos = buf.readDouble();
+    private double yPos() {
+        return this.yPos;
     }
 
-    public void handle(Player player) {
-        if (player.level().isClientSide) {
-            SoulChargedPacketHandler.doSoulParticles(this.xPos, this.yPos, this.zPos);
+    private double zPos() {
+        return this.zPos;
+    }
+
+    public void handle(IPayloadContext context) {
+        if (FMLEnvironment.dist.isClient()) {
+            context.enqueueWork(() -> AoFClientPacketHandler.doSoulParticles(this.xPos, this.yPos, this.zPos));
         }
     }
 

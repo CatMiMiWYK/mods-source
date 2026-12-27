@@ -75,6 +75,7 @@ public class ArtOfForging {
     public ArtOfForging(IEventBus modBus, ModContainer modContainer) {
         modBus.addListener(this::commonSetup);
         modBus.addListener(this::enqueueIMC);
+        modBus.addListener(AoFPackets::register);
         AoFRegistry.ITEMS.register(modBus);
         AoFCreativeModeTab.register(modBus);
         ModLootModifiers.register(modBus);
@@ -121,7 +122,6 @@ public class ArtOfForging {
 
     private void commonSetup(FMLCommonSetupEvent event) {
         event.enqueueWork(() -> {
-            AoFPackets.register();
             CuriosApi.registerCurio(AoFRegistry.MODULAR_ARTIFACT.get(), net.acetheeldritchking.art_of_forging.item.modular.ModularArtifact.instance);
         });
     }
