@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:writable_book"
+    },
+    {
+      "item": "minecraft:echo_shard"
+    },
+    {
+      "item": "minecraft:echo_shard"
+    },
+    {
+      "item": "minecraft:sculk"
+    }
+  ],
+  "result": {
+    "id": "tetra:scroll_rolled",
+    "count": 1,
+    "components": {
+      "tetra:scroll_data": {
+        "key": "sword/eerie_fuller",
+        "schematics": [
+          "tetra:sword/eerie_fuller"
+        ],
+        "intricate": false,
+        "details": "art_of_forging",
+        "material": 1,
+        "ribbon": "246f73",
+        "glyphs": [
+          4,
+          9,
+          13,
+          6
+        ]
+      }
+    }
+  }
+}

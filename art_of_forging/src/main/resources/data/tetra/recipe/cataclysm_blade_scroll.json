@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " s ",
+    "sbs",
+    " l "
+  ],
+  "key": {
+    "s": {
+      "item": "art_of_forging:shards_of_malice"
+    },
+    "b": {
+      "item": "minecraft:writable_book"
+    },
+    "l": {
+      "item": "art_of_forging:ancient_blade"
+    }
+  },
+  "result": {
+    "id": "tetra:scroll_rolled",
+    "count": 1,
+    "components": {
+      "tetra:scroll_data": {
+        "key": "sword/cataclysm_blade/cataclysm_blade",
+        "schematics": [
+          "tetra:sword/cataclysm_blade/cataclysm_blade"
+        ],
+        "intricate": false,
+        "details": "art_of_forging",
+        "material": 2,
+        "ribbon": "971020",
+        "glyphs": [
+          2,
+          10,
+          15,
+          6
+        ]
+      }
+    }
+  }
+}

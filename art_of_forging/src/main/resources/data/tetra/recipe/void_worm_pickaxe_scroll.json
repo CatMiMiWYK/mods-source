@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "opo",
+    "pbp",
+    "opo"
+  ],
+  "key": {
+    "o": {
+      "item": "minecraft:obsidian"
+    },
+    "p": {
+      "item": "minecraft:ender_pearl"
+    },
+    "b": {
+      "item": "minecraft:writable_book"
+    }
+  },
+  "result": {
+    "id": "tetra:scroll_rolled",
+    "count": 1,
+    "components": {
+      "tetra:scroll_data": {
+        "key": "double/void_worm_pickaxe/void_worm_pickaxe",
+        "schematics": [
+          "tetra:double/void_worm_pickaxe/void_worm_pickaxe"
+        ],
+        "intricate": false,
+        "details": "art_of_forging",
+        "material": 2,
+        "ribbon": "3c3a8f",
+        "glyphs": [
+          7,
+          1,
+          15,
+          10
+        ]
+      }
+    }
+  }
+}

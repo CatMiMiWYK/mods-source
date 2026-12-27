@@ -16,6 +16,10 @@
 		"textureLocation": "tetra:textures/gui/aof_glyph.png",
 		"textureX": 128
 	},
+	"requirement": {
+		"type": "tetra:locked",
+		"key": "tetra:double/void_worm_pickaxe/void_worm_pickaxe"
+	},
 	"outcomes": [
 		{
 			"material": {

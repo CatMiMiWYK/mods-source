@@ -17,6 +17,10 @@
         "textureX": 160,
         "textureY": 16
     },
+    "requirement": {
+        "type": "tetra:locked",
+        "key": "tetra:double/slime_hammer/slime_hammer"
+    },
     "outcomes": [
         {
             "material": {

@@ -9,6 +9,10 @@
 		"textureLocation": "tetra:textures/gui/aof_glyph.png",
 		"textureX": 160
 	},
+	"requirement": {
+		"type": "tetra:locked",
+		"key": "tetra:sword/shifting_blade"
+	},
 	"outcomes": [
 		{
 			"material": {

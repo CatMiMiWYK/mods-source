@@ -10,9 +10,15 @@
         "textureX": 72,
         "textureY": 16
     },
+    "requirement": {
+        "type": "tetra:locked",
+        "key": "tetra:sword/eerie_fuller"
+    },
     "outcomes": [
         {
-            "materials": [ "tetra:misc/eerie_shard" ],
+            "material": {
+                "items": [ "minecraft:echo_shard", "art_of_forging:eerie_shard" ]
+            },
             "requiredTools": {
                 "hammer_dig": "minecraft:diamond"
             },
