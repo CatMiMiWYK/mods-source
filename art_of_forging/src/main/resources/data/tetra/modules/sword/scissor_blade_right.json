@@ -70,40 +70,6 @@
                     "location": "tetra:item/module/sword/blade/rending_scissor_purple/"
                 }]
             }
-        },
-        {
-            "materials": [ "tetra:fibre/life_fiber" ],
-            "key": "rending_scissor_purple/rending_scissor_purple",
-            "attributes": {
-                "generic.attack_speed": -1.4,
-                "generic.attack_damage": 10
-            },
-            "aspects": {
-                "edged_weapon": 2,
-                "breakable": 2
-            },
-            "tags":[
-                "minecraft:swords"
-            ],
-            "effects": {
-                "armorPenetration": 35,
-                "sweeping": 2,
-                "crushing": 5,
-                "abilityCombo": 10,
-                "abilityRevenge": 2,
-                "severing": [ 1, 15 ],
-                "abilityDefensive": 1,
-                "art_of_forging:life_fiber_loss": [ 1, 10 ]
-            },
-            "magicCapacity": 850,
-            "glyph": {
-                "tint": "c40808",
-                "textureLocation": "tetra:textures/gui/aof_glyph.png",
-                "textureX": 208
-            },
-            "models": [{
-                "location": "tetra:item/module/sword/blade/rending_scissor_purple/rending_scissor_purple"
-            }]
         }
     ]
 }

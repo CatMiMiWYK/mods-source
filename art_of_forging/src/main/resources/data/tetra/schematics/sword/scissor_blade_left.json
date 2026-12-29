@@ -34,11 +34,13 @@
             "moduleVariant": "scissor_blade_left/"
         },
         {
-            "materials": [ "tetra:fibre/life_fiber" ],
+            "material": {
+                "items": [ "art_of_forging:life_fiber" ],
+                "count": 2
+            },
             "requiredTools": {
                 "hammer_dig": "minecraft:diamond"
             },
-            "countFactor": 2,
             "moduleKey": "sword/rending_scissor_red",
             "moduleVariant": "rending_scissor_red/rending_scissor_red"
         }
