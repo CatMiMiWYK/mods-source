@@ -9,7 +9,7 @@
 		"tetra:shared/"
 	],
 	"variants": [{
-			"materials": [ "tetra:wood/", "tetra:misc/stick", "tetra:metal/" ],
+			"materials": [ "tetra:wood/", "tetra:rod/stick", "tetra:metal/" ],
 			"key": "dreadnought_stave/",
 			"attributes": {
 				"tetra:draw_speed": 1.3
