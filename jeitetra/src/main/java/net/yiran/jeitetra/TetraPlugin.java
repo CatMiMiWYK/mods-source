@@ -195,7 +195,9 @@ public class TetraPlugin implements IModPlugin {
    }
 
    public static List<ItemEffect> getAllEffects() {
-      return new ArrayList<>(TetraReflection.getAllEffects());
+      return TetraReflection.getAllEffects().stream()
+         .filter(effect -> effect != null && effect.getKey() != null && !effect.getKey().startsWith("**"))
+         .collect(java.util.stream.Collectors.toCollection(ArrayList::new));
    }
 
    private boolean isAliLoaded() {
