@@ -26,7 +26,7 @@ public final class TetraCompatMixinPlugin implements IMixinConfigPlugin {
     @Override
     public boolean shouldApplyMixin(String targetClassName, String mixinClassName) {
         if (mixinClassName.contains(".alexscaves.")) {
-            return isLoaded("alexscaves");
+            return isLoaded("alexscaves") || isLoaded("alexscavesup");
         }
         if (mixinClassName.contains(".ftbultimine.")) {
             return isLoaded("ftbultimine");

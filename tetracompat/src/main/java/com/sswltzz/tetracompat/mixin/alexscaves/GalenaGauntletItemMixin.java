@@ -18,6 +18,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.level.Level;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
@@ -52,8 +53,21 @@ public class GalenaGauntletItemMixin {
         }
     }
 
-    @Inject(method = "onUseTick", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/item/ItemStack;getEnchantmentLevel(Lnet/minecraft/core/Holder;)I", shift = At.Shift.AFTER), remap = false)
-    public void useTickMixin(Level level, LivingEntity living, ItemStack stack, int timeUsing, CallbackInfo ci, @Local InteractionHand otherHand) {
+    // alexscavesup 0.1.1 replaced ItemStack#getEnchantmentLevel with ACEnchantmentHelper#hasEnchantment.
+    // Base alexscaves 2.0.x only contains the former call, so the two injectors are mutually exclusive:
+    // each mod version matches exactly one of them (require = 0 keeps the non-matching one silent).
+    @Inject(method = "onUseTick", at = @At(value = "INVOKE", target = "Lcom/github/alexmodguy/alexscaves/server/enchantment/ACEnchantmentHelper;hasEnchantment(Lnet/minecraft/world/level/Level;Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/world/item/ItemStack;)Z", shift = At.Shift.AFTER), require = 0, remap = false)
+    private void tetracompat$onUseTickAlexsCavesUp(Level level, LivingEntity living, ItemStack stack, int timeUsing, CallbackInfo ci, @Local InteractionHand otherHand) {
+        tetracompat$handleOnUseTick(level, living, stack, otherHand);
+    }
+
+    @Inject(method = "onUseTick", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/item/ItemStack;getEnchantmentLevel(Lnet/minecraft/core/Holder;)I", shift = At.Shift.AFTER), require = 0, remap = false)
+    private void tetracompat$onUseTickAlexsCaves(Level level, LivingEntity living, ItemStack stack, int timeUsing, CallbackInfo ci, @Local InteractionHand otherHand) {
+        tetracompat$handleOnUseTick(level, living, stack, otherHand);
+    }
+
+    @Unique
+    private void tetracompat$handleOnUseTick(Level level, LivingEntity living, ItemStack stack, InteractionHand otherHand) {
         ItemStack otherStack = living.getItemInHand(otherHand);
         boolean otherMagneticWeaponsInUse = false;
         if (otherStack.getItem() instanceof ModularItem modularItem) {
