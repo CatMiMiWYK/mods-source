@@ -1,6 +1,7 @@
 package net.yiran.jeitetra.ingredient;
 
 import java.util.List;
+import java.util.Locale;
 import java.util.Optional;
 import mezz.jei.api.ingredients.subtypes.UidContext;
 import net.minecraft.client.Minecraft;
@@ -29,8 +30,25 @@ public class ItemEffectIngredient implements BasicIngredient<ItemEffect> {
    }
 
    public ResourceLocation getResourceLocation(ItemEffect itemEffect) {
-      String name = itemEffect.getKey().replaceAll("([a-z])([A-Z])", "$1_$2").toLowerCase();
-      return name.contains(":") ? ResourceLocation.parse(name) : ResourceLocation.fromNamespaceAndPath("tetra", name);
+      String name = itemEffect.getKey().replaceAll("([a-z])([A-Z])", "$1_$2").toLowerCase(Locale.ROOT);
+      String namespace = "tetra";
+      int separator = name.indexOf(':');
+      if (separator >= 0) {
+         namespace = name.substring(0, separator);
+         name = name.substring(separator + 1);
+      }
+
+      namespace = namespace.replaceAll("[^a-z0-9_.-]", "");
+      name = name.replaceAll("[^a-z0-9/._-]", "");
+      if (namespace.isEmpty()) {
+         namespace = "tetra";
+      }
+
+      if (name.isEmpty()) {
+         name = "unknown";
+      }
+
+      return ResourceLocation.fromNamespaceAndPath(namespace, name);
    }
 
    public ItemEffect copyIngredient(ItemEffect itemEffect) {
@@ -44,7 +62,7 @@ public class ItemEffectIngredient implements BasicIngredient<ItemEffect> {
    public void render(GuiGraphics guiGraphics, ItemEffect itemEffect) {
       ResourceManager manager = Minecraft.getInstance().getResourceManager();
       String effect = itemEffect.getKey();
-      String sneakEffect = effect.replaceAll("([a-z])([A-Z])", "$1_$2").toLowerCase();
+      String sneakEffect = effect.replaceAll("([a-z])([A-Z])", "$1_$2").toLowerCase(Locale.ROOT);
       ResourceLocation resource = this.getResourceLocation(sneakEffect);
       Optional<Resource> a = manager.getResource(resource);
       if (a.isPresent()) {
@@ -76,9 +94,11 @@ public class ItemEffectIngredient implements BasicIngredient<ItemEffect> {
    }
 
    public ResourceLocation getResourceLocation(String name) {
-      return name.contains(":")
-         ? ResourceLocation.fromNamespaceAndPath("jeitetra", "textures/effects/" + name.replace(":", "/") + ".png")
-         : ResourceLocation.fromNamespaceAndPath("jeitetra", "textures/effects/tetra/" + name + ".png");
+      String path = name.contains(":")
+         ? "textures/effects/" + name.replace(":", "/")
+         : "textures/effects/tetra/" + name;
+      path = path.replaceAll("[^a-z0-9/._-]", "");
+      return ResourceLocation.fromNamespaceAndPath("jeitetra", path + ".png");
    }
 
    public List<Component> getTooltip(ItemEffect itemEffect, TooltipFlag tooltipFlag) {
